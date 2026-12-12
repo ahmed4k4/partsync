@@ -1,0 +1,778 @@
+{
+  "capturedAt": "2026-12-11T09:37:56.843Z",
+  "source": "bootstrap subset of retailer_snapshot.json (6 cheapest in-stock listings per category)",
+  "retailers": [
+    "elbadr",
+    "elnekhely"
+  ],
+  "products": [
+    {
+      "retailerId": "elbadr",
+      "externalId": "4391",
+      "name": "AMD Ryzen 3 4100 4-Core, 8-Thread Unlocked Desktop Processor with Wraith Stealth Cooler Tray",
+      "category": "cpu",
+      "priceEgp": 1850,
+      "priceIsPlaceholder": false,
+      "originalPriceEgp": 2500,
+      "stockStatus": "in_stock",
+      "productUrl": "https://elbadrgroupeg.store/cpu/amd-ryzen-3-4100-4-core-8-thread-unlocked-desktop-processor-with-wraith-stealth-cooler-1",
+      "imageUrl": "https://elbadrgroupeg.store/image/cache/catalog/amd/Azg30kQNtAAYfsOcKtEwTfnpd5oB-250x250.png",
+      "specs": {
+        "template": "opencart",
+        "pageCategory": "cpu"
+      }
+    },
+    {
+      "retailerId": "elbadr",
+      "externalId": "4390",
+      "name": "AMD Ryzen 3 4100 4-Core, 8-Thread Unlocked Desktop Processor with Wraith Stealth Cooler",
+      "category": "cpu",
+      "priceEgp": 2300,
+      "priceIsPlaceholder": false,
+      "originalPriceEgp": null,
+      "stockStatus": "in_stock",
+      "productUrl": "https://elbadrgroupeg.store/cpu/amd-ryzen-3-4100-4-core-8-thread-unlocked-desktop-processor-with-wraith-stealth-cooler",
+      "imageUrl": "https://elbadrgroupeg.store/image/cache/catalog/amd/ZnBXaW2tDy4uUTz7MURHZlJCBJBqGe4Ujl37REkSoeCW3w5B-250x250h.jpg",
+      "specs": {
+        "template": "opencart",
+        "pageCategory": "cpu"
+      }
+    },
+    {
+      "retailerId": "elbadr",
+      "externalId": "2514",
+      "name": "AMD RYZEN 3 3200G 4-Core 3.6 GHz (4.0 GHz Max Boost)",
+      "category": "cpu",
+      "priceEgp": 3750,
+      "priceIsPlaceholder": false,
+      "originalPriceEgp": null,
+      "stockStatus": "in_stock",
+      "productUrl": "https://elbadrgroupeg.store/cpu/amd-ryzen-3-3200g-4-core-3-6-ghz-4-0-ghz-max-boost",
+      "imageUrl": "https://elbadrgroupeg.store/image/cache/catalog/19-113-571-V03-250x250w.jpg",
+      "specs": {
+        "template": "opencart",
+        "pageCategory": "cpu"
+      }
+    },
+    {
+      "retailerId": "elnekhely",
+      "externalId": "1742",
+      "name": "AMD RYZEN 5 5500 ZEN3 4.2GHz",
+      "category": "cpu",
+      "priceEgp": 4499,
+      "priceIsPlaceholder": false,
+      "originalPriceEgp": null,
+      "stockStatus": "in_stock",
+      "productUrl": "https://www.elnekhelytechnology.com/processors/amd-ryzen-5-5500-4-2ghz",
+      "imageUrl": "https://www.elnekhelytechnology.com/image/cache/catalog/CPU/amd/amd-ryzen-5-5600-6-core-12-thread-max-boost-4-4-ghz-350x350.jpg",
+      "specs": {
+        "template": "opencart",
+        "pageCategory": "cpu"
+      }
+    },
+    {
+      "retailerId": "elbadr",
+      "externalId": "6423",
+      "name": "AMD Ryzen 5 5500 6-Core 12-Thread AM4 Desktop Processor – Tray",
+      "category": "cpu",
+      "priceEgp": 4500,
+      "priceIsPlaceholder": false,
+      "originalPriceEgp": null,
+      "stockStatus": "in_stock",
+      "productUrl": "https://elbadrgroupeg.store/cpu/amd-ryzen-5-5500-ryzen-5-5000-mpk",
+      "imageUrl": "https://elbadrgroupeg.store/image/cache/catalog/amd/CWy7ayJ2fmzdba7FVhL5FAGSJcebrq3FcwTdrbJ-250x250w.jpg",
+      "specs": {
+        "template": "opencart",
+        "pageCategory": "cpu"
+      }
+    },
+    {
+      "retailerId": "elbadr",
+      "externalId": "8024",
+      "name": "AMD Ryzen 3 4300G Tray – 4-Core 8-Thread Desktop CPU, 3.8 GHz Base / 4.0 GHz Boost, AM4 Socket, 65W TDP, Radeon Graphics (Tray Version)",
+      "category": "cpu",
+      "priceEgp": 4650,
+      "priceIsPlaceholder": false,
+      "originalPriceEgp": null,
+      "stockStatus": "in_stock",
+      "productUrl": "https://elbadrgroupeg.store/cpu/amd-ryzen-3-4300g-tray-4-core-am4-cpu",
+      "imageUrl": "https://elbadrgroupeg.store/image/cache/catalog/amd/pVRrLzhShfdCHLhzUETbK4dT4UK2LULYgdMOQszsy7LXLZZ-250x250.jpg",
+      "specs": {
+        "template": "opencart",
+        "pageCategory": "cpu"
+      }
+    },
+    {
+      "retailerId": "elnekhely",
+      "externalId": "1608",
+      "name": "MSI GeForce GT 730 4G DDR3",
+      "category": "gpu",
+      "priceEgp": 3500,
+      "priceIsPlaceholder": false,
+      "originalPriceEgp": null,
+      "stockStatus": "in_stock",
+      "productUrl": "https://www.elnekhelytechnology.com/graphics-card/msi-geforce-gt-730-4g-ddr3",
+      "imageUrl": "https://www.elnekhelytechnology.com/image/cache/catalog/HDD/OFEER/msi-geforce-gt-730-4g-ddr3-350x350w.png",
+      "specs": {
+        "template": "opencart",
+        "pageCategory": "gpu"
+      }
+    },
+    {
+      "retailerId": "elbadr",
+      "externalId": "5523",
+      "name": "ASUS Dual GeForce RTX 3050 OC Edition 6GB GDDR6 Graphics Card PCI Express 4.0 - 90YV0K60-M0NA00",
+      "category": "gpu",
+      "priceEgp": 16499,
+      "priceIsPlaceholder": false,
+      "originalPriceEgp": null,
+      "stockStatus": "in_stock",
+      "productUrl": "https://elbadrgroupeg.store/asus-dual-geforce-rtx-3050-oc-edition-6gb-gddr6?path=24",
+      "imageUrl": "https://elbadrgroupeg.store/image/cache/catalog/Asus/eRpu2t69z4P5uH3W0hEvuAYfCy-250x250.png",
+      "specs": {
+        "template": "opencart",
+        "pageCategory": "gpu"
+      }
+    },
+    {
+      "retailerId": "elbadr",
+      "externalId": "7028",
+      "name": "GIGABYTE GeForce RTX 3050 WINDFORCE OC V2 6G — 6GB GDDR6, 96‑bit, 1477 MHz OC, 2304 CUDA, PCIe 4.0 x8, 2× HDMI 2.1 + 2× DP 1.4a, dual‑fan, 191 mm, no external power",
+      "category": "gpu",
+      "priceEgp": 16499,
+      "priceIsPlaceholder": false,
+      "originalPriceEgp": null,
+      "stockStatus": "in_stock",
+      "productUrl": "https://elbadrgroupeg.store/gv-n3050wf2ocv2-6gd?path=24",
+      "imageUrl": "https://elbadrgroupeg.store/image/cache/catalog/Gigabyte/mSR0NsR7uzUYHJiKg40baL4mkf-250x250.png",
+      "specs": {
+        "template": "opencart",
+        "pageCategory": "gpu"
+      }
+    },
+    {
+      "retailerId": "elbadr",
+      "externalId": "7122",
+      "name": "MSI GeForce RTX 3050 VENTUS 2X 6G OC Graphics Card – 6 GB GDDR6, 2304 CUDA Cores, Boost 1492 MHz, PCIe 4.0, Dual-Fan Cooling, HDMI 2.1 & DisplayPort 1.4a",
+      "category": "gpu",
+      "priceEgp": 16499,
+      "priceIsPlaceholder": false,
+      "originalPriceEgp": null,
+      "stockStatus": "in_stock",
+      "productUrl": "https://elbadrgroupeg.store/msi-geforce-rtx-3050-ventus-2x-6g-oc-graphics-card-gddr6-pcie4?path=24",
+      "imageUrl": "https://elbadrgroupeg.store/image/cache/catalog/MSI/cb5TJqoFNCIxnLz6nVtPZ7fSIK-250x250.png",
+      "specs": {
+        "template": "opencart",
+        "pageCategory": "gpu"
+      }
+    },
+    {
+      "retailerId": "elbadr",
+      "externalId": "7956",
+      "name": "ZOTAC GAMING GeForce RTX 3050 6GB GDDR6 Twin Edge Graphics Card – No Power Connector",
+      "category": "gpu",
+      "priceEgp": 16499,
+      "priceIsPlaceholder": false,
+      "originalPriceEgp": null,
+      "stockStatus": "in_stock",
+      "productUrl": "https://elbadrgroupeg.store/zotac-gaming-geforce-rtx-3050-6gb-gddr6-twin-edge-graphics-card?path=24",
+      "imageUrl": "https://elbadrgroupeg.store/image/cache/catalog/Zotac/aAwFUoB3YD22KzVAD1v9wnq0TD-250x250.png",
+      "specs": {
+        "template": "opencart",
+        "pageCategory": "gpu"
+      }
+    },
+    {
+      "retailerId": "elnekhely",
+      "externalId": "2030",
+      "name": "ASUS Dual GeForce RTX 3050 OC Edition 6GB GDDR6 Graphics Card",
+      "category": "gpu",
+      "priceEgp": 16499,
+      "priceIsPlaceholder": false,
+      "originalPriceEgp": null,
+      "stockStatus": "in_stock",
+      "productUrl": "https://www.elnekhelytechnology.com/graphics-card/asus-dual-rtx-3050-6gb-oc",
+      "imageUrl": "https://www.elnekhelytechnology.com/image/cache/catalog/card/3050%206GB%20ASUS%20DUAL/asus-dual-geforce-rtx-3050-oc-edition-6gb-gddr6-graphics-card-350x350.jpg",
+      "specs": {
+        "template": "opencart",
+        "pageCategory": "gpu"
+      }
+    },
+    {
+      "retailerId": "elnekhely",
+      "externalId": "3606",
+      "name": "GIGABYTE A520M K V2 AMD AM4 Micro ATX Motherboard (Rev. 1.0)",
+      "category": "motherboard",
+      "priceEgp": 2999,
+      "priceIsPlaceholder": false,
+      "originalPriceEgp": null,
+      "stockStatus": "in_stock",
+      "productUrl": "https://www.elnekhelytechnology.com/motherboards/gigabyte-a520m-k-v2",
+      "imageUrl": "https://www.elnekhelytechnology.com/image/cache/catalog/Motherboards/Gigabyte/A520M%20K%20V2/gigabyte-a520m-k-v2-amd-am4-micro-atx-motherboard-rev-1-0-350x350w.jpg",
+      "specs": {
+        "template": "opencart",
+        "pageCategory": "motherboard"
+      }
+    },
+    {
+      "retailerId": "elbadr",
+      "externalId": "5951",
+      "name": "GAMDIAS CHIONE M4-240 ELITE COOLING POWER — Rotatable 2.1 LCD Display, Patented in-line PWM Pump, Optimized Copper Base, ARGB Motherboard Sync, Support LGA 1700 / AM5",
+      "category": "motherboard",
+      "priceEgp": 3250,
+      "priceIsPlaceholder": false,
+      "originalPriceEgp": null,
+      "stockStatus": "in_stock",
+      "productUrl": "https://elbadrgroupeg.store/gamdias-chione-m4-240?path=62",
+      "imageUrl": "https://elbadrgroupeg.store/image/cache/catalog/GAMDIAS/pdiQ4c3CkoYCMGM8UUxU9tKIFk-250x250.png",
+      "specs": {
+        "template": "opencart",
+        "pageCategory": "cooling"
+      }
+    },
+    {
+      "retailerId": "elbadr",
+      "externalId": "5850",
+      "name": "MSI A520M-A PRO Gaming Motherboard — AMD Ryzen 5000, AM4, DDR4, PCIe 3.0, SATA 6Gb/s, M.2, USB 3.2 Gen 1, DVI/HDMI, Micro-ATX",
+      "category": "motherboard",
+      "priceEgp": 3250,
+      "priceIsPlaceholder": false,
+      "originalPriceEgp": null,
+      "stockStatus": "in_stock",
+      "productUrl": "https://elbadrgroupeg.store/msi-a520m-a-pro-gaming?path=33",
+      "imageUrl": "https://elbadrgroupeg.store/image/cache/catalog/MSI/bSdjDdpVmyP3jfLMrlXoBURe85-250x250.png",
+      "specs": {
+        "template": "opencart",
+        "pageCategory": "motherboard"
+      }
+    },
+    {
+      "retailerId": "elnekhely",
+      "externalId": "3464",
+      "name": "MSI A520M-A PRO AMD AM4 Micro-ATX Motherboard",
+      "category": "motherboard",
+      "priceEgp": 3250,
+      "priceIsPlaceholder": false,
+      "originalPriceEgp": null,
+      "stockStatus": "in_stock",
+      "productUrl": "https://www.elnekhelytechnology.com/motherboards/msi-a520m-a-pro-micro-atx-motherboard-amd-am4-ddr4",
+      "imageUrl": "https://www.elnekhelytechnology.com/image/cache/catalog/Motherboards/MSI/A520M-A%20PRO/msi-a520m-a-pro-amd-am4-micro-atx-motherboard-350x350w.jpg",
+      "specs": {
+        "template": "opencart",
+        "pageCategory": "motherboard"
+      }
+    },
+    {
+      "retailerId": "elbadr",
+      "externalId": "6170",
+      "name": "GIGABYTE A520M K V2 - AMD AM4 Motherboard, Dual Channel DDR4, PCIe Gen3 x4 M.2, GbE LAN, 8-Channel HD Audio, HDMI/D-Sub, Smart Fan 5",
+      "category": "motherboard",
+      "priceEgp": 3299,
+      "priceIsPlaceholder": false,
+      "originalPriceEgp": null,
+      "stockStatus": "in_stock",
+      "productUrl": "https://elbadrgroupeg.store/gigabyte-a520m-k-v2?path=33",
+      "imageUrl": "https://elbadrgroupeg.store/image/cache/catalog/Gigabyte/fwZGhHqnly5MfoFSRtGs7kK0Ws-250x250.png",
+      "specs": {
+        "template": "opencart",
+        "pageCategory": "motherboard"
+      }
+    },
+    {
+      "retailerId": "elbadr",
+      "externalId": "4915",
+      "name": "MSI PRO H610M-E DDR4 Motherboard Micro-ATX - Supports Intel 12th Gen LGA 1700",
+      "category": "motherboard",
+      "priceEgp": 3750,
+      "priceIsPlaceholder": false,
+      "originalPriceEgp": null,
+      "stockStatus": "in_stock",
+      "productUrl": "https://elbadrgroupeg.store/msi-pro-h610m-e-ddr4?path=33",
+      "imageUrl": "https://elbadrgroupeg.store/image/cache/catalog/MSI/S1u6buuiXS0dKhyiUGVXi5IzkEHvl9UKyK-250x250.png",
+      "specs": {
+        "template": "opencart",
+        "pageCategory": "motherboard"
+      }
+    },
+    {
+      "retailerId": "elbadr",
+      "externalId": "8117",
+      "name": "Apacer AU 8GB (1x8GB) DDR4-3200 CL22 Desktop Memory – 3200 MT/s, 1.2V, 288-pin U-DIMM (AU08GGB32CSYBGH)",
+      "category": "ram",
+      "priceEgp": 2999,
+      "priceIsPlaceholder": false,
+      "originalPriceEgp": null,
+      "stockStatus": "in_stock",
+      "productUrl": "https://elbadrgroupeg.store/apacer-au-8gb-ddr4-3200-cl22-desktop-memory-au08ggb32csybgh?path=18",
+      "imageUrl": "https://elbadrgroupeg.store/image/cache/catalog/Apacer/apacer-au08ggb32csybgh-ddr4-3200-8gb-udimm-front-250x250.jpg",
+      "specs": {
+        "template": "opencart",
+        "pageCategory": "ram"
+      }
+    },
+    {
+      "retailerId": "elbadr",
+      "externalId": "5610",
+      "name": "Lexar 3200 MHz UDIMM DRAM DDR4 8GB Desktop Memory",
+      "category": "ram",
+      "priceEgp": 3150,
+      "priceIsPlaceholder": false,
+      "originalPriceEgp": null,
+      "stockStatus": "in_stock",
+      "productUrl": "https://elbadrgroupeg.store/lexar-3200-mhz-udimm-dram-ddr4-8gb-desktop-memory?path=18",
+      "imageUrl": "https://elbadrgroupeg.store/image/cache/catalog/Lexar/iVXvcupwAzOs1BalaNNnBIqnODbMJPi5TzxxlZTB-250x250.png",
+      "specs": {
+        "template": "opencart",
+        "pageCategory": "ram"
+      }
+    },
+    {
+      "retailerId": "elbadr",
+      "externalId": "6557",
+      "name": "Twinmos 8GB 3200MHz DDR4 Desktop RAM – CL22 Low Latency, Performance-Optimized",
+      "category": "ram",
+      "priceEgp": 3250,
+      "priceIsPlaceholder": false,
+      "originalPriceEgp": null,
+      "stockStatus": "in_stock",
+      "productUrl": "https://elbadrgroupeg.store/twinmos-8gb-3200mhz-ddr4?path=18",
+      "imageUrl": "https://elbadrgroupeg.store/image/cache/catalog/TwinMos/dqXdIbHwMPRA9t4kATMxTyBGnJ43U9DU52GZBfiEwS-250x250.png",
+      "specs": {
+        "template": "opencart",
+        "pageCategory": "ram"
+      }
+    },
+    {
+      "retailerId": "elnekhely",
+      "externalId": "158",
+      "name": "Team T-Force Vulcan Z 8GB DDR4 3000 CL16 1.35v",
+      "category": "ram",
+      "priceEgp": 3749,
+      "priceIsPlaceholder": false,
+      "originalPriceEgp": null,
+      "stockStatus": "in_stock",
+      "productUrl": "https://www.elnekhelytechnology.com/ram/team-t-force-vulcan-z-8gb-ddr4-3000-cl16-1-35v",
+      "imageUrl": "https://www.elnekhelytechnology.com/image/cache/catalog/Rams/Team/xozekmfw-350x350w.png",
+      "specs": {
+        "template": "opencart",
+        "pageCategory": "ram"
+      }
+    },
+    {
+      "retailerId": "elbadr",
+      "externalId": "5059",
+      "name": "MSI GT 730 4GB DDR3 PCI Express 2.0 x16",
+      "category": "ram",
+      "priceEgp": 3899,
+      "priceIsPlaceholder": false,
+      "originalPriceEgp": null,
+      "stockStatus": "in_stock",
+      "productUrl": "https://elbadrgroupeg.store/msi-gt-730-4gb-ddr3-pci-express-2.0-x16?path=24",
+      "imageUrl": "https://elbadrgroupeg.store/image/cache/catalog/MSI/ju2fzPJF2RwMUc1hebyfI2fN5S-250x250.png",
+      "specs": {
+        "template": "opencart",
+        "pageCategory": "gpu"
+      }
+    },
+    {
+      "retailerId": "elbadr",
+      "externalId": "5156",
+      "name": "TEAMGROUP 8GB (1X8GB) DDR4 3200MHZ —T-Force Delta RGB Series Black Gaming Desktop Memory - TF3D48G3200HC16C01",
+      "category": "ram",
+      "priceEgp": 4000,
+      "priceIsPlaceholder": false,
+      "originalPriceEgp": null,
+      "stockStatus": "in_stock",
+      "productUrl": "https://elbadrgroupeg.store/teamgroup-8gb-(1x8gb)-ddr4-3200mhz-t-force-delta-rgb-series-black-gaming-desktop-memory-tf3d48g3200hc16c01?path=18",
+      "imageUrl": "https://elbadrgroupeg.store/image/cache/catalog/Team-Group/ILtlpavJfD06PyWBe2uQvuC2Db-250x250.png",
+      "specs": {
+        "template": "opencart",
+        "pageCategory": "ram"
+      }
+    },
+    {
+      "retailerId": "elbadr",
+      "externalId": "7740",
+      "name": "Lexar NS100 128GB 2.5\" SATA III Internal SSD",
+      "category": "storage",
+      "priceEgp": 1399,
+      "priceIsPlaceholder": false,
+      "originalPriceEgp": null,
+      "stockStatus": "in_stock",
+      "productUrl": "https://elbadrgroupeg.store/lexar-ns100-128gb-2-5-sata-iii-internal-ssd?path=108",
+      "imageUrl": "https://elbadrgroupeg.store/image/cache/catalog/Lexar/3D7A76b9FMiKh01s0aCO0OYBb7GDTskR9IgrIApZaT-250x250.png",
+      "specs": {
+        "template": "opencart",
+        "pageCategory": "storage"
+      }
+    },
+    {
+      "retailerId": "elbadr",
+      "externalId": "8030",
+      "name": "Apacer AS350X 256GB 2.5-inch SATA SSD – SATA III 6Gb/s, Up to 560MB/s Read, Up to 540MB/s Write, 3D NAND, 180TBW (AP256GAS350XR-1)",
+      "category": "storage",
+      "priceEgp": 1950,
+      "priceIsPlaceholder": false,
+      "originalPriceEgp": 2950,
+      "stockStatus": "in_stock",
+      "productUrl": "https://elbadrgroupeg.store/apacer-as350x-256gb-sata-ssd?path=108",
+      "imageUrl": "https://elbadrgroupeg.store/image/cache/catalog/Apacer/fRIbCMiYHb4naKU74Lh0NqJ7zhKabWxAhp0xfFDPZBgVzh6p-250x250.jpg",
+      "specs": {
+        "template": "opencart",
+        "pageCategory": "storage"
+      }
+    },
+    {
+      "retailerId": "elbadr",
+      "externalId": "7591",
+      "name": "TwinMOS Hyper SSD H2 Ultra 256GB SATA III 2.5\" Internal SSD",
+      "category": "storage",
+      "priceEgp": 2550,
+      "priceIsPlaceholder": false,
+      "originalPriceEgp": 2900,
+      "stockStatus": "in_stock",
+      "productUrl": "https://elbadrgroupeg.store/twinmos-hyper-ssd-h2-ultra-256gb-sata-iii?path=108",
+      "imageUrl": "https://elbadrgroupeg.store/image/cache/catalog/TwinMos/nf4JbOJh72BtoBLKkJTJRYJdGs-250x250.png",
+      "specs": {
+        "template": "opencart",
+        "pageCategory": "storage"
+      }
+    },
+    {
+      "retailerId": "elbadr",
+      "externalId": "8023",
+      "name": "Apacer AS2280P4 256GB M.2 NVMe SSD – PCIe Gen3 x4, Up to 2100MB/s Read, Up to 1000MB/s Write, 3D TLC NAND, 200TBW (AP256GAS2280P4-1)",
+      "category": "storage",
+      "priceEgp": 2750,
+      "priceIsPlaceholder": false,
+      "originalPriceEgp": null,
+      "stockStatus": "in_stock",
+      "productUrl": "https://elbadrgroupeg.store/apacer-as2280p4-256gb-nvme-ssd?path=108",
+      "imageUrl": "https://elbadrgroupeg.store/image/cache/catalog/products_2026/U5XUc2fuV03DHsIO8FHtoDSZktDNAo868Nl1uYq9NCEwu0nqL-250x250.jpg",
+      "specs": {
+        "template": "opencart",
+        "pageCategory": "storage"
+      }
+    },
+    {
+      "retailerId": "elbadr",
+      "externalId": "8022",
+      "name": "HIKSEMI WAVE(P) 512GB NVMe SSD – M.2 2280, PCIe 3.0, Up to 2,500MB/s Read, Up to 1,025MB/s Write, 3D NAND (HS-SSD-WAVE(P) 512G)",
+      "category": "storage",
+      "priceEgp": 3399,
+      "priceIsPlaceholder": false,
+      "originalPriceEgp": 4250,
+      "stockStatus": "in_stock",
+      "productUrl": "https://elbadrgroupeg.store/hiksemi-wave-p-512gb-nvme-ssd?path=108",
+      "imageUrl": "https://elbadrgroupeg.store/image/cache/catalog/HIKVISION/as6ZEuXi7aPTihugpMuBoC7dirnjXmoWrnqHhEQN9aommeXlqDoEYYn9Spyz-250x250.jpg",
+      "specs": {
+        "template": "opencart",
+        "pageCategory": "storage"
+      }
+    },
+    {
+      "retailerId": "elnekhely",
+      "externalId": "3507",
+      "name": "Addlink S70 Lite 256GB PCIe Gen3 x4 NVMe 1.4 M.2 2280 SSD – Up to 3,000MB/s Read, 1,000MB/s Write",
+      "category": "storage",
+      "priceEgp": 3500,
+      "priceIsPlaceholder": false,
+      "originalPriceEgp": null,
+      "stockStatus": "in_stock",
+      "productUrl": "https://www.elnekhelytechnology.com/ssd/addlink-s70-lite-256gb-m2-pcie-gen3x4-2280-nvme",
+      "imageUrl": "https://www.elnekhelytechnology.com/image/cache/catalog/SSD/addlink%20/S70%20Lite%20256Gb/addlink-s70-lite-256gb-pcie-gen3-x4-nvme-1-4-m-2-2280-ssd-%E2%80%93-up-to-3-000mb-s-read-1-000mb-s-write-350x350.jpg",
+      "specs": {
+        "template": "opencart",
+        "pageCategory": "storage"
+      }
+    },
+    {
+      "retailerId": "elbadr",
+      "externalId": "5950",
+      "name": "GAMDIAS AURA GP750 750W Power Supply — 120mm Hydraulic Bearing Fan, 1x 24-pin Main Connecter, Compatible with ATX12V v2.4",
+      "category": "psu",
+      "priceEgp": 2400,
+      "priceIsPlaceholder": false,
+      "originalPriceEgp": null,
+      "stockStatus": "in_stock",
+      "productUrl": "https://elbadrgroupeg.store/gamdias-aura-gp750?path=57",
+      "imageUrl": "https://elbadrgroupeg.store/image/cache/catalog/GAMDIAS/QicNxp0q0MB7tWlM6oDUnuQHl9-250x250.png",
+      "specs": {
+        "template": "opencart",
+        "pageCategory": "psu"
+      }
+    },
+    {
+      "retailerId": "elbadr",
+      "externalId": "7286",
+      "name": "DarkFlash Aigo AT650 650W 80 PLUS Bronze Non-Modular Power Supply – 120mm HDB Fan, Active PFC, ATX PSU for Intel & AMD Systems",
+      "category": "psu",
+      "priceEgp": 2450,
+      "priceIsPlaceholder": false,
+      "originalPriceEgp": null,
+      "stockStatus": "in_stock",
+      "productUrl": "https://elbadrgroupeg.store/darkflash-aigo-at650-650w-80-plus-bronze-non-modular-psu?path=57",
+      "imageUrl": "https://elbadrgroupeg.store/image/cache/catalog/darkFlash/3imEEvm8H0SyoAAbN1NiXRAMBN-250x250.png",
+      "specs": {
+        "template": "opencart",
+        "pageCategory": "psu"
+      }
+    },
+    {
+      "retailerId": "elnekhely",
+      "externalId": "3271",
+      "name": "AeroCool LUX 750W Power Supply Unit – 80Plus Bronze Certified, Silent 12cm Fan, Flat Cables",
+      "category": "psu",
+      "priceEgp": 2650,
+      "priceIsPlaceholder": false,
+      "originalPriceEgp": null,
+      "stockStatus": "in_stock",
+      "productUrl": "https://www.elnekhelytechnology.com/power-supply/aerocool-lux-750w",
+      "imageUrl": "https://www.elnekhelytechnology.com/image/cache/catalog/PSU/Aerocool/Aerocool%20LUX%20650W/aerocool-lux-750w-power-supply-unit-%E2%80%93-80plus-bronze-certified-silent-12cm-fan-flat-cables-350x350.jpg",
+      "specs": {
+        "template": "opencart",
+        "pageCategory": "psu"
+      }
+    },
+    {
+      "retailerId": "elnekhely",
+      "externalId": "3270",
+      "name": "AeroCool LUX 650W Power Supply Unit – 80Plus Bronze Certified, Silent Fan, Flat Cables",
+      "category": "psu",
+      "priceEgp": 2850,
+      "priceIsPlaceholder": false,
+      "originalPriceEgp": null,
+      "stockStatus": "in_stock",
+      "productUrl": "https://www.elnekhelytechnology.com/power-supply/aerocool-lux-650w-lux-650w-psu-80-plus-bronze-power-supply-650w-bronze-psu-aerocool-egypt-silent-12cm-fan-psu-88-efficiency-power-supply-gaming-pc-power-supply-aerocool-lux-series-flat-cables-psu",
+      "imageUrl": "https://www.elnekhelytechnology.com/image/cache/catalog/PSU/Aerocool/Aerocool%20LUX%20650W/aerocool-lux-650w-power-supply-unit-%E2%80%93-80plus-bronze-certified-silent-fan-flat-cables-350x350.jpg",
+      "specs": {
+        "template": "opencart",
+        "pageCategory": "psu"
+      }
+    },
+    {
+      "retailerId": "elbadr",
+      "externalId": "7982",
+      "name": "XPG CORE SHIFT II VE 650W 80 PLUS Gold Non-Modular ATX 3.1 Power Supply",
+      "category": "psu",
+      "priceEgp": 2950,
+      "priceIsPlaceholder": false,
+      "originalPriceEgp": null,
+      "stockStatus": "in_stock",
+      "productUrl": "https://elbadrgroupeg.store/xpg-core-shift-ii-ve-650w-80-plus-gold-atx-3-1-non-modular-psu?path=57",
+      "imageUrl": "https://elbadrgroupeg.store/image/cache/catalog/XPG/vV35z5QERY3YZtVgKxXXrCdeSp-250x250.png",
+      "specs": {
+        "template": "opencart",
+        "pageCategory": "psu"
+      }
+    },
+    {
+      "retailerId": "elbadr",
+      "externalId": "5411",
+      "name": "XANDER VELOX ARGB + 600W ARGB 80 PLUS WHITE",
+      "category": "psu",
+      "priceEgp": 2999,
+      "priceIsPlaceholder": false,
+      "originalPriceEgp": null,
+      "stockStatus": "in_stock",
+      "productUrl": "https://elbadrgroupeg.store/xander-velox-argb-600w?path=25",
+      "imageUrl": "https://elbadrgroupeg.store/image/cache/catalog/Xander/FeRwLbDvQa0Ble0blfruGhz29H-250x250.png",
+      "specs": {
+        "template": "opencart",
+        "pageCategory": "case"
+      }
+    },
+    {
+      "retailerId": "elbadr",
+      "externalId": "7621",
+      "name": "Cooler Master MF120 Lite ARGB 120mm Case Fan",
+      "category": "case",
+      "priceEgp": 650,
+      "priceIsPlaceholder": false,
+      "originalPriceEgp": null,
+      "stockStatus": "in_stock",
+      "productUrl": "https://elbadrgroupeg.store/cooler-master-mf120-lite-argb-120mm-fan?path=62",
+      "imageUrl": "https://elbadrgroupeg.store/image/cache/catalog/coolermaster/yMIDaVKOA4fBZJB6o4kPW3QP0Y-250x250.png",
+      "specs": {
+        "template": "opencart",
+        "pageCategory": "cooling"
+      }
+    },
+    {
+      "retailerId": "elbadr",
+      "externalId": "5687",
+      "name": "XPG Vento 120 ARGB Case Fan/Cooler for PC — 9 LEDs, 1200 RPM, 45.3 CFM Fan Airflow - Black",
+      "category": "case",
+      "priceEgp": 800,
+      "priceIsPlaceholder": false,
+      "originalPriceEgp": null,
+      "stockStatus": "in_stock",
+      "productUrl": "https://elbadrgroupeg.store/xpg-vento-120-argb?path=62",
+      "imageUrl": "https://elbadrgroupeg.store/image/cache/catalog/XPG/esEqnvpkrsjkwkf7gj2cB0AjG2-250x250.png",
+      "specs": {
+        "template": "opencart",
+        "pageCategory": "cooling"
+      }
+    },
+    {
+      "retailerId": "elbadr",
+      "externalId": "5682",
+      "name": "XPG Hurricane 120mm ARGB Dual Ring PWM Case Fan - Black",
+      "category": "case",
+      "priceEgp": 950,
+      "priceIsPlaceholder": false,
+      "originalPriceEgp": null,
+      "stockStatus": "in_stock",
+      "productUrl": "https://elbadrgroupeg.store/xpg-hurricane-120mm-argb-black?path=62",
+      "imageUrl": "https://elbadrgroupeg.store/image/cache/catalog/XPG/87lJ2PiRNXI3FMd8MxtbOdcVkT-250x250.png",
+      "specs": {
+        "template": "opencart",
+        "pageCategory": "cooling"
+      }
+    },
+    {
+      "retailerId": "elbadr",
+      "externalId": "5683",
+      "name": "XPG Hurricane 120mm ARGB Dual Ring PWM Case Fan - White",
+      "category": "case",
+      "priceEgp": 950,
+      "priceIsPlaceholder": false,
+      "originalPriceEgp": null,
+      "stockStatus": "in_stock",
+      "productUrl": "https://elbadrgroupeg.store/xpg-hurricane-120mm-argb-white?path=62",
+      "imageUrl": "https://elbadrgroupeg.store/image/cache/catalog/XPG/rNUUfkoSESXqr786nB3m85L91Z-250x250.png",
+      "specs": {
+        "template": "opencart",
+        "pageCategory": "cooling"
+      }
+    },
+    {
+      "retailerId": "elbadr",
+      "externalId": "4954",
+      "name": "Cooler Master Mobius 120P ARGB High Performance Interconnecting Ring Blade Fan, PWM 2400rpm, Loop Dynamic Bearing, ARGB Customizable LEDs for PC Case, Liquid and Air Cooler",
+      "category": "case",
+      "priceEgp": 1199,
+      "priceIsPlaceholder": false,
+      "originalPriceEgp": null,
+      "stockStatus": "in_stock",
+      "productUrl": "https://elbadrgroupeg.store/cooler-master-mobius-120p-argb-high-performance-interconnecting-ring-blade-fan,-pwm-2400rpm,-loop-dynamic-bearing,-argb-customizable-leds-for-pc-case,-liquid-and-air-cooler?path=62",
+      "imageUrl": "https://elbadrgroupeg.store/image/cache/catalog/coolermaster/Cpnh8J7ochct5KJ8UTgeiFWrTR-250x250.png",
+      "specs": {
+        "template": "opencart",
+        "pageCategory": "cooling"
+      }
+    },
+    {
+      "retailerId": "elbadr",
+      "externalId": "6071",
+      "name": "Antec Connect C120R Reverse ARGB PWM Case Fan Black 3PK — Black, 5 Blade, 1800rpm, 43.2CFM, 27.2dBA, Hydraulic Bearing, 4-Pin",
+      "category": "case",
+      "priceEgp": 1250,
+      "priceIsPlaceholder": false,
+      "originalPriceEgp": null,
+      "stockStatus": "in_stock",
+      "productUrl": "https://elbadrgroupeg.store/antec-connect-c120r-reverse-argb?path=62",
+      "imageUrl": "https://elbadrgroupeg.store/image/cache/catalog/Antec/0g8Mq9y5ionwUlxaPkS834AbIV-250x250.png",
+      "specs": {
+        "template": "opencart",
+        "pageCategory": "cooling"
+      }
+    },
+    {
+      "retailerId": "elnekhely",
+      "externalId": "3601",
+      "name": "ID-COOLING DK-03 120mm Hydraulic Bearing CPU Air Cooler",
+      "category": "cooling",
+      "priceEgp": 299,
+      "priceIsPlaceholder": false,
+      "originalPriceEgp": 499,
+      "stockStatus": "in_stock",
+      "productUrl": "https://www.elnekhelytechnology.com/fans-coolers/id-cooling-dk-03",
+      "imageUrl": "https://www.elnekhelytechnology.com/image/cache/catalog/Coolers/ID-COOLING/DK-03/id-cooling-dk-03-120mm-hydraulic-bearing-cpu-air-cooler-350x350w.jpg",
+      "specs": {
+        "template": "opencart",
+        "pageCategory": "cooling"
+      }
+    },
+    {
+      "retailerId": "elbadr",
+      "externalId": "6991",
+      "name": "Thermal Grizzly Minus Pad 8, 120×20×0.5 mm (1 pc) — High-performance thermal pads, pink, electrically insulating (8 kV/mm ASTM D149), Shore 00‑60, V‑0 flammability",
+      "category": "cooling",
+      "priceEgp": 330,
+      "priceIsPlaceholder": false,
+      "originalPriceEgp": null,
+      "stockStatus": "in_stock",
+      "productUrl": "https://elbadrgroupeg.store/thermal-grizzly-minus-pad-8-120-20-0.5-mm-o?path=62",
+      "imageUrl": "https://elbadrgroupeg.store/image/cache/catalog/Thermal-Grizzly/rQ4D0kwWSGwivAHRZzqpbGhy23-250x250.png",
+      "specs": {
+        "template": "opencart",
+        "pageCategory": "cooling"
+      }
+    },
+    {
+      "retailerId": "elbadr",
+      "externalId": "8094",
+      "name": "aigo ICE200 PRO RGB Air CPU Cooler Black – 2 Copper Heat Pipes, 95W TDP, 90mm RGB Fan, Intel LGA1700 / 1200 / 115X & AMD AM5 / AM4",
+      "category": "cooling",
+      "priceEgp": 399,
+      "priceIsPlaceholder": false,
+      "originalPriceEgp": null,
+      "stockStatus": "in_stock",
+      "productUrl": "https://elbadrgroupeg.store/aigo-ice200-pro-rgb-air-cpu-cooler-black?path=62",
+      "imageUrl": "https://elbadrgroupeg.store/image/cache/catalog/darkFlash/BjSjtdePsv7jEMsW7BPkUXg78cRfVp1y3Mnx3wausVyOhtYaV8S4-250x250.jpg",
+      "specs": {
+        "template": "opencart",
+        "pageCategory": "cooling"
+      }
+    },
+    {
+      "retailerId": "elbadr",
+      "externalId": "8052",
+      "name": "Jungle Leopard Galaxy 120mm ARGB Fan Black — Star River Light Strips, Standard Blade, 800-2000 RPM, 62.36 CFM",
+      "category": "cooling",
+      "priceEgp": 399,
+      "priceIsPlaceholder": false,
+      "originalPriceEgp": null,
+      "stockStatus": "in_stock",
+      "productUrl": "https://elbadrgroupeg.store/jungle-leopard-galaxy-120mm-argb-fan-black-standard-blade?path=62",
+      "imageUrl": "https://elbadrgroupeg.store/image/cache/catalog/Jungle-Leopard/B4O5NHxLP0u9OvaD51Sy3QxoweRY2Y70Zq-250x250.jpg",
+      "specs": {
+        "template": "opencart",
+        "pageCategory": "cooling"
+      }
+    },
+    {
+      "retailerId": "elbadr",
+      "externalId": "8061",
+      "name": "Jungle Leopard Prism 4RS Ultra 120mm ARGB Fan Black — Side Infinity Mirror, Reverse Blade, 800-1850 RPM, 58.36 CFM",
+      "category": "cooling",
+      "priceEgp": 399,
+      "priceIsPlaceholder": false,
+      "originalPriceEgp": null,
+      "stockStatus": "in_stock",
+      "productUrl": "https://elbadrgroupeg.store/jungle-leopard-prism-4rs-ultra-120mm-argb-fan-black-reverse-blade?path=62",
+      "imageUrl": "https://elbadrgroupeg.store/image/cache/catalog/Jungle-Leopard/KZp2trYpFhoQo8M4LhRJK9b9g72foh6bm6-250x250.jpg",
+      "specs": {
+        "template": "opencart",
+        "pageCategory": "cooling"
+      }
+    },
+    {
+      "retailerId": "elbadr",
+      "externalId": "8068",
+      "name": "Jungle Leopard USB Hub V2 — 4x USB Ports",
+      "category": "cooling",
+      "priceEgp": 399,
+      "priceIsPlaceholder": false,
+      "originalPriceEgp": null,
+      "stockStatus": "in_stock",
+      "productUrl": "https://elbadrgroupeg.store/jungle-leopard-usb-hub-v2-4x-usb-ports?path=62",
+      "imageUrl": "https://elbadrgroupeg.store/image/cache/catalog/Jungle-Leopard/s7QhgSpjYIOE24dJvwjwS0JhmVZgerOCDVqFuI8Ndj-250x250.png",
+      "specs": {
+        "template": "opencart",
+        "pageCategory": "cooling"
+      }
+    }
+  ]
+}

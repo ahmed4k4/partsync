@@ -1,0 +1,9 @@
+{
+  "_comment": "Client-side SPA fallback only. API requests are sent to the separately deployed backend using VITE_API_BASE_URL.",
+  "rewrites": [
+    {
+      "source": "/((?!api/).*)",
+      "destination": "/index.html"
+    }
+  ]
+}

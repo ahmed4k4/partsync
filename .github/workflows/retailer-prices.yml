@@ -1,0 +1,69 @@
+# Every two days: re-read the three Egyptian retailers' public category pages and
+# commit the refreshed snapshot. Vercel deploys from the commit, so the site's
+# prices update without anyone opening a laptop.
+#
+# Why GitHub Actions and not pg_cron + the Edge Function: the scheduled Edge
+# Function that was meant to do this (migration 009/017) never produced a row,
+# and the stores refuse the bot user-agent it sends. The runner here uses the
+# same public HTTP surface a browser uses, and the run is visible in the Actions
+# tab with the capture summary printed in the log.
+name: Refresh retailer prices
+
+on:
+  schedule:
+    # 03:00 UTC (05:00 Cairo) on odd days of the month: every other day.
+    - cron: '0 3 */2 * *'
+  push:
+    paths:
+      - 'server/scripts/snapshot-retailers.mjs'
+      - '.github/workflows/retailer-prices.yml'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: retailer-price-refresh
+  cancel-in-progress: false
+
+jobs:
+  refresh:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - name: Check out repository
+        uses: actions/checkout@v4
+
+      - name: Set up Node
+        uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+
+      - name: Capture the three retailers
+        run: node server/scripts/snapshot-retailers.mjs --delay 400
+
+      - name: Spot-check the capture against the retailers' own product pages
+        continue-on-error: true
+        run: node server/scripts/verify-live-prices.mjs --sample 18
+
+      - name: Price integrity gate
+        run: node server/scripts/verify-price-integrity.mjs
+
+      # Two agents push to this repository, and a scheduled run can land while
+      # one of them is mid-push. Rebase onto the branch before committing so a
+      # rejected push cannot lose the capture.
+      - name: Rebase onto the current branch
+        run: |
+          for attempt in 1 2 3; do
+            git fetch origin main
+            if git rebase --autostash origin/main; then exit 0; fi
+            git rebase --abort || true
+            sleep 5
+          done
+          exit 1
+
+      - name: Commit the refreshed snapshot
+        uses: stefanzweifel/git-auto-commit-action@v5
+        with:
+          commit_message: 'chore(data): refresh retailer prices'
+          file_pattern: 'client/public/data/retailer_snapshot.json client/public/data/retailer_snapshot_by_category/*.json client/src/services/retailers/bootstrap.json'

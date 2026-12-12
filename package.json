@@ -1,0 +1,24 @@
+{
+  "name": "partsync-pc-builder",
+  "private": true,
+  "version": "1.2.1",
+  "type": "module",
+  "description": "partsync PC Builder monorepo: separate React client and Node API server.",
+  "scripts": {
+    "dev": "node dev.js",
+    "dev:client": "pnpm --dir client dev",
+    "dev:server": "pnpm --dir server dev",
+    "build": "pnpm --dir client build",
+    "preview": "pnpm --dir client preview",
+    "test": "pnpm --dir client test",
+    "test:server": "pnpm --dir server test",
+    "lint": "pnpm --dir client lint",
+    "audit:prices": "node server/scripts/verify-price-integrity.mjs",
+    "audit:smart-builder": "node server/scripts/verify-build-agent-regressions.mjs && node server/scripts/verify-ai-performance.mjs && node server/scripts/verify-builder-ui.mjs && node server/scripts/verify-budget-shortlist.mjs && node server/scripts/verify-ai-error-and-gemini-quota.mjs && node server/scripts/verify-price-integrity.mjs",
+    "audit:all": "node server/scripts/audit-all.mjs",
+    "audit:env": "node server/scripts/audit-env.mjs"
+  },
+  "engines": {
+    "node": ">=22.0.0"
+  }
+}

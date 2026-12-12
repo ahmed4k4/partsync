@@ -1,0 +1,18 @@
+{
+  "name": "partsync-server",
+  "private": true,
+  "version": "1.2.1",
+  "type": "module",
+  "description": "partsync PC Builder API backend.",
+  "scripts": {
+    "dev": "node --env-file-if-exists=.env --watch index.js",
+    "start": "node --env-file-if-exists=.env index.js",
+    "test": "node --test test/*.test.js",
+    "db:push": "supabase db push",
+    "db:reset": "supabase db reset",
+    "functions:deploy:retailer-sync": "supabase functions deploy retailer-sync --no-verify-jwt"
+  },
+  "engines": {
+    "node": ">=22.0.0"
+  }
+}

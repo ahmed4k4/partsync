@@ -1,0 +1,175 @@
+{
+  "categories": {
+    "cpu": "CPU",
+    "gpu": "Graphics Card",
+    "motherboard": "Motherboard",
+    "ram": "Memory",
+    "storage": "Storage",
+    "psu": "Power Supply",
+    "case": "Case",
+    "cooling": "Cooling"
+  },
+  "compat": {
+    "cpu_socket": "CPU socket must match the motherboard.",
+    "cpu_ram_type": "Memory type is not supported by this CPU.",
+    "motherboard_ram_type": "Motherboard does not accept this memory type.",
+    "ram_capacity_max": "Total memory exceeds the motherboard limit.",
+    "gpu_case_length": "The GPU is longer than the case supports.",
+    "cooler_case_height": "The cooler is taller than the case allows.",
+    "cooler_socket": "Cooler has no bracket for this socket.",
+    "psu_gpu_power": "The PSU is below the GPU recommendation plus headroom.",
+    "psu_gpu_connectors": "The PSU lacks the GPU power connectors.",
+    "case_motherboard_form": "Case does not support this board size.",
+    "gpu_slot_blocked": "The GPU may block an expansion slot.",
+    "m2_slots": "All M.2 slots are occupied.",
+    "missing": "{{category}} not selected yet.",
+    "unverified": "Could not verify {{categoryA}} with {{categoryB}} because required specifications are missing."
+  },
+  "categoryDescriptions": {
+    "cpu": "Headroom for gaming, compiling and AI workloads",
+    "motherboard": "Socket, chipset and expansion for your platform",
+    "gpu": "Frames per second and AI inference throughput",
+    "ram": "Capacity and speed for heavy multi-tasking",
+    "storage": "Fast NVMe for games, projects and model weights",
+    "psu": "Clean, quiet headroom above your peak draw",
+    "case": "Airflow, clearance and the look of the build",
+    "cooling": "Keep boost clocks high and the build quiet"
+  },
+  "untitled": "Untitled Build",
+  "useCases": {
+    "gaming": "Gaming",
+    "ai": "AI & ML",
+    "editing": "Video Editing",
+    "programming": "Programming",
+    "workstation": "Workstation",
+    "streaming": "Streaming"
+  },
+  "title": "Assemble your machine",
+  "description": "Pick one part per category. Budget, power draw and completeness update as you go.",
+  "budget": "Budget",
+  "useCaseLabel": "Use case",
+  "filter": "Filter models…",
+  "sort": {
+    "label": "Sort components",
+    "score": "Best score",
+    "priceAsc": "Price low → high",
+    "priceDesc": "Price high → low"
+  },
+  "available": "{{count}} models",
+  "notSelected": "Not selected",
+  "selected": "Selected",
+  "add": "Add",
+  "added": "{{name}} added",
+  "addedHint": "{{category}} slot updated · totals recalculated live.",
+  "removed": "Removed {{name}}",
+  "removedHint": "Slot cleared.",
+  "noMatch": "No parts match that filter",
+  "noMatchHint": "Nothing in {{category}} matches “{{query}}”. Try a broader search.",
+  "resetFilter": "Reset filter",
+  "summary": {
+    "title": "Your build",
+    "compatible": "Compatible",
+    "overBudget": "Over by {{amount}}",
+    "total": "Total",
+    "draw": "Estimated draw",
+    "psuHeadroom": "PSU headroom",
+    "psuFree": "{{watts}} W free",
+    "psuShort": "{{watts}} W short",
+    "budgetLeft": "Budget left",
+    "saveShare": "Save & share build",
+    "askAdvisor": "Ask the advisor",
+    "scoreNote": "Score and compatibility are computed locally from catalogue data and written to the database when you save.",
+    "choose": "Choose a {{category}}",
+    "stalePrices": "One or more selected prices are older than 48 hours or have no verified update time. Confirm them with the retailer.",
+    "invalidPrices": "Remove or replace {{count}} part(s) with an invalid or placeholder price before sharing or saving.",
+    "priceUnavailable": "Price unavailable",
+    "mixedCurrencies": "The selected parts use different currencies. Convert every price to the same currency before building a total.",
+    "errors_one": "{{count}} error",
+    "errors_other": "{{count}} errors",
+    "warnings_one": "{{count}} warning",
+    "warnings_other": "{{count}} warnings"
+  },
+  "banner": {
+    "allCompatible": "All compatible",
+    "allCompatibleMissing": "All selected parts compatible · {{count}} part(s) missing",
+    "unverified": "{{count}} compatibility check(s) could not be verified — review the specifications",
+    "warnings_one": "{{count}} warning — review before buying",
+    "warnings_other": "{{count}} warnings — review before buying",
+    "errors_one": "{{count}} compatibility error — this build won't boot as-is",
+    "errors_other": "{{count}} compatibility errors — this build won't boot as-is"
+  },
+  "aiCta": {
+    "title": "Let the advisor do the first pass",
+    "body": "Describe a budget and workload — the AI drafts the parts list.",
+    "action": "Open AI advisor"
+  },
+  "specs": {
+    "score": "score {{value}}",
+    "estimatedScore": "Relative tier estimated from the model number, not a measured benchmark",
+    "inStock": "Reported in stock by retailer",
+    "limited": "Limited quantity reported by retailer",
+    "outOfStock": "Reported out of stock by retailer",
+    "stockUnknown": "Stock not confirmed",
+    "stockUnknownHint": "The retailer did not publish a stock state; check the product page before purchase.",
+    "stockAsOf": "Catalogue snapshot updated: {{date}}. Stock may have changed.",
+    "compatible": "Compatible with selection",
+    "incompatible": "Incompatible",
+    "unverified": "Not verified",
+    "review": "Review needed",
+    "stockUnknownAsOf": "Stock is not currently confirmed; last checked: {{date}}",
+    "priceStale": "Price data is older than 48 hours. Confirm the current price with the store."
+  },
+  "alerts": {
+    "save": "Save alert",
+    "title": "Price alert",
+    "body": "We'll notify you when the price drops.",
+    "targetPrice": "Target price",
+    "priceDrop": "Price drop",
+    "backInStock": "Back in stock",
+    "created": "Alert created",
+    "signInRequired": "Sign in to create alerts"
+  },
+  "share": {
+    "build": "Share this build",
+    "copied": "Link copied",
+    "copiedHint": "Anyone you send it to opens the exact same parts — no account needed.",
+    "copyFailed": "Copy the link manually",
+    "empty": "Add at least one part first",
+    "cloudCta": "Sign in to sync to the cloud (optional)"
+  },
+  "local": {
+    "banner": "Local workspace",
+    "body": "Your build is saved in this browser only. Sign in to sync across devices.",
+    "restored": "Shared build loaded",
+    "missing": "{{count}} part(s) in that link are no longer in the catalogue."
+  },
+  "buildScore": {
+    "labels": {
+      "compatibility": "Compatibility",
+      "performance": "Performance",
+      "value": "Value",
+      "efficiency": "Efficiency",
+      "upgradability": "Upgradability"
+    },
+    "label": "Build score"
+  },
+  "useCaseDescriptions": {
+    "gaming": "High refresh 1440p / 4K play",
+    "ai": "Local LLMs, training, inference",
+    "editing": "Timeline scrubbing, 4K/8K exports",
+    "programming": "Compiles, containers, IDEs",
+    "workstation": "CAD, simulation, rendering",
+    "streaming": "Encode while you play"
+  },
+  "onlyCompatible": "Show components with no confirmed conflicts",
+  "onlyCompatibleHint": "Hides only parts with a confirmed conflict. Candidates that need more specifications or a related selected part remain visible with a neutral Not verified label instead of disappearing.",
+  "noCompatibleMatch": "No remaining components without a confirmed conflict",
+  "noCompatibleMatchHint": "Every current result has a confirmed conflict. Turn off the filter to inspect the reasons.",
+  "selection": {
+    "compatible": "{{name}} added — no known conflicts",
+    "incompatible": "Cannot add {{name}} — a conflict was found",
+    "unverified": "{{name}} added, but compatibility is unverified",
+    "review": "{{name}} added with a compatibility note",
+    "waitingForParts": "Compatibility cannot be confirmed until the related part is selected and enough specifications/rules are available. The part was added; checks will run again as you complete the build."
+  }
+}
