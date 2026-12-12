@@ -1,5 +1,5 @@
 {
-  "capturedAt": "2026-12-11T09:37:56.843Z",
+  "capturedAt": "2026-12-12T08:45:34.538Z",
   "products": [
     {
       "retailerId": "alfrensia",
@@ -8399,7 +8399,7 @@
       "category": "gpu",
       "priceEgp": 35499,
       "priceIsPlaceholder": false,
-      "originalPriceEgp": 26000,
+      "originalPriceEgp": 10000,
       "stockStatus": "out_of_stock",
       "productUrl": "https://elbadrgroupeg.store/asus-prime-radeon-rx-9060-xt-oc-16gb-gddr6?path=24",
       "imageUrl": "https://elbadrgroupeg.store/image/cache/catalog/Asus/CMRoigD9ctZLfAYVXS9M8lFTjK-250x250.png",
@@ -8623,7 +8623,7 @@
       "category": "gpu",
       "priceEgp": 105000,
       "priceIsPlaceholder": false,
-      "originalPriceEgp": 26000,
+      "originalPriceEgp": 10000,
       "stockStatus": "out_of_stock",
       "productUrl": "https://elbadrgroupeg.store/asus-tuf-gaming-geforce-rtx-4090-oc-edition-24gb-gddr6x-384-bit-memory?path=24",
       "imageUrl": "https://elbadrgroupeg.store/image/cache/catalog/Asus/Iitmi3my8dQWe9rbbH2eY2fK9X-250x250.png",
@@ -9311,7 +9311,7 @@
       "category": "gpu",
       "priceEgp": 16000,
       "priceIsPlaceholder": false,
-      "originalPriceEgp": 26000,
+      "originalPriceEgp": 10000,
       "stockStatus": "out_of_stock",
       "productUrl": "https://elbadrgroupeg.store/gigabyte-rtx-3060-gaming-oc-12g-graphics-card-3-x-windforce-fans-12gb-192-bit-gddr6?path=24",
       "imageUrl": "https://elbadrgroupeg.store/image/cache/catalog/Gigabyte/j1rM6SL67648uzSYqNyYjIDEqMoSf4CSyNGEVar-250x250w.jpg",
@@ -9789,7 +9789,7 @@
       "externalId": "7262",
       "name": "MSI GeForce RTX™ 5070 12G SHADOW 2X OC Graphics Card – 12GB GDDR7, Dual-Fan Cooling, PCIe 5.0, Factory Overclocked",
       "category": "gpu",
-      "priceEgp": 48999,
+      "priceEgp": 49999,
       "priceIsPlaceholder": false,
       "originalPriceEgp": null,
       "stockStatus": "in_stock",

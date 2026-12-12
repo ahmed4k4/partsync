@@ -1,5 +1,5 @@
 {
-  "capturedAt": "2026-12-11T09:37:56.843Z",
+  "capturedAt": "2026-12-12T08:45:34.538Z",
   "products": [
     {
       "retailerId": "alfrensia",
@@ -3390,7 +3390,7 @@
       "category": "cpu",
       "priceEgp": 3500,
       "priceIsPlaceholder": false,
-      "originalPriceEgp": 26000,
+      "originalPriceEgp": 10000,
       "stockStatus": "out_of_stock",
       "productUrl": "https://elbadrgroupeg.store/cpu/amd-ryzen-5-3600",
       "imageUrl": "https://elbadrgroupeg.store/image/cache/catalog/19-113-569-Z08-250x250w.jpg",
@@ -3598,7 +3598,7 @@
       "category": "cpu",
       "priceEgp": 6600,
       "priceIsPlaceholder": false,
-      "originalPriceEgp": 26000,
+      "originalPriceEgp": 10000,
       "stockStatus": "out_of_stock",
       "productUrl": "https://elbadrgroupeg.store/cpu/amd-ryzen-5-5600gt",
       "imageUrl": "https://elbadrgroupeg.store/image/cache/catalog/amd/VG2ZCGFARq4YDBl2QrPu6XnGat-250x250.png",

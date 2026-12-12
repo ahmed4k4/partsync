@@ -1,5 +1,5 @@
 {
-  "capturedAt": "2026-12-11T09:37:56.843Z",
+  "capturedAt": "2026-12-12T08:45:34.538Z",
   "source": "bootstrap subset of retailer_snapshot.json (6 cheapest in-stock listings per category)",
   "retailers": [
     "elbadr",
@@ -231,22 +231,6 @@
       }
     },
     {
-      "retailerId": "elbadr",
-      "externalId": "5850",
-      "name": "MSI A520M-A PRO Gaming Motherboard — AMD Ryzen 5000, AM4, DDR4, PCIe 3.0, SATA 6Gb/s, M.2, USB 3.2 Gen 1, DVI/HDMI, Micro-ATX",
-      "category": "motherboard",
-      "priceEgp": 3250,
-      "priceIsPlaceholder": false,
-      "originalPriceEgp": null,
-      "stockStatus": "in_stock",
-      "productUrl": "https://elbadrgroupeg.store/msi-a520m-a-pro-gaming?path=33",
-      "imageUrl": "https://elbadrgroupeg.store/image/cache/catalog/MSI/bSdjDdpVmyP3jfLMrlXoBURe85-250x250.png",
-      "specs": {
-        "template": "opencart",
-        "pageCategory": "motherboard"
-      }
-    },
-    {
       "retailerId": "elnekhely",
       "externalId": "3464",
       "name": "MSI A520M-A PRO AMD AM4 Micro-ATX Motherboard",
@@ -273,6 +257,22 @@
       "stockStatus": "in_stock",
       "productUrl": "https://elbadrgroupeg.store/gigabyte-a520m-k-v2?path=33",
       "imageUrl": "https://elbadrgroupeg.store/image/cache/catalog/Gigabyte/fwZGhHqnly5MfoFSRtGs7kK0Ws-250x250.png",
+      "specs": {
+        "template": "opencart",
+        "pageCategory": "motherboard"
+      }
+    },
+    {
+      "retailerId": "elbadr",
+      "externalId": "4920",
+      "name": "GIGABYTE H610M K DDR4 LGA1700 MOTHERBOARD",
+      "category": "motherboard",
+      "priceEgp": 3650,
+      "priceIsPlaceholder": false,
+      "originalPriceEgp": null,
+      "stockStatus": "in_stock",
+      "productUrl": "https://elbadrgroupeg.store/gigabyte-h610m-k-ddr4-lga1700-motherboard-pcie-4-0*-design-gen3-x4-m-2-gbe-lan-anti-sulfur-resistor-smart-fan-6?path=33",
+      "imageUrl": "https://elbadrgroupeg.store/image/cache/catalog/Gigabyte/eSj7Tpo5qJSXhrxF2NJVEfaulCguiQ-250x250.png",
       "specs": {
         "template": "opencart",
         "pageCategory": "motherboard"

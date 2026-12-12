@@ -1,6 +1,21 @@
 {
-  "capturedAt": "2026-12-11T09:37:56.843Z",
+  "capturedAt": "2026-12-12T08:45:34.538Z",
   "products": [
+    {
+      "retailerId": "alfrensia",
+      "externalId": "aerocool-b312f-flow-tempered-glass-black-mini-tower-case-with-lux-550w-80-plus-bronze-power-supply-combo",
+      "name": "Aerocool B312F Flow Tempered Glass Black Mini Tower Case With LUX 550W 80 Plus Bronze Power Supply Combo",
+      "category": "case",
+      "priceEgp": 2749,
+      "originalPriceEgp": null,
+      "stockStatus": "unknown",
+      "productUrl": "https://alfrensia.com/en/product/aerocool-b312f-flow-tempered-glass-black-mini-tower-case-with-lux-550w-80-plus-bronze-power-supply-combo/",
+      "imageUrl": "https://alfrensia.com/wp-content/uploads/2026/07/Aerocool-B312F-Flow-Tempered-Glass-Black-Mini-Tower-Case.webp",
+      "specs": {
+        "template": "woocommerce-store-api",
+        "categorySource": "url"
+      }
+    },
     {
       "retailerId": "alfrensia",
       "externalId": "aerocool-b508a-argb-flow-lux-550w-80-plus-bronz-mid-tower-case",
@@ -10998,6 +11013,21 @@
     },
     {
       "retailerId": "alfrensia",
+      "externalId": "xigmatek-sky-m-ii-4-fan-frgb-micro-tower-case-with-x-power-600w-80-plus-white-power-supply-combo",
+      "name": "Xigmatek Sky M II 4 Fan FRGB Micro Tower Case With X-Power 600W 80 Plus White Power Supply Combo",
+      "category": "case",
+      "priceEgp": 2199,
+      "originalPriceEgp": null,
+      "stockStatus": "unknown",
+      "productUrl": "https://alfrensia.com/en/product/xigmatek-sky-m-ii-4-fan-frgb-micro-tower-case-with-x-power-600w-80-plus-white-power-supply-combo/",
+      "imageUrl": "https://alfrensia.com/wp-content/uploads/2026/10/Xigmatek-Sky-M-II-4-Fan-FRGB-Micro-Tower-Case-With-X-Power-600W-80-Plus-White-Power-Supply-Combo.webp",
+      "specs": {
+        "template": "woocommerce-store-api",
+        "categorySource": "url"
+      }
+    },
+    {
+      "retailerId": "alfrensia",
       "externalId": "xigmatek-sun-5-fan-argb-pwm-super-tower-case",
       "name": "Xigmatek Sun 5 Fan Argb PWM Super Tower Case",
       "category": "case",
@@ -13832,7 +13862,7 @@
       "category": "case",
       "priceEgp": 4000,
       "priceIsPlaceholder": false,
-      "originalPriceEgp": 26000,
+      "originalPriceEgp": 10000,
       "stockStatus": "out_of_stock",
       "productUrl": "https://elbadrgroupeg.store/cooler-master-elite-600-argb-atx-mid-tower-case-black?path=25",
       "imageUrl": "https://elbadrgroupeg.store/image/cache/catalog/coolermaster/Aqmpe8gx5e4CHlziZ2kuTj5hu7-250x250.png",
@@ -14888,7 +14918,7 @@
       "category": "case",
       "priceEgp": 4100,
       "priceIsPlaceholder": false,
-      "originalPriceEgp": 26000,
+      "originalPriceEgp": 10000,
       "stockStatus": "out_of_stock",
       "productUrl": "https://elbadrgroupeg.store/corsair-graphite-series-760t-full-tower-windowed-case-black?path=25",
       "imageUrl": "https://elbadrgroupeg.store/image/cache/catalog/760T_three_quarter_hero_up_blk-250x250h.png",
@@ -15112,7 +15142,7 @@
       "category": "case",
       "priceEgp": 2450,
       "priceIsPlaceholder": false,
-      "originalPriceEgp": 26000,
+      "originalPriceEgp": 10000,
       "stockStatus": "in_stock",
       "productUrl": "https://elbadrgroupeg.store/cougar-archon-2-mesh-rgb-mid-tower-case-white?path=25",
       "imageUrl": "https://elbadrgroupeg.store/image/cache/catalog/Cougar/ddpiwrQqPVod63LuSLrI8S2Rbf-250x250.png",
@@ -16232,7 +16262,7 @@
       "category": "case",
       "priceEgp": 4400,
       "priceIsPlaceholder": false,
-      "originalPriceEgp": 26000,
+      "originalPriceEgp": 10000,
       "stockStatus": "out_of_stock",
       "productUrl": "https://elbadrgroupeg.store/gigabyte-c500-panoramic-stealth?path=25",
       "imageUrl": "https://elbadrgroupeg.store/image/cache/catalog/Gigabyte/I8u5Q1QdYDF0WtX1j38wUkgrcj-250x250.png",
@@ -17592,7 +17622,7 @@
       "category": "case",
       "priceEgp": 1950,
       "priceIsPlaceholder": false,
-      "originalPriceEgp": 26000,
+      "originalPriceEgp": 10000,
       "stockStatus": "out_of_stock",
       "productUrl": "https://elbadrgroupeg.store/nzxt-h200-mini-itx-pc-gaming-case-tempered-glass-panel-all-steel-construction-enhanced-cable-management-system-water-cooling-ready-black?path=25",
       "imageUrl": "https://elbadrgroupeg.store/image/cache/catalog/large_380e1cdabdd668d2-250x250.jpg",
@@ -17960,7 +17990,7 @@
       "category": "case",
       "priceEgp": 1200,
       "priceIsPlaceholder": false,
-      "originalPriceEgp": 26000,
+      "originalPriceEgp": 10000,
       "stockStatus": "out_of_stock",
       "productUrl": "https://elbadrgroupeg.store/redragon-grindor-gc-510-mid-tower-case-tempered-glass-mini-itx-microatx-and-atx-support-up-to-6-fans?path=25",
       "imageUrl": "https://elbadrgroupeg.store/image/cache/catalog/Redragon/1wiwOZzPEeKoFVNAwAJTcrnyf4WBD61aqvSBYyxlw-250x250h.jpg",
@@ -18137,7 +18167,7 @@
       "priceEgp": 1250,
       "priceIsPlaceholder": false,
       "originalPriceEgp": null,
-      "stockStatus": "in_stock",
+      "stockStatus": "out_of_stock",
       "productUrl": "https://elbadrgroupeg.store/thermalright-tl-m12qr-x3-120mm-argb-pwm-fan-3-pack?path=62",
       "imageUrl": "https://elbadrgroupeg.store/image/cache/catalog/THERMALRIGHT/anCqk5ufLQ1S3cCeAaGI9kjlq2zs-250x250.jpg",
       "specs": {
