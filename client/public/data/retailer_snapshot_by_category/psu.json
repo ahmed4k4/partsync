@@ -1,5 +1,5 @@
 {
-  "capturedAt": "2026-12-12T08:45:34.538Z",
+  "capturedAt": "2026-12-13T16:59:07.568Z",
   "products": [
     {
       "retailerId": "alfrensia",
@@ -11,6 +11,21 @@
       "stockStatus": "unknown",
       "productUrl": "https://alfrensia.com/en/product/aerocool-aero-bronze-750w-80plus-bronze-power-supply/",
       "imageUrl": "https://alfrensia.com/wp-content/uploads/2026/07/Aerocool-AERO-BRONZE-750W-80Plus-Bronze-Power-Supply.webp",
+      "specs": {
+        "template": "woocommerce-store-api",
+        "categorySource": "url"
+      }
+    },
+    {
+      "retailerId": "alfrensia",
+      "externalId": "aerocool-b312f-flow-tempered-glass-black-mini-tower-case-with-lux-550w-80-plus-bronze-power-supply-combo",
+      "name": "Aerocool B312F Flow Tempered Glass Black Mini Tower Case With LUX 550W 80 Plus Bronze Power Supply Combo",
+      "category": "psu",
+      "priceEgp": 2749,
+      "originalPriceEgp": null,
+      "stockStatus": "unknown",
+      "productUrl": "https://alfrensia.com/en/product/aerocool-b312f-flow-tempered-glass-black-mini-tower-case-with-lux-550w-80-plus-bronze-power-supply-combo/",
+      "imageUrl": "https://alfrensia.com/wp-content/uploads/2026/07/Aerocool-B312F-Flow-Tempered-Glass-Black-Mini-Tower-Case.webp",
       "specs": {
         "template": "woocommerce-store-api",
         "categorySource": "url"
@@ -5373,7 +5388,7 @@
       "category": "psu",
       "priceEgp": 14500,
       "priceIsPlaceholder": false,
-      "originalPriceEgp": 10000,
+      "originalPriceEgp": 1750,
       "stockStatus": "out_of_stock",
       "productUrl": "https://elbadrgroupeg.store/corsair-ax1500i-digital-atx-psu?path=57",
       "imageUrl": "https://elbadrgroupeg.store/image/cache/catalog/17-139-079-Z98-250x250w.jpg",
@@ -6333,7 +6348,7 @@
       "category": "psu",
       "priceEgp": 2350,
       "priceIsPlaceholder": false,
-      "originalPriceEgp": 10000,
+      "originalPriceEgp": 1750,
       "stockStatus": "out_of_stock",
       "productUrl": "https://elbadrgroupeg.store/gigabyte-gp-g750h-750w-atx12v-sli-crossfire-certified-80-plus-gold-certified-modular-active-pfc-power-supply?path=57",
       "imageUrl": "https://elbadrgroupeg.store/image/cache/catalog/17-233-015-01-250x250w.jpg",
@@ -7661,7 +7676,7 @@
       "category": "psu",
       "priceEgp": 6500,
       "priceIsPlaceholder": false,
-      "originalPriceEgp": 10000,
+      "originalPriceEgp": 1750,
       "stockStatus": "out_of_stock",
       "productUrl": "https://elbadrgroupeg.store/xpg-corereactor-ii-850w?path=57",
       "imageUrl": "https://elbadrgroupeg.store/image/cache/catalog/XPG/3ajQxHeLLyi9A1Volfo1GELTu0-250x250.png",

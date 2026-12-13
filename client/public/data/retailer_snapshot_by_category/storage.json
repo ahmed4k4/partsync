@@ -1,5 +1,5 @@
 {
-  "capturedAt": "2026-12-12T08:45:34.538Z",
+  "capturedAt": "2026-12-13T16:59:07.568Z",
   "products": [
     {
       "retailerId": "alfrensia",
@@ -2481,7 +2481,7 @@
       "externalId": "kingston-128gb-usb3-2-flash-drive",
       "name": "Kingston Datatraveler Exodia 128Gb Usb3.2 Flash Drive",
       "category": "storage",
-      "priceEgp": 600,
+      "priceEgp": 575,
       "originalPriceEgp": null,
       "stockStatus": "unknown",
       "productUrl": "https://alfrensia.com/en/product/kingston-128gb-usb3-2-flash-drive/",
@@ -2916,7 +2916,7 @@
       "externalId": "kingston-nv3-1tb-m-2-nvme-internal-solid-state-drive-ssd",
       "name": "Kingston Nv3 1Tb M.2 Nvme Internal Solid State Drive SSD",
       "category": "storage",
-      "priceEgp": 7899,
+      "priceEgp": 7499,
       "originalPriceEgp": null,
       "stockStatus": "unknown",
       "productUrl": "https://alfrensia.com/en/product/kingston-nv3-1tb-m-2-nvme-internal-solid-state-drive-ssd/",
@@ -8485,7 +8485,7 @@
       "originalPriceEgp": null,
       "stockStatus": "unknown",
       "productUrl": "https://alfrensia.com/en/product/samsung-990-evo-1tb-m-2-nvme-internal-solid-state-drive-ssd/",
-      "imageUrl": "https://alfrensia.com/wp-content/uploads/2024/09/Samsung-990-Evo-1Tb-M.2-Nvme-Internal-Solid-State-Drive-SSD.jpg",
+      "imageUrl": "https://alfrensia.com/wp-content/uploads/2025/02/Samsung-990-Evo-1Tb-M.2-Nvme-Internal-Solid-State-Drive-SSD.webp",
       "specs": {
         "template": "woocommerce-store-api",
         "categorySource": "url"
@@ -8545,7 +8545,7 @@
       "originalPriceEgp": null,
       "stockStatus": "unknown",
       "productUrl": "https://alfrensia.com/en/product/samsung-990-evo-plus-4tb-pcie-4-0-nvme-m-2-ssd/",
-      "imageUrl": "https://alfrensia.com/wp-content/uploads/2025/03/1-11.jpg",
+      "imageUrl": "https://alfrensia.com/wp-content/uploads/2025/03/Samsung-990-EVO-Plus-4TB-PCIe-4.0-NVMe-M.2-SSD.webp",
       "specs": {
         "template": "woocommerce-store-api",
         "categorySource": "url"
@@ -8560,7 +8560,7 @@
       "originalPriceEgp": null,
       "stockStatus": "unknown",
       "productUrl": "https://alfrensia.com/en/product/samsung-990-pro-1tb-m-2-nvme-internal-soild-state-drive/",
-      "imageUrl": "https://alfrensia.com/wp-content/uploads/2022/12/01.webp",
+      "imageUrl": "https://alfrensia.com/wp-content/uploads/2025/01/Samsung-990-Pro-1Tb-M.2-Nvme-Internal-Solid-State-Drive-SSD.webp",
       "specs": {
         "template": "woocommerce-store-api",
         "categorySource": "url"
@@ -13839,7 +13839,7 @@
       "category": "storage",
       "priceEgp": 1800,
       "priceIsPlaceholder": false,
-      "originalPriceEgp": null,
+      "originalPriceEgp": 1750,
       "stockStatus": "out_of_stock",
       "productUrl": "https://elbadrgroupeg.store/msi-spatium-s270-480gb-sata-1?path=108",
       "imageUrl": "https://elbadrgroupeg.store/image/cache/catalog/MSI/tQMkgtVrPxiduDvKSo1fXeY39nbtozWAslNJl9xOKl-250x250.png",
@@ -13855,7 +13855,7 @@
       "category": "storage",
       "priceEgp": 3000,
       "priceIsPlaceholder": false,
-      "originalPriceEgp": 10000,
+      "originalPriceEgp": null,
       "stockStatus": "out_of_stock",
       "productUrl": "https://elbadrgroupeg.store/msi-spatium-s270-960gb-sata-1?path=108",
       "imageUrl": "https://elbadrgroupeg.store/image/cache/catalog/MSI/0ywuKiVTzh0CdNP7t04aclenYnTFEMgKvoRmRZglI1-250x250.png",
@@ -14800,7 +14800,7 @@
       "priceEgp": 9900,
       "priceIsPlaceholder": false,
       "originalPriceEgp": null,
-      "stockStatus": "in_stock",
+      "stockStatus": "out_of_stock",
       "productUrl": "https://elbadrgroupeg.store/wd-black-1tb-sn850p-nvme-m.2-ssd?path=108",
       "imageUrl": "https://elbadrgroupeg.store/image/cache/catalog/WD/nTAK7FDVvfgao5sNbeKHwl4ojj-250x250.png",
       "specs": {
@@ -15295,7 +15295,7 @@
       "category": "storage",
       "priceEgp": 1499,
       "priceIsPlaceholder": false,
-      "originalPriceEgp": 10000,
+      "originalPriceEgp": 1750,
       "stockStatus": "out_of_stock",
       "productUrl": "https://elbadrgroupeg.store/xpg-gammix-s11-480gb-3d-nand-nvme-gen3x4-m-2-2280-solid-state-drive?path=108",
       "imageUrl": "https://elbadrgroupeg.store/image/cache/catalog/71PIWB+-PKL._SL1500_-250x250.jpg",
