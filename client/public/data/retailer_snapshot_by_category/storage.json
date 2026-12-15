@@ -1,5 +1,5 @@
 {
-  "capturedAt": "2026-12-13T16:59:07.568Z",
+  "capturedAt": "2026-12-15T22:35:53.118Z",
   "products": [
     {
       "retailerId": "alfrensia",
@@ -2395,7 +2395,7 @@
       "originalPriceEgp": null,
       "stockStatus": "unknown",
       "productUrl": "https://alfrensia.com/en/product/kingston-a400-120gb-m2-internal-soild-state-drive/",
-      "imageUrl": "https://alfrensia.com/wp-content/uploads/2025/01/KINGSTON-A400-480-GB-M2-INTERNAL-SOILD-STATE.jpg",
+      "imageUrl": null,
       "specs": {
         "template": "woocommerce-store-api",
         "categorySource": "url"
@@ -5001,7 +5001,7 @@
       "externalId": "msi-spatium-m450-500gb-v1-pcie-gen4-nvme-m-2-2280-internal-solid-state-drive-ssd",
       "name": "MSI SPATIUM M450 500GB V1 PCIe Gen4 NVMe M.2 2280 Internal Solid State Drive SSD",
       "category": "storage",
-      "priceEgp": 4999,
+      "priceEgp": 4799,
       "originalPriceEgp": null,
       "stockStatus": "unknown",
       "productUrl": "https://alfrensia.com/en/product/msi-spatium-m450-500gb-v1-pcie-gen4-nvme-m-2-2280-internal-solid-state-drive-ssd/",
@@ -10450,7 +10450,7 @@
       "originalPriceEgp": null,
       "stockStatus": "unknown",
       "productUrl": "https://alfrensia.com/en/product/ugreen-cm400-90264-m2-nvme-sata-ssd-enclosure-10gbps-usb-c-grey/",
-      "imageUrl": "https://alfrensia.com/wp-content/uploads/2026/11/ugreen-cm400-90264-m2-ssd-enclosure-main.jpg",
+      "imageUrl": "https://alfrensia.com/wp-content/uploads/2026/11/UGREEN-CM400-90264-M.2-NVMe-SATA-10Gbps-USB-C-Grey-Enclosure-With-Silicone-Case.webp",
       "specs": {
         "template": "woocommerce-store-api",
         "categorySource": "url"
@@ -10465,7 +10465,7 @@
       "originalPriceEgp": null,
       "stockStatus": "unknown",
       "productUrl": "https://alfrensia.com/en/product/ugreen-cm465-30715-pcie-4-0-x16-to-m-2-nvme-expansion-black-card/",
-      "imageUrl": "https://alfrensia.com/wp-content/uploads/2026/11/ugreen-cm465-30715-pcie-nvme-expansion-card.png",
+      "imageUrl": "https://alfrensia.com/wp-content/uploads/2026/11/UGREEN-CM465-30715-PCIe-4.0-x16-To-M.2-NVMe-Expansion-Black-Card.webp",
       "specs": {
         "template": "woocommerce-store-api",
         "categorySource": "url"
@@ -10480,7 +10480,7 @@
       "originalPriceEgp": null,
       "stockStatus": "unknown",
       "productUrl": "https://alfrensia.com/en/product/ugreen-cm578-15512-m-2-nvme-10gbps-usb-c-aluminium-grey-enclosure/",
-      "imageUrl": "https://alfrensia.com/wp-content/uploads/2026/11/ugreen-cm578-15512-nvme-enclosure.jpg",
+      "imageUrl": "https://alfrensia.com/wp-content/uploads/2026/11/UGREEN-CM578-15512-M.2-NVMe-10Gbps-USB-C-Aluminium-Grey-Enclosure.webp",
       "specs": {
         "template": "woocommerce-store-api",
         "categorySource": "url"
@@ -12866,7 +12866,7 @@
       "originalPriceEgp": null,
       "stockStatus": "out_of_stock",
       "productUrl": "https://elbadrgroupeg.store/990-evo-pcie-4.0-nvme-m.2-ssd-1tb?path=108",
-      "imageUrl": "https://elbadrgroupeg.store/image/cache/catalog/Samsung/12fSytjYebVyFHha09CxLifAAU-250x250.png",
+      "imageUrl": "https://elbadrgroupeg.store/image/cache/catalog/Samsung/12fSytjYebVyFHha09CxLifAAU-250x250.png.webp",
       "specs": {
         "template": "opencart",
         "pageCategory": "storage"
@@ -12882,7 +12882,7 @@
       "originalPriceEgp": null,
       "stockStatus": "out_of_stock",
       "productUrl": "https://elbadrgroupeg.store/acer-fa100-256gb-m-2-nvme-pcie-gen3-x-4-ssd?path=108",
-      "imageUrl": "https://elbadrgroupeg.store/image/cache/catalog/Acer/CWSh3WtDVm5uh65DDLreDCFhkQ6x9mSrkHyfOrITaTPYL-250x250.jpg",
+      "imageUrl": "https://elbadrgroupeg.store/image/cache/catalog/Acer/CWSh3WtDVm5uh65DDLreDCFhkQ6x9mSrkHyfOrITaTPYL-250x250.jpg.webp",
       "specs": {
         "template": "opencart",
         "pageCategory": "storage"
@@ -12898,7 +12898,7 @@
       "originalPriceEgp": null,
       "stockStatus": "out_of_stock",
       "productUrl": "https://elbadrgroupeg.store/acer-re100-1tb?path=108",
-      "imageUrl": "https://elbadrgroupeg.store/image/cache/catalog/Acer/7aBqqgWphMz7RnrXG1rhiIF6kw-250x250.png",
+      "imageUrl": "https://elbadrgroupeg.store/image/cache/catalog/Acer/7aBqqgWphMz7RnrXG1rhiIF6kw-250x250.png.webp",
       "specs": {
         "template": "opencart",
         "pageCategory": "storage"
@@ -12914,7 +12914,7 @@
       "originalPriceEgp": 7500,
       "stockStatus": "out_of_stock",
       "productUrl": "https://elbadrgroupeg.store/sc750-1000g-ccbk?path=108",
-      "imageUrl": "https://elbadrgroupeg.store/image/cache/catalog/ADATA/wtkUdgrBaiXY80zZujsJWLDTXgr1wLPks408qtOdlU-250x250.png",
+      "imageUrl": "https://elbadrgroupeg.store/image/cache/catalog/ADATA/wtkUdgrBaiXY80zZujsJWLDTXgr1wLPks408qtOdlU-250x250.png.webp",
       "specs": {
         "template": "opencart",
         "pageCategory": "storage"
@@ -12930,7 +12930,7 @@
       "originalPriceEgp": null,
       "stockStatus": "out_of_stock",
       "productUrl": "https://elbadrgroupeg.store/sc750-500g-ccbk?path=108",
-      "imageUrl": "https://elbadrgroupeg.store/image/cache/catalog/ADATA/ZiLel6VGWL4N5IqQrCcLRsv3iw-250x250.png",
+      "imageUrl": "https://elbadrgroupeg.store/image/cache/catalog/ADATA/ZiLel6VGWL4N5IqQrCcLRsv3iw-250x250.png.webp",
       "specs": {
         "template": "opencart",
         "pageCategory": "storage"
@@ -12946,7 +12946,7 @@
       "originalPriceEgp": null,
       "stockStatus": "in_stock",
       "productUrl": "https://elbadrgroupeg.store/apacer-as2280p4-256gb-nvme-ssd?path=108",
-      "imageUrl": "https://elbadrgroupeg.store/image/cache/catalog/products_2026/U5XUc2fuV03DHsIO8FHtoDSZktDNAo868Nl1uYq9NCEwu0nqL-250x250.jpg",
+      "imageUrl": "https://elbadrgroupeg.store/image/cache/catalog/products_2026/U5XUc2fuV03DHsIO8FHtoDSZktDNAo868Nl1uYq9NCEwu0nqL-250x250.jpg.webp",
       "specs": {
         "template": "opencart",
         "pageCategory": "storage"
@@ -12962,7 +12962,7 @@
       "originalPriceEgp": 2950,
       "stockStatus": "in_stock",
       "productUrl": "https://elbadrgroupeg.store/apacer-as350x-256gb-sata-ssd?path=108",
-      "imageUrl": "https://elbadrgroupeg.store/image/cache/catalog/Apacer/fRIbCMiYHb4naKU74Lh0NqJ7zhKabWxAhp0xfFDPZBgVzh6p-250x250.jpg",
+      "imageUrl": "https://elbadrgroupeg.store/image/cache/catalog/Apacer/fRIbCMiYHb4naKU74Lh0NqJ7zhKabWxAhp0xfFDPZBgVzh6p-250x250.jpg.webp",
       "specs": {
         "template": "opencart",
         "pageCategory": "storage"
@@ -12978,7 +12978,7 @@
       "originalPriceEgp": 4650,
       "stockStatus": "in_stock",
       "productUrl": "https://elbadrgroupeg.store/apacer-as350x-512gb-sata-ssd?path=108",
-      "imageUrl": "https://elbadrgroupeg.store/image/cache/catalog/Apacer/sIUgwF8Q8MH3EbKfmULEMrY9Ak9q2m9iGsblzUOH59DC8U82-250x250.jpg",
+      "imageUrl": "https://elbadrgroupeg.store/image/cache/catalog/Apacer/sIUgwF8Q8MH3EbKfmULEMrY9Ak9q2m9iGsblzUOH59DC8U82-250x250.jpg.webp",
       "specs": {
         "template": "opencart",
         "pageCategory": "storage"
@@ -12994,7 +12994,7 @@
       "originalPriceEgp": null,
       "stockStatus": "out_of_stock",
       "productUrl": "https://elbadrgroupeg.store/corsair-force-mp600-m-2-2280-1tb-pci-express-gen-4-0-x4-nvme-3d-tlc-internal-solid-state-drive?path=108",
-      "imageUrl": "https://elbadrgroupeg.store/image/cache/catalog/Corsair/caWxofj5UY2YSQr18aKcfD60XqFrvBdxDdjEqlM-250x250w.jpg",
+      "imageUrl": "https://elbadrgroupeg.store/image/cache/catalog/Corsair/caWxofj5UY2YSQr18aKcfD60XqFrvBdxDdjEqlM-250x250w.jpg.webp",
       "specs": {
         "template": "opencart",
         "pageCategory": "storage"
@@ -13010,7 +13010,7 @@
       "originalPriceEgp": null,
       "stockStatus": "out_of_stock",
       "productUrl": "https://elbadrgroupeg.store/corsair-force-mp600-m-2-2280-1tb-pci-express-gen-4-0-x4-nvme-3d-tlc-internal-solid-state-drive-1?path=108",
-      "imageUrl": "https://elbadrgroupeg.store/image/cache/catalog/Corsair/rSaIzhDy9VoNSRqupiSbnCGITN3sPqGEnK0Zmlr-250x250w.jpg",
+      "imageUrl": "https://elbadrgroupeg.store/image/cache/catalog/Corsair/rSaIzhDy9VoNSRqupiSbnCGITN3sPqGEnK0Zmlr-250x250w.jpg.webp",
       "specs": {
         "template": "opencart",
         "pageCategory": "storage"
@@ -13026,7 +13026,7 @@
       "originalPriceEgp": null,
       "stockStatus": "out_of_stock",
       "productUrl": "https://elbadrgroupeg.store/corsair-force-series-mp510-240gb-nvme-pcie-gen3-x4-m-2-ssd-solid-state-storage-up-to-3-480mb-s?path=108",
-      "imageUrl": "https://elbadrgroupeg.store/image/cache/catalog/71ymSBi0wlL._SL1500_-250x250w.jpg",
+      "imageUrl": "https://elbadrgroupeg.store/image/cache/catalog/71ymSBi0wlL._SL1500_-250x250w.jpg.webp",
       "specs": {
         "template": "opencart",
         "pageCategory": "storage"
@@ -13042,7 +13042,7 @@
       "originalPriceEgp": null,
       "stockStatus": "out_of_stock",
       "productUrl": "https://elbadrgroupeg.store/corsair-force-series-mp510-480gb-nvme-pcie-gen3-x4-m-2-ssd-solid-state-storage-up-to-3-480mb-s?path=108",
-      "imageUrl": "https://elbadrgroupeg.store/image/cache/catalog/20-236-477-V04-250x250w.jpg",
+      "imageUrl": "https://elbadrgroupeg.store/image/cache/catalog/20-236-477-V04-250x250w.jpg.webp",
       "specs": {
         "template": "opencart",
         "pageCategory": "storage"
@@ -13058,7 +13058,7 @@
       "originalPriceEgp": null,
       "stockStatus": "out_of_stock",
       "productUrl": "https://elbadrgroupeg.store/corsair-force-series-mp510-960gb-nvme-pcie-gen3-x4-m-2-ssd-solid-state-storage-up-to-3-480mb-s?path=108",
-      "imageUrl": "https://elbadrgroupeg.store/image/cache/catalog/20-236-477-V04-250x250w.jpg",
+      "imageUrl": "https://elbadrgroupeg.store/image/cache/catalog/20-236-477-V04-250x250w.jpg.webp",
       "specs": {
         "template": "opencart",
         "pageCategory": "storage"
@@ -13074,7 +13074,7 @@
       "originalPriceEgp": null,
       "stockStatus": "out_of_stock",
       "productUrl": "https://elbadrgroupeg.store/crucial-e100-pcie-gen4-nvme-m2-ssd-1tb?path=108",
-      "imageUrl": "https://elbadrgroupeg.store/image/cache/catalog/Crucial/SYwlmC3hiJOceSkboqT8aS7uhy-250x250.png",
+      "imageUrl": "https://elbadrgroupeg.store/image/cache/catalog/Crucial/SYwlmC3hiJOceSkboqT8aS7uhy-250x250.png.webp",
       "specs": {
         "template": "opencart",
         "pageCategory": "storage"
@@ -13090,7 +13090,7 @@
       "originalPriceEgp": null,
       "stockStatus": "in_stock",
       "productUrl": "https://elbadrgroupeg.store/crucial-e100-480gb-m2-nvme-gen4-ssd?path=108",
-      "imageUrl": "https://elbadrgroupeg.store/image/cache/catalog/Crucial/i8qJXnGdJHZ13or7IbkxdSznka-250x250.png",
+      "imageUrl": "https://elbadrgroupeg.store/image/cache/catalog/Crucial/i8qJXnGdJHZ13or7IbkxdSznka-250x250.png.webp",
       "specs": {
         "template": "opencart",
         "pageCategory": "storage"
@@ -13106,7 +13106,7 @@
       "originalPriceEgp": null,
       "stockStatus": "out_of_stock",
       "productUrl": "https://elbadrgroupeg.store/crucial-p3-1tb-pcie-3-0-3d-nand-nvme-m-2-ssd-up-to-3500mb-s?path=108",
-      "imageUrl": "https://elbadrgroupeg.store/image/cache/catalog/Crucial/BndbMpTQqBlheCcHF1yHXeU72gBLHBXke14USOs-250x250w.jpg",
+      "imageUrl": "https://elbadrgroupeg.store/image/cache/catalog/Crucial/BndbMpTQqBlheCcHF1yHXeU72gBLHBXke14USOs-250x250w.jpg.webp",
       "specs": {
         "template": "opencart",
         "pageCategory": "storage"
@@ -13122,7 +13122,7 @@
       "originalPriceEgp": null,
       "stockStatus": "out_of_stock",
       "productUrl": "https://elbadrgroupeg.store/crucial-p3-plus-1tb-pcie-4-0-nvme-m-2-ssd?path=108",
-      "imageUrl": "https://elbadrgroupeg.store/image/cache/catalog/Crucial/bWHPD8usxFZZ7e6AR2eqyM2SY6D8YWa06pYmtnBS93-250x250.png",
+      "imageUrl": "https://elbadrgroupeg.store/image/cache/catalog/Crucial/bWHPD8usxFZZ7e6AR2eqyM2SY6D8YWa06pYmtnBS93-250x250.png.webp",
       "specs": {
         "template": "opencart",
         "pageCategory": "storage"
@@ -13138,7 +13138,7 @@
       "originalPriceEgp": 2500,
       "stockStatus": "out_of_stock",
       "productUrl": "https://elbadrgroupeg.store/dahua-500gb-2-5-dhi-ssd-c800as500g?path=108",
-      "imageUrl": "https://elbadrgroupeg.store/image/cache/catalog/DAHUA/ljKzWYyZM5OnlAL0cn4GzjiK2AUI0Bl7K23OluPz-250x250.png",
+      "imageUrl": "https://elbadrgroupeg.store/image/cache/catalog/DAHUA/ljKzWYyZM5OnlAL0cn4GzjiK2AUI0Bl7K23OluPz-250x250.png.webp",
       "specs": {
         "template": "opencart",
         "pageCategory": "storage"
@@ -13154,7 +13154,7 @@
       "originalPriceEgp": null,
       "stockStatus": "out_of_stock",
       "productUrl": "https://elbadrgroupeg.store/gigabyte-aorus-gen4-7000e-ssd-1tb-m2-nvme-pcie4?path=108",
-      "imageUrl": "https://elbadrgroupeg.store/image/cache/catalog/Gigabyte/g1OVtfQV9XYHDqTIlK9fO4kkSy-250x250.png",
+      "imageUrl": "https://elbadrgroupeg.store/image/cache/catalog/Gigabyte/g1OVtfQV9XYHDqTIlK9fO4kkSy-250x250.png.webp",
       "specs": {
         "template": "opencart",
         "pageCategory": "storage"
@@ -13170,7 +13170,7 @@
       "originalPriceEgp": null,
       "stockStatus": "out_of_stock",
       "productUrl": "https://elbadrgroupeg.store/gigabyte-aorus-gen4-7300-1tb-pcie-4-nvme-ssd?path=108",
-      "imageUrl": "https://elbadrgroupeg.store/image/cache/catalog/products_2026/LXPnZKUq0FdSLdLDIFOCafKyS2-250x250.png",
+      "imageUrl": "https://elbadrgroupeg.store/image/cache/catalog/products_2026/LXPnZKUq0FdSLdLDIFOCafKyS2-250x250.png.webp",
       "specs": {
         "template": "opencart",
         "pageCategory": "storage"
@@ -13186,7 +13186,7 @@
       "originalPriceEgp": null,
       "stockStatus": "out_of_stock",
       "productUrl": "https://elbadrgroupeg.store/gigabyte-aorus-gen4-7300-ssd-1tb-m2-nvme-pcie4?path=108",
-      "imageUrl": "https://elbadrgroupeg.store/image/cache/catalog/Gigabyte/lwBkhyb0XIrMRwVigqiLZGMUpI-250x250.png",
+      "imageUrl": "https://elbadrgroupeg.store/image/cache/catalog/Gigabyte/lwBkhyb0XIrMRwVigqiLZGMUpI-250x250.png.webp",
       "specs": {
         "template": "opencart",
         "pageCategory": "storage"
@@ -13202,7 +13202,7 @@
       "originalPriceEgp": null,
       "stockStatus": "out_of_stock",
       "productUrl": "https://elbadrgroupeg.store/gigabyte-aorus-gen4-7300-ssd-2tb-m2-nvme-pcie4?path=108",
-      "imageUrl": "https://elbadrgroupeg.store/image/cache/catalog/Gigabyte/dRR7ptMOdqkAomtn1i5e5OxcKP-250x250.png",
+      "imageUrl": "https://elbadrgroupeg.store/image/cache/catalog/Gigabyte/dRR7ptMOdqkAomtn1i5e5OxcKP-250x250.png.webp",
       "specs": {
         "template": "opencart",
         "pageCategory": "storage"
@@ -13218,7 +13218,7 @@
       "originalPriceEgp": null,
       "stockStatus": "in_stock",
       "productUrl": "https://elbadrgroupeg.store/gigabyte-aorus-gen5-14000-ssd-1tb-m2-nvme-pcie5?path=108",
-      "imageUrl": "https://elbadrgroupeg.store/image/cache/catalog/Gigabyte/JJOuScbvSSAkQPsQeEPInG5Dlr-250x250.png",
+      "imageUrl": "https://elbadrgroupeg.store/image/cache/catalog/Gigabyte/JJOuScbvSSAkQPsQeEPInG5Dlr-250x250.png.webp",
       "specs": {
         "template": "opencart",
         "pageCategory": "storage"
@@ -13234,7 +13234,7 @@
       "originalPriceEgp": null,
       "stockStatus": "in_stock",
       "productUrl": "https://elbadrgroupeg.store/gigabyte-aorus-gen5-14000-ssd-2tb-m2-nvme-pcie5?path=108",
-      "imageUrl": "https://elbadrgroupeg.store/image/cache/catalog/products_2026/XBFSgCv54SlUzkObrglL8HVVyc-250x250.png",
+      "imageUrl": "https://elbadrgroupeg.store/image/cache/catalog/products_2026/XBFSgCv54SlUzkObrglL8HVVyc-250x250.png.webp",
       "specs": {
         "template": "opencart",
         "pageCategory": "storage"
@@ -13250,7 +13250,7 @@
       "originalPriceEgp": null,
       "stockStatus": "out_of_stock",
       "productUrl": "https://elbadrgroupeg.store/gigabyte-gen4-4000e-ssd-1tb-m2-nvme-pcie4?path=108",
-      "imageUrl": "https://elbadrgroupeg.store/image/cache/catalog/Gigabyte/oVGUi8Nu3TY3MdAPbTyzGW0XdI-250x250.png",
+      "imageUrl": "https://elbadrgroupeg.store/image/cache/catalog/Gigabyte/oVGUi8Nu3TY3MdAPbTyzGW0XdI-250x250.png.webp",
       "specs": {
         "template": "opencart",
         "pageCategory": "storage"
@@ -13266,7 +13266,7 @@
       "originalPriceEgp": null,
       "stockStatus": "out_of_stock",
       "productUrl": "https://elbadrgroupeg.store/gigabyte-gen4-4000e-ssd-250gb-g440e250g?path=108",
-      "imageUrl": "https://elbadrgroupeg.store/image/cache/catalog/Gigabyte/MlNxcgGBrlFAiUqQo1i9jsAa44p88z8MvhOIKfW43j-250x250.png",
+      "imageUrl": "https://elbadrgroupeg.store/image/cache/catalog/Gigabyte/MlNxcgGBrlFAiUqQo1i9jsAa44p88z8MvhOIKfW43j-250x250.png.webp",
       "specs": {
         "template": "opencart",
         "pageCategory": "storage"
@@ -13282,7 +13282,7 @@
       "originalPriceEgp": null,
       "stockStatus": "out_of_stock",
       "productUrl": "https://elbadrgroupeg.store/gigabyte-gen4-4000e-ssd-500gb-m2-nvme-pcie4?path=108",
-      "imageUrl": "https://elbadrgroupeg.store/image/cache/catalog/Gigabyte/2JsEMMneqVDbnYljpb6TIoaimj-250x250.png",
+      "imageUrl": "https://elbadrgroupeg.store/image/cache/catalog/Gigabyte/2JsEMMneqVDbnYljpb6TIoaimj-250x250.png.webp",
       "specs": {
         "template": "opencart",
         "pageCategory": "storage"
@@ -13298,7 +13298,7 @@
       "originalPriceEgp": 4250,
       "stockStatus": "in_stock",
       "productUrl": "https://elbadrgroupeg.store/hiksemi-wave-p-512gb-nvme-ssd?path=108",
-      "imageUrl": "https://elbadrgroupeg.store/image/cache/catalog/HIKVISION/as6ZEuXi7aPTihugpMuBoC7dirnjXmoWrnqHhEQN9aommeXlqDoEYYn9Spyz-250x250.jpg",
+      "imageUrl": "https://elbadrgroupeg.store/image/cache/catalog/HIKVISION/as6ZEuXi7aPTihugpMuBoC7dirnjXmoWrnqHhEQN9aommeXlqDoEYYn9Spyz-250x250.jpg.webp",
       "specs": {
         "template": "opencart",
         "pageCategory": "storage"
@@ -13314,7 +13314,7 @@
       "originalPriceEgp": null,
       "stockStatus": "out_of_stock",
       "productUrl": "https://elbadrgroupeg.store/kingston-xs2000-portable-ssd-4tb-usb-3-2-gen-2x2?path=108",
-      "imageUrl": "https://elbadrgroupeg.store/image/cache/catalog/Kingston/ZxHZ2E6ohAq9x9KTzOvmkfwoaP-250x250.png",
+      "imageUrl": "https://elbadrgroupeg.store/image/cache/catalog/Kingston/ZxHZ2E6ohAq9x9KTzOvmkfwoaP-250x250.png.webp",
       "specs": {
         "template": "opencart",
         "pageCategory": "storage"
@@ -13330,7 +13330,7 @@
       "originalPriceEgp": null,
       "stockStatus": "in_stock",
       "productUrl": "https://elbadrgroupeg.store/lexar-nm610pro-2tb?path=108",
-      "imageUrl": "https://elbadrgroupeg.store/image/cache/catalog/Lexar/fz5P6j8dJmAnjpdVWYkMhUwMHxP6ijZI9lvBHjKkG6ALbvFVkksG4-250x250.jpg",
+      "imageUrl": "https://elbadrgroupeg.store/image/cache/catalog/Lexar/fz5P6j8dJmAnjpdVWYkMhUwMHxP6ijZI9lvBHjKkG6ALbvFVkksG4-250x250.jpg.webp",
       "specs": {
         "template": "opencart",
         "pageCategory": "storage"
@@ -13346,7 +13346,7 @@
       "originalPriceEgp": null,
       "stockStatus": "out_of_stock",
       "productUrl": "https://elbadrgroupeg.store/lexar-nm620-m-2-2280-nvme-ssd-256gb-up-to-3300mb-s-read-1300mb-s-write?path=108",
-      "imageUrl": "https://elbadrgroupeg.store/image/cache/catalog/Lexar/HnJ0mlAM3hn29gIu5pUnfMRTFFnQVUg0p4ywJ0IPQICF1NGm-250x250w.jpg",
+      "imageUrl": "https://elbadrgroupeg.store/image/cache/catalog/Lexar/HnJ0mlAM3hn29gIu5pUnfMRTFFnQVUg0p4ywJ0IPQICF1NGm-250x250w.jpg.webp",
       "specs": {
         "template": "opencart",
         "pageCategory": "storage"
@@ -13362,7 +13362,7 @@
       "originalPriceEgp": null,
       "stockStatus": "out_of_stock",
       "productUrl": "https://elbadrgroupeg.store/lexar-nm620-m.2-2280-pcie-gen3-x-4-nvme-ssd-internal-solid-state-drive-512gb-(3500mb-s-read-2400mb-s-write)?path=108",
-      "imageUrl": "https://elbadrgroupeg.store/image/cache/catalog/Lexar/5DTJtPcYgsfTuelTXt6ykM70oaIpp7Yr0xuZetS8d-250x250.png",
+      "imageUrl": "https://elbadrgroupeg.store/image/cache/catalog/Lexar/5DTJtPcYgsfTuelTXt6ykM70oaIpp7Yr0xuZetS8d-250x250.png.webp",
       "specs": {
         "template": "opencart",
         "pageCategory": "storage"
@@ -13378,7 +13378,7 @@
       "originalPriceEgp": null,
       "stockStatus": "out_of_stock",
       "productUrl": "https://elbadrgroupeg.store/lexar-nm710-ssd-1tb-pcie-gen4?path=108",
-      "imageUrl": "https://elbadrgroupeg.store/image/cache/catalog/Lexar/Sqfnbn1VdRnbIDWVNftEWAsCR4-250x250.png",
+      "imageUrl": "https://elbadrgroupeg.store/image/cache/catalog/Lexar/Sqfnbn1VdRnbIDWVNftEWAsCR4-250x250.png.webp",
       "specs": {
         "template": "opencart",
         "pageCategory": "storage"
@@ -13394,7 +13394,7 @@
       "originalPriceEgp": null,
       "stockStatus": "out_of_stock",
       "productUrl": "https://elbadrgroupeg.store/lnm790x512g-rnnng?path=108",
-      "imageUrl": "https://elbadrgroupeg.store/image/cache/catalog/products_2024/ilgPCvEqiLhvTotL3FZG549HTdWY2QhlnIuV3Bufe-250x250.png",
+      "imageUrl": "https://elbadrgroupeg.store/image/cache/catalog/products_2024/ilgPCvEqiLhvTotL3FZG549HTdWY2QhlnIuV3Bufe-250x250.png.webp",
       "specs": {
         "template": "opencart",
         "pageCategory": "storage"
@@ -13410,7 +13410,7 @@
       "originalPriceEgp": null,
       "stockStatus": "out_of_stock",
       "productUrl": "https://elbadrgroupeg.store/lexar-nm790-m.2-2280-pcie-gen-4-4-nvme-ssd-internal-solid-state-drive-1tb-(7400mb-s-read-6500mb-s-write)?path=108",
-      "imageUrl": "https://elbadrgroupeg.store/image/cache/catalog/products_2024/rSkw9CW9LvQ7Z3PwzWhHiO5B7YJ9IWI6unwRZeAti-250x250.png",
+      "imageUrl": "https://elbadrgroupeg.store/image/cache/catalog/products_2024/rSkw9CW9LvQ7Z3PwzWhHiO5B7YJ9IWI6unwRZeAti-250x250.png.webp",
       "specs": {
         "template": "opencart",
         "pageCategory": "storage"
@@ -13426,7 +13426,7 @@
       "originalPriceEgp": null,
       "stockStatus": "out_of_stock",
       "productUrl": "https://elbadrgroupeg.store/lexar-nm790-m.2-2280-pcie-gen-4-4-nvme-ssd-internal-solid-state-drive-2tb-(7400mb-s-read-6500mb-s-write)?path=108",
-      "imageUrl": "https://elbadrgroupeg.store/image/cache/catalog/Lexar/KYhkZg8AYK01hygZRr1qUYhMiIc4CP2N8j1JVMsts-250x250.png",
+      "imageUrl": "https://elbadrgroupeg.store/image/cache/catalog/Lexar/KYhkZg8AYK01hygZRr1qUYhMiIc4CP2N8j1JVMsts-250x250.png.webp",
       "specs": {
         "template": "opencart",
         "pageCategory": "storage"
@@ -13442,7 +13442,7 @@
       "originalPriceEgp": null,
       "stockStatus": "out_of_stock",
       "productUrl": "https://elbadrgroupeg.store/lexar-nm790-m.2-2280-pcie-gen-4-4-nvme-ssd-internal-solid-state-drive-4tb?path=108",
-      "imageUrl": "https://elbadrgroupeg.store/image/cache/catalog/products_2024/SMz4l7HLwksDxfXZnMufvKrJfJHuV4qRzqI9Z6kfC-250x250.png",
+      "imageUrl": "https://elbadrgroupeg.store/image/cache/catalog/products_2024/SMz4l7HLwksDxfXZnMufvKrJfJHuV4qRzqI9Z6kfC-250x250.png.webp",
       "specs": {
         "template": "opencart",
         "pageCategory": "storage"
@@ -13458,7 +13458,7 @@
       "originalPriceEgp": 7900,
       "stockStatus": "out_of_stock",
       "productUrl": "https://elbadrgroupeg.store/lexar-nm790-ssd-1tb-pcie-gen4-nvme-m.2-2280-internal-solid-state-drive,-up-to-7400mb-s,-compatible-with-ps5,-for-gamers-and-creators?path=108",
-      "imageUrl": "https://elbadrgroupeg.store/image/cache/catalog/Lexar/PF9KlcM3hOKrq4Br4qoGM7EGTU-250x250.png",
+      "imageUrl": "https://elbadrgroupeg.store/image/cache/catalog/Lexar/PF9KlcM3hOKrq4Br4qoGM7EGTU-250x250.png.webp",
       "specs": {
         "template": "opencart",
         "pageCategory": "storage"
@@ -13474,7 +13474,7 @@
       "originalPriceEgp": 10500,
       "stockStatus": "out_of_stock",
       "productUrl": "https://elbadrgroupeg.store/lexar-nm790-ssd-2tb-pcie-gen4-nvme-m.2-2280-internal-solid-state-drive,-up-to-7400mb-s,-compatible-with-ps5,-for-gamers-and-creators?path=108",
-      "imageUrl": "https://elbadrgroupeg.store/image/cache/catalog/Lexar/PF9KlcM3hOKrq4Br4qoGM7EGTU-250x250.png",
+      "imageUrl": "https://elbadrgroupeg.store/image/cache/catalog/Lexar/PF9KlcM3hOKrq4Br4qoGM7EGTU-250x250.png.webp",
       "specs": {
         "template": "opencart",
         "pageCategory": "storage"
@@ -13490,7 +13490,7 @@
       "originalPriceEgp": null,
       "stockStatus": "in_stock",
       "productUrl": "https://elbadrgroupeg.store/lexar-nq700-2tb-m2-nvme-pcie-gen4-ssd?path=108",
-      "imageUrl": "https://elbadrgroupeg.store/image/cache/catalog/Lexar/pDi2GMrlWrcbfU03w2lNX2czSL-250x250.png",
+      "imageUrl": "https://elbadrgroupeg.store/image/cache/catalog/Lexar/pDi2GMrlWrcbfU03w2lNX2czSL-250x250.png.webp",
       "specs": {
         "template": "opencart",
         "pageCategory": "storage"
@@ -13506,7 +13506,7 @@
       "originalPriceEgp": null,
       "stockStatus": "out_of_stock",
       "productUrl": "https://elbadrgroupeg.store/lexar-nq780-m2-2280-pcie-gen4-nvme-ssd-1tb?path=108",
-      "imageUrl": "https://elbadrgroupeg.store/image/cache/catalog/Lexar/IR0Rfkgajr1nHXtrf6DawSyk39-250x250.png",
+      "imageUrl": "https://elbadrgroupeg.store/image/cache/catalog/Lexar/IR0Rfkgajr1nHXtrf6DawSyk39-250x250.png.webp",
       "specs": {
         "template": "opencart",
         "pageCategory": "storage"
@@ -13522,7 +13522,7 @@
       "originalPriceEgp": null,
       "stockStatus": "out_of_stock",
       "productUrl": "https://elbadrgroupeg.store/lexar-nq780-2tb-m2-2280-pcie-gen4-nvme-ssd?path=108",
-      "imageUrl": "https://elbadrgroupeg.store/image/cache/catalog/Lexar/ZHamEmHfwnX8Iz4JwNUVTQYoMo-250x250.png",
+      "imageUrl": "https://elbadrgroupeg.store/image/cache/catalog/Lexar/ZHamEmHfwnX8Iz4JwNUVTQYoMo-250x250.png.webp",
       "specs": {
         "template": "opencart",
         "pageCategory": "storage"
@@ -13538,7 +13538,7 @@
       "originalPriceEgp": null,
       "stockStatus": "out_of_stock",
       "productUrl": "https://elbadrgroupeg.store/lexar-nq790-2tb-m2-nvme-pcie-gen4-ssd?path=108",
-      "imageUrl": "https://elbadrgroupeg.store/image/cache/catalog/Lexar/IO3LcjPUkFPbp00huk7c8vK7GQ-250x250.png",
+      "imageUrl": "https://elbadrgroupeg.store/image/cache/catalog/Lexar/IO3LcjPUkFPbp00huk7c8vK7GQ-250x250.png.webp",
       "specs": {
         "template": "opencart",
         "pageCategory": "storage"
@@ -13554,7 +13554,7 @@
       "originalPriceEgp": null,
       "stockStatus": "in_stock",
       "productUrl": "https://elbadrgroupeg.store/lexar-ns100-128gb-2-5-sata-iii-internal-ssd?path=108",
-      "imageUrl": "https://elbadrgroupeg.store/image/cache/catalog/Lexar/3D7A76b9FMiKh01s0aCO0OYBb7GDTskR9IgrIApZaT-250x250.png",
+      "imageUrl": "https://elbadrgroupeg.store/image/cache/catalog/Lexar/3D7A76b9FMiKh01s0aCO0OYBb7GDTskR9IgrIApZaT-250x250.png.webp",
       "specs": {
         "template": "opencart",
         "pageCategory": "storage"
@@ -13570,7 +13570,7 @@
       "originalPriceEgp": null,
       "stockStatus": "out_of_stock",
       "productUrl": "https://elbadrgroupeg.store/lexar-professional-nm800-pro-ssd-1tb?path=108",
-      "imageUrl": "https://elbadrgroupeg.store/image/cache/catalog/Lexar/LGnaSTjX94dDry6yvJYH2uL9BS-250x250.png",
+      "imageUrl": "https://elbadrgroupeg.store/image/cache/catalog/Lexar/LGnaSTjX94dDry6yvJYH2uL9BS-250x250.png.webp",
       "specs": {
         "template": "opencart",
         "pageCategory": "storage"
@@ -13586,7 +13586,7 @@
       "originalPriceEgp": null,
       "stockStatus": "out_of_stock",
       "productUrl": "https://elbadrgroupeg.store/lexar-professional-nm800-pro-ssd-2tb?path=108",
-      "imageUrl": "https://elbadrgroupeg.store/image/cache/catalog/Lexar/LGnaSTjX94dDry6yvJYH2uL9BS-250x250.png",
+      "imageUrl": "https://elbadrgroupeg.store/image/cache/catalog/Lexar/LGnaSTjX94dDry6yvJYH2uL9BS-250x250.png.webp",
       "specs": {
         "template": "opencart",
         "pageCategory": "storage"
@@ -13602,7 +13602,7 @@
       "originalPriceEgp": 12299,
       "stockStatus": "in_stock",
       "productUrl": "https://elbadrgroupeg.store/msi-pro-z790-p-wifi-atx-lga1700?path=33",
-      "imageUrl": "https://elbadrgroupeg.store/image/cache/catalog/MSI/uKvhQ38MoUDoGd8sDkuWeMrQ8s-250x250.png",
+      "imageUrl": "https://elbadrgroupeg.store/image/cache/catalog/MSI/uKvhQ38MoUDoGd8sDkuWeMrQ8s-250x250.png.webp",
       "specs": {
         "template": "opencart",
         "pageCategory": "motherboard"
@@ -13618,7 +13618,7 @@
       "originalPriceEgp": null,
       "stockStatus": "out_of_stock",
       "productUrl": "https://elbadrgroupeg.store/msi-spatium-m371-nvme-m.2-500gb?path=108",
-      "imageUrl": "https://elbadrgroupeg.store/image/cache/catalog/MSI/fmSNzmy4IW1T8YeXjxiP8XCit90nkeMdAVwU2jlCV7-250x250.png",
+      "imageUrl": "https://elbadrgroupeg.store/image/cache/catalog/MSI/fmSNzmy4IW1T8YeXjxiP8XCit90nkeMdAVwU2jlCV7-250x250.png.webp",
       "specs": {
         "template": "opencart",
         "pageCategory": "storage"
@@ -13634,7 +13634,7 @@
       "originalPriceEgp": null,
       "stockStatus": "out_of_stock",
       "productUrl": "https://elbadrgroupeg.store/msi-spatium-m450-pcie-4.0-nvme-m.2-1tb?path=108",
-      "imageUrl": "https://elbadrgroupeg.store/image/cache/catalog/MSI/JNXsVqvHlZFSm927U53iZyhUoY-250x250.png",
+      "imageUrl": "https://elbadrgroupeg.store/image/cache/catalog/MSI/JNXsVqvHlZFSm927U53iZyhUoY-250x250.png.webp",
       "specs": {
         "template": "opencart",
         "pageCategory": "storage"
@@ -13650,7 +13650,7 @@
       "originalPriceEgp": null,
       "stockStatus": "out_of_stock",
       "productUrl": "https://elbadrgroupeg.store/msi-spatium-m450-pcie-4.0-nvme-m.2-500g?path=108",
-      "imageUrl": "https://elbadrgroupeg.store/image/cache/catalog/MSI/hxZfh3lShy96NACD6xWVseMoSW-250x250.png",
+      "imageUrl": "https://elbadrgroupeg.store/image/cache/catalog/MSI/hxZfh3lShy96NACD6xWVseMoSW-250x250.png.webp",
       "specs": {
         "template": "opencart",
         "pageCategory": "storage"
@@ -13666,7 +13666,7 @@
       "originalPriceEgp": null,
       "stockStatus": "out_of_stock",
       "productUrl": "https://elbadrgroupeg.store/msi-spatium-m460-1tb?path=108",
-      "imageUrl": "https://elbadrgroupeg.store/image/cache/catalog/MSI/NwxDr5TXlKbYB6CNi6jfVhJEI3-250x250.png",
+      "imageUrl": "https://elbadrgroupeg.store/image/cache/catalog/MSI/NwxDr5TXlKbYB6CNi6jfVhJEI3-250x250.png.webp",
       "specs": {
         "template": "opencart",
         "pageCategory": "storage"
@@ -13682,7 +13682,7 @@
       "originalPriceEgp": null,
       "stockStatus": "out_of_stock",
       "productUrl": "https://elbadrgroupeg.store/msi-spatium-m461-2tb?path=108",
-      "imageUrl": "https://elbadrgroupeg.store/image/cache/catalog/MSI/nbIA5KXQhe4QwoNL75rNmDJIPT-250x250.png",
+      "imageUrl": "https://elbadrgroupeg.store/image/cache/catalog/MSI/nbIA5KXQhe4QwoNL75rNmDJIPT-250x250.png.webp",
       "specs": {
         "template": "opencart",
         "pageCategory": "storage"
@@ -13698,7 +13698,7 @@
       "originalPriceEgp": null,
       "stockStatus": "out_of_stock",
       "productUrl": "https://elbadrgroupeg.store/msi-spatium-m470-pcie-4.0-nvme-m.2-1tb?path=108",
-      "imageUrl": "https://elbadrgroupeg.store/image/cache/catalog/MSI/vxkusnCjbzXzuAd7nA1Qlf53Sa-250x250.png",
+      "imageUrl": "https://elbadrgroupeg.store/image/cache/catalog/MSI/vxkusnCjbzXzuAd7nA1Qlf53Sa-250x250.png.webp",
       "specs": {
         "template": "opencart",
         "pageCategory": "storage"
@@ -13714,7 +13714,7 @@
       "originalPriceEgp": null,
       "stockStatus": "out_of_stock",
       "productUrl": "https://elbadrgroupeg.store/msi-spatium-m470-pcie-4.0-nvme-m.2-2tb?path=108",
-      "imageUrl": "https://elbadrgroupeg.store/image/cache/catalog/MSI/Ev8FtJXRtNcfF9gb7Hswhd8I78-250x250.png",
+      "imageUrl": "https://elbadrgroupeg.store/image/cache/catalog/MSI/Ev8FtJXRtNcfF9gb7Hswhd8I78-250x250.png.webp",
       "specs": {
         "template": "opencart",
         "pageCategory": "storage"
@@ -13730,7 +13730,7 @@
       "originalPriceEgp": null,
       "stockStatus": "out_of_stock",
       "productUrl": "https://elbadrgroupeg.store/msi-spatium-m480-pro-1tb?path=108",
-      "imageUrl": "https://elbadrgroupeg.store/image/cache/catalog/MSI/srO7jphlyuN8OXTklIVG8vrrGq-250x250.png",
+      "imageUrl": "https://elbadrgroupeg.store/image/cache/catalog/MSI/srO7jphlyuN8OXTklIVG8vrrGq-250x250.png.webp",
       "specs": {
         "template": "opencart",
         "pageCategory": "storage"
@@ -13746,7 +13746,7 @@
       "originalPriceEgp": null,
       "stockStatus": "out_of_stock",
       "productUrl": "https://elbadrgroupeg.store/msi-spatium-m480-pro-2tb?path=108",
-      "imageUrl": "https://elbadrgroupeg.store/image/cache/catalog/MSI/WO6DC80iu26m46ula2MWT6jhUO-250x250.png",
+      "imageUrl": "https://elbadrgroupeg.store/image/cache/catalog/MSI/WO6DC80iu26m46ula2MWT6jhUO-250x250.png.webp",
       "specs": {
         "template": "opencart",
         "pageCategory": "storage"
@@ -13762,7 +13762,7 @@
       "originalPriceEgp": null,
       "stockStatus": "out_of_stock",
       "productUrl": "https://elbadrgroupeg.store/msi-spatium-m480-pro-4tb?path=108",
-      "imageUrl": "https://elbadrgroupeg.store/image/cache/catalog/MSI/ecy670k5AT3Zam5TsEbOs9tkHU-250x250.png",
+      "imageUrl": "https://elbadrgroupeg.store/image/cache/catalog/MSI/ecy670k5AT3Zam5TsEbOs9tkHU-250x250.png.webp",
       "specs": {
         "template": "opencart",
         "pageCategory": "storage"
@@ -13778,7 +13778,7 @@
       "originalPriceEgp": null,
       "stockStatus": "out_of_stock",
       "productUrl": "https://elbadrgroupeg.store/msi-spatium-m560-1tb?path=108",
-      "imageUrl": "https://elbadrgroupeg.store/image/cache/catalog/MSI/Fc0F3f3yeSaeFCAdKvEhbsRKmO-250x250.png",
+      "imageUrl": "https://elbadrgroupeg.store/image/cache/catalog/MSI/Fc0F3f3yeSaeFCAdKvEhbsRKmO-250x250.png.webp",
       "specs": {
         "template": "opencart",
         "pageCategory": "storage"
@@ -13794,7 +13794,7 @@
       "originalPriceEgp": null,
       "stockStatus": "in_stock",
       "productUrl": "https://elbadrgroupeg.store/msi-spatium-m570-pro-2tb?path=108",
-      "imageUrl": "https://elbadrgroupeg.store/image/cache/catalog/MSI/R65Bnbj0r58IQ41Es8HdmdIkGG-250x250.png",
+      "imageUrl": "https://elbadrgroupeg.store/image/cache/catalog/MSI/R65Bnbj0r58IQ41Es8HdmdIkGG-250x250.png.webp",
       "specs": {
         "template": "opencart",
         "pageCategory": "storage"
@@ -13810,7 +13810,7 @@
       "originalPriceEgp": null,
       "stockStatus": "in_stock",
       "productUrl": "https://elbadrgroupeg.store/msi-spatium-m580-2tb?path=108",
-      "imageUrl": "https://elbadrgroupeg.store/image/cache/catalog/MSI/YpVcJ2wB7ngZctkiQxm3eQhqMY-250x250.png",
+      "imageUrl": "https://elbadrgroupeg.store/image/cache/catalog/MSI/YpVcJ2wB7ngZctkiQxm3eQhqMY-250x250.png.webp",
       "specs": {
         "template": "opencart",
         "pageCategory": "storage"
@@ -13826,7 +13826,7 @@
       "originalPriceEgp": null,
       "stockStatus": "out_of_stock",
       "productUrl": "https://elbadrgroupeg.store/msi-spatium-s270-240gb-sata?path=108",
-      "imageUrl": "https://elbadrgroupeg.store/image/cache/catalog/MSI/bGmy5pqUsQjJuMNeEJPune1SZR-250x250.png",
+      "imageUrl": "https://elbadrgroupeg.store/image/cache/catalog/MSI/bGmy5pqUsQjJuMNeEJPune1SZR-250x250.png.webp",
       "specs": {
         "template": "opencart",
         "pageCategory": "storage"
@@ -13839,10 +13839,10 @@
       "category": "storage",
       "priceEgp": 1800,
       "priceIsPlaceholder": false,
-      "originalPriceEgp": 1750,
+      "originalPriceEgp": 3650,
       "stockStatus": "out_of_stock",
       "productUrl": "https://elbadrgroupeg.store/msi-spatium-s270-480gb-sata-1?path=108",
-      "imageUrl": "https://elbadrgroupeg.store/image/cache/catalog/MSI/tQMkgtVrPxiduDvKSo1fXeY39nbtozWAslNJl9xOKl-250x250.png",
+      "imageUrl": "https://elbadrgroupeg.store/image/cache/catalog/MSI/tQMkgtVrPxiduDvKSo1fXeY39nbtozWAslNJl9xOKl-250x250.png.webp",
       "specs": {
         "template": "opencart",
         "pageCategory": "storage"
@@ -13858,7 +13858,7 @@
       "originalPriceEgp": null,
       "stockStatus": "out_of_stock",
       "productUrl": "https://elbadrgroupeg.store/msi-spatium-s270-960gb-sata-1?path=108",
-      "imageUrl": "https://elbadrgroupeg.store/image/cache/catalog/MSI/0ywuKiVTzh0CdNP7t04aclenYnTFEMgKvoRmRZglI1-250x250.png",
+      "imageUrl": "https://elbadrgroupeg.store/image/cache/catalog/MSI/0ywuKiVTzh0CdNP7t04aclenYnTFEMgKvoRmRZglI1-250x250.png.webp",
       "specs": {
         "template": "opencart",
         "pageCategory": "storage"
@@ -13874,7 +13874,7 @@
       "originalPriceEgp": null,
       "stockStatus": "out_of_stock",
       "productUrl": "https://elbadrgroupeg.store/patriot-burst-2-5-120gb-sata-iii-internal-solid-state-drive-ssd-pbu120gs25ssdr-1?path=108",
-      "imageUrl": "https://elbadrgroupeg.store/image/cache/catalog/20-225-081-Z01-250x250w.jpg",
+      "imageUrl": "https://elbadrgroupeg.store/image/cache/catalog/20-225-081-Z01-250x250w.jpg.webp",
       "specs": {
         "template": "opencart",
         "pageCategory": "storage"
@@ -13890,7 +13890,7 @@
       "originalPriceEgp": null,
       "stockStatus": "out_of_stock",
       "productUrl": "https://elbadrgroupeg.store/patriot-burst-2-5-240gb-sata-iii-internal-solid-state-drive-ssd-pbu240gs25ssdr?path=108",
-      "imageUrl": "https://elbadrgroupeg.store/image/cache/catalog/61irxwd06WL._AC_SL1200_-250x250h.jpg",
+      "imageUrl": "https://elbadrgroupeg.store/image/cache/catalog/61irxwd06WL._AC_SL1200_-250x250h.jpg.webp",
       "specs": {
         "template": "opencart",
         "pageCategory": "storage"
@@ -13906,7 +13906,7 @@
       "originalPriceEgp": 2150,
       "stockStatus": "out_of_stock",
       "productUrl": "https://elbadrgroupeg.store/patriot-p210-2-5-1tb-sata-iii-internal-solid-state-drive-ssd-p210s1tb25?path=108",
-      "imageUrl": "https://elbadrgroupeg.store/image/cache/catalog/Patriot/vQWYS5BXo8L2iYMtGqsy2Z70YFoVBciq94XrOc0t109s21r-250x250.jpg",
+      "imageUrl": "https://elbadrgroupeg.store/image/cache/catalog/Patriot/vQWYS5BXo8L2iYMtGqsy2Z70YFoVBciq94XrOc0t109s21r-250x250.jpg.webp",
       "specs": {
         "template": "opencart",
         "pageCategory": "storage"
@@ -13922,7 +13922,7 @@
       "originalPriceEgp": null,
       "stockStatus": "out_of_stock",
       "productUrl": "https://elbadrgroupeg.store/patriot-p210-2-5-256gb-sata-iii-internal-solid-state-drive-ssd-p210s256g25?path=108",
-      "imageUrl": "https://elbadrgroupeg.store/image/cache/catalog/Patriot/rXByohH6gwEB8qtaJ6Zdu4bUTaLIstFH211uGHB-250x250w.jpg",
+      "imageUrl": "https://elbadrgroupeg.store/image/cache/catalog/Patriot/rXByohH6gwEB8qtaJ6Zdu4bUTaLIstFH211uGHB-250x250w.jpg.webp",
       "specs": {
         "template": "opencart",
         "pageCategory": "storage"
@@ -13938,7 +13938,7 @@
       "originalPriceEgp": null,
       "stockStatus": "out_of_stock",
       "productUrl": "https://elbadrgroupeg.store/patriot-p210-2-5-2tb-sata-iii-internal-solid-state-drive-ssd-p210s2tb25?path=108",
-      "imageUrl": "https://elbadrgroupeg.store/image/cache/catalog/Patriot/4qR5XmwxNstPQ8zztCakiZSHXJWI5lXjV3fcZHgiFO1gUIWh-250x250w.jpg",
+      "imageUrl": "https://elbadrgroupeg.store/image/cache/catalog/Patriot/4qR5XmwxNstPQ8zztCakiZSHXJWI5lXjV3fcZHgiFO1gUIWh-250x250w.jpg.webp",
       "specs": {
         "template": "opencart",
         "pageCategory": "storage"
@@ -13954,7 +13954,7 @@
       "originalPriceEgp": null,
       "stockStatus": "out_of_stock",
       "productUrl": "https://elbadrgroupeg.store/patriot-p220-512gb?path=108",
-      "imageUrl": "https://elbadrgroupeg.store/image/cache/catalog/Patriot/ug2na80pgY8GXmXsizgCzznMpb-250x250.png",
+      "imageUrl": "https://elbadrgroupeg.store/image/cache/catalog/Patriot/ug2na80pgY8GXmXsizgCzznMpb-250x250.png.webp",
       "specs": {
         "template": "opencart",
         "pageCategory": "storage"
@@ -13970,7 +13970,7 @@
       "originalPriceEgp": null,
       "stockStatus": "out_of_stock",
       "productUrl": "https://elbadrgroupeg.store/patriot-p300-m-2-2280-1tb-pcie-gen3-x4-nvme-1-3-internal-solid-state-drive-ssd-p300p1tbm28?path=108",
-      "imageUrl": "https://elbadrgroupeg.store/image/cache/catalog/Patriot/AdBVNgBcjUn7Mz3LvgzKTQO3Xz6RK5VwrblZC5b-250x250w.jpg",
+      "imageUrl": "https://elbadrgroupeg.store/image/cache/catalog/Patriot/AdBVNgBcjUn7Mz3LvgzKTQO3Xz6RK5VwrblZC5b-250x250w.jpg.webp",
       "specs": {
         "template": "opencart",
         "pageCategory": "storage"
@@ -13986,7 +13986,7 @@
       "originalPriceEgp": null,
       "stockStatus": "out_of_stock",
       "productUrl": "https://elbadrgroupeg.store/patriot-p300-m-2-2280-256gb-pcie-gen3-x4-nvme-1-3-internal-solid-state-drive-ssd-p300p256gm28?path=108",
-      "imageUrl": "https://elbadrgroupeg.store/image/cache/catalog/Patriot/lMdoPCWSyamYRTZCMmVV6YunYSTusKOxM9uhTHe-250x250w.jpg",
+      "imageUrl": "https://elbadrgroupeg.store/image/cache/catalog/Patriot/lMdoPCWSyamYRTZCMmVV6YunYSTusKOxM9uhTHe-250x250w.jpg.webp",
       "specs": {
         "template": "opencart",
         "pageCategory": "storage"
@@ -14002,7 +14002,7 @@
       "originalPriceEgp": null,
       "stockStatus": "out_of_stock",
       "productUrl": "https://elbadrgroupeg.store/patriot-p300-m-2-2280-2tb-pcie-gen3-x4-nvme-1-3-internal-solid-state-drive-ssd-p300p2tbm28?path=108",
-      "imageUrl": "https://elbadrgroupeg.store/image/cache/catalog/Patriot/FywEn6FevX0F3CW67SxZih6piIkjt1klMlsuRbxy4LgzXItV-250x250w.jpg",
+      "imageUrl": "https://elbadrgroupeg.store/image/cache/catalog/Patriot/FywEn6FevX0F3CW67SxZih6piIkjt1klMlsuRbxy4LgzXItV-250x250w.jpg.webp",
       "specs": {
         "template": "opencart",
         "pageCategory": "storage"
@@ -14018,7 +14018,7 @@
       "originalPriceEgp": null,
       "stockStatus": "out_of_stock",
       "productUrl": "https://elbadrgroupeg.store/patriot-p300-m-2-2280-512gb-pcie-gen3-x4-nvme-1-3-internal-solid-state-drive-ssd-p300p512gm28?path=108",
-      "imageUrl": "https://elbadrgroupeg.store/image/cache/catalog/Patriot/cMZzmeTkA2hTHVkZ4j29v9rIvPIGampEDRNcxe7-250x250w.jpg",
+      "imageUrl": "https://elbadrgroupeg.store/image/cache/catalog/Patriot/cMZzmeTkA2hTHVkZ4j29v9rIvPIGampEDRNcxe7-250x250w.jpg.webp",
       "specs": {
         "template": "opencart",
         "pageCategory": "storage"
@@ -14034,7 +14034,7 @@
       "originalPriceEgp": null,
       "stockStatus": "out_of_stock",
       "productUrl": "https://elbadrgroupeg.store/patriot-viper-gaming-vp4100-m-2-2280-1tb-pcie-gen4-x4-nvme-1-3-internal-solid-state-drive-ssd-vp4100-1tbm28h?path=108",
-      "imageUrl": "https://elbadrgroupeg.store/image/cache/catalog/Patriot/kGSgsyKiVqjUC0xRiQTL4Oll0bmh2WHsUuGBCB4-250x250w.jpg",
+      "imageUrl": "https://elbadrgroupeg.store/image/cache/catalog/Patriot/kGSgsyKiVqjUC0xRiQTL4Oll0bmh2WHsUuGBCB4-250x250w.jpg.webp",
       "specs": {
         "template": "opencart",
         "pageCategory": "storage"
@@ -14050,7 +14050,7 @@
       "originalPriceEgp": null,
       "stockStatus": "out_of_stock",
       "productUrl": "https://elbadrgroupeg.store/patriot-viper-vp4300-2tb-m-2-2280-pcie-gen4-x-4-solid-state-drive?path=108",
-      "imageUrl": "https://elbadrgroupeg.store/image/cache/catalog/Patriot/zL1j1XkJhajkkFLQkJJxu40Zy6Fvj0T9gkRKLLor80QobmxI-250x250w.jpg",
+      "imageUrl": "https://elbadrgroupeg.store/image/cache/catalog/Patriot/zL1j1XkJhajkkFLQkJJxu40Zy6Fvj0T9gkRKLLor80QobmxI-250x250w.jpg.webp",
       "specs": {
         "template": "opencart",
         "pageCategory": "storage"
@@ -14066,7 +14066,7 @@
       "originalPriceEgp": null,
       "stockStatus": "out_of_stock",
       "productUrl": "https://elbadrgroupeg.store/patriot-viper-vp4300-m-2-2280-1tb-pcie-gen4-x4-nvme-2d-nand-internal-solid-state-drive-ssd-vp4300-1tbm28h?path=108",
-      "imageUrl": "https://elbadrgroupeg.store/image/cache/catalog/Patriot/GeLR0YYgCJeAlZtEcDGzG7Rq5L6RGQrVT0U9nOr-250x250w.jpg",
+      "imageUrl": "https://elbadrgroupeg.store/image/cache/catalog/Patriot/GeLR0YYgCJeAlZtEcDGzG7Rq5L6RGQrVT0U9nOr-250x250w.jpg.webp",
       "specs": {
         "template": "opencart",
         "pageCategory": "storage"
@@ -14082,7 +14082,7 @@
       "originalPriceEgp": null,
       "stockStatus": "out_of_stock",
       "productUrl": "https://elbadrgroupeg.store/patriot-viper-vpn100-1tb-m-2-2280-pcie-gen3-x-4-solid-state-drive?path=108",
-      "imageUrl": "https://elbadrgroupeg.store/image/cache/catalog/Patriot/EWR7tmFyxOp6pSZgDYuPYlVX4IWs1HtdqeX7BMvOei2y931r-250x250w.jpg",
+      "imageUrl": "https://elbadrgroupeg.store/image/cache/catalog/Patriot/EWR7tmFyxOp6pSZgDYuPYlVX4IWs1HtdqeX7BMvOei2y931r-250x250w.jpg.webp",
       "specs": {
         "template": "opencart",
         "pageCategory": "storage"
@@ -14098,7 +14098,7 @@
       "originalPriceEgp": null,
       "stockStatus": "in_stock",
       "productUrl": "https://elbadrgroupeg.store/pny-cs1030-1tb-m2-nvme-pcie-gen3-ssd?path=108",
-      "imageUrl": "https://elbadrgroupeg.store/image/cache/catalog/PNY/7p4OdWNNPCZeLS24d899shkjm7-250x250.png",
+      "imageUrl": "https://elbadrgroupeg.store/image/cache/catalog/PNY/7p4OdWNNPCZeLS24d899shkjm7-250x250.png.webp",
       "specs": {
         "template": "opencart",
         "pageCategory": "storage"
@@ -14114,7 +14114,7 @@
       "originalPriceEgp": null,
       "stockStatus": "out_of_stock",
       "productUrl": "https://elbadrgroupeg.store/pny-cs1030-250gb-m-2-nvme-pcie-gen3-x4-internal-ssd?path=108",
-      "imageUrl": "https://elbadrgroupeg.store/image/cache/catalog/PNY/oKsu4NswP8NiVgAoTQClp5k9rPnqhtx4CLc2XVc6J5MXcUhQ-250x250w.jpg",
+      "imageUrl": "https://elbadrgroupeg.store/image/cache/catalog/PNY/oKsu4NswP8NiVgAoTQClp5k9rPnqhtx4CLc2XVc6J5MXcUhQ-250x250w.jpg.webp",
       "specs": {
         "template": "opencart",
         "pageCategory": "storage"
@@ -14130,7 +14130,7 @@
       "originalPriceEgp": null,
       "stockStatus": "out_of_stock",
       "productUrl": "https://elbadrgroupeg.store/pny-cs1030-500gb-m-2-nvme-pcie-gen3-x4-internal-ssd-1?path=108",
-      "imageUrl": "https://elbadrgroupeg.store/image/cache/catalog/PNY/tTDkOVako8VUV0zjks7fvhbc8oCcMxwzgYXQ5K5C8P8XcqLV-250x250w.jpg",
+      "imageUrl": "https://elbadrgroupeg.store/image/cache/catalog/PNY/tTDkOVako8VUV0zjks7fvhbc8oCcMxwzgYXQ5K5C8P8XcqLV-250x250w.jpg.webp",
       "specs": {
         "template": "opencart",
         "pageCategory": "storage"
@@ -14146,7 +14146,7 @@
       "originalPriceEgp": null,
       "stockStatus": "out_of_stock",
       "productUrl": "https://elbadrgroupeg.store/pny-cs1311-240gb-2-5-sata-iii-internal-solid-state-drive-ssd-ssd7cs1311-240-rb?path=108",
-      "imageUrl": "https://elbadrgroupeg.store/image/cache/catalog/51gvc83auzL-250x250.jpg",
+      "imageUrl": "https://elbadrgroupeg.store/image/cache/catalog/51gvc83auzL-250x250.jpg.webp",
       "specs": {
         "template": "opencart",
         "pageCategory": "storage"
@@ -14162,7 +14162,7 @@
       "originalPriceEgp": null,
       "stockStatus": "out_of_stock",
       "productUrl": "https://elbadrgroupeg.store/pny-cs900-120gb-2-5-sata-iii-internal-solid-state-drive-ssd-ssd7cs900-120-rb?path=108",
-      "imageUrl": "https://elbadrgroupeg.store/image/cache/catalog/PNY/j8VKApRhw2tJS46xaCsFbQb1T29JheMSyMuCQTLLcXMwIINq2-250x250.png",
+      "imageUrl": "https://elbadrgroupeg.store/image/cache/catalog/PNY/j8VKApRhw2tJS46xaCsFbQb1T29JheMSyMuCQTLLcXMwIINq2-250x250.png.webp",
       "specs": {
         "template": "opencart",
         "pageCategory": "storage"
@@ -14178,7 +14178,7 @@
       "originalPriceEgp": 6300,
       "stockStatus": "in_stock",
       "productUrl": "https://elbadrgroupeg.store/pny-cs900-1tb-2-5-sata-iii-ssd?path=108",
-      "imageUrl": "https://elbadrgroupeg.store/image/cache/catalog/PNY/IRc9pWdnuu1i9FbcYRnLpIkkXQ-250x250.png",
+      "imageUrl": "https://elbadrgroupeg.store/image/cache/catalog/PNY/IRc9pWdnuu1i9FbcYRnLpIkkXQ-250x250.png.webp",
       "specs": {
         "template": "opencart",
         "pageCategory": "storage"
@@ -14194,7 +14194,7 @@
       "originalPriceEgp": null,
       "stockStatus": "out_of_stock",
       "productUrl": "https://elbadrgroupeg.store/pny-cs900-480gb-2-5-sata-iii-internal-ssd-ssd7cs900-480-rb?path=108",
-      "imageUrl": "https://elbadrgroupeg.store/image/cache/catalog/PNY/dcifldtdrJaVExEj9leAeynuPIrQEOswVHzWVJEMoHwYwg9b-250x250w.jpg",
+      "imageUrl": "https://elbadrgroupeg.store/image/cache/catalog/PNY/dcifldtdrJaVExEj9leAeynuPIrQEOswVHzWVJEMoHwYwg9b-250x250w.jpg.webp",
       "specs": {
         "template": "opencart",
         "pageCategory": "storage"
@@ -14210,7 +14210,7 @@
       "originalPriceEgp": 2150,
       "stockStatus": "out_of_stock",
       "productUrl": "https://elbadrgroupeg.store/redragon-dragon-knight-rm112-128gb?path=108",
-      "imageUrl": "https://elbadrgroupeg.store/image/cache/catalog/products_2025/QiHG1vTrSstEU3ZoRHvhoxHZQ5-250x250.png",
+      "imageUrl": "https://elbadrgroupeg.store/image/cache/catalog/products_2025/QiHG1vTrSstEU3ZoRHvhoxHZQ5-250x250.png.webp",
       "specs": {
         "template": "opencart",
         "pageCategory": "storage"
@@ -14226,7 +14226,7 @@
       "originalPriceEgp": null,
       "stockStatus": "out_of_stock",
       "productUrl": "https://elbadrgroupeg.store/redragon-dragon-knight-rm113-256gb?path=108",
-      "imageUrl": "https://elbadrgroupeg.store/image/cache/catalog/Redragon/AEH8QggDL5K5k9EGkxHr4WaloI-250x250.png",
+      "imageUrl": "https://elbadrgroupeg.store/image/cache/catalog/Redragon/AEH8QggDL5K5k9EGkxHr4WaloI-250x250.png.webp",
       "specs": {
         "template": "opencart",
         "pageCategory": "storage"
@@ -14242,7 +14242,7 @@
       "originalPriceEgp": null,
       "stockStatus": "in_stock",
       "productUrl": "https://elbadrgroupeg.store/samsung-9100-pro-m.2-1tb?path=108",
-      "imageUrl": "https://elbadrgroupeg.store/image/cache/catalog/Samsung/ON10rvWERXDOHk5zZV5YGM45Mr-250x250.png",
+      "imageUrl": "https://elbadrgroupeg.store/image/cache/catalog/Samsung/ON10rvWERXDOHk5zZV5YGM45Mr-250x250.png.webp",
       "specs": {
         "template": "opencart",
         "pageCategory": "storage"
@@ -14258,7 +14258,7 @@
       "originalPriceEgp": null,
       "stockStatus": "out_of_stock",
       "productUrl": "https://elbadrgroupeg.store/samsung-9100-pro-2tb-pcie-5-nvme-ssd-mz-vap2t0bw?path=108",
-      "imageUrl": "https://elbadrgroupeg.store/image/cache/catalog/Samsung/JhFltoflfY9Qdq3FOYhEubAbH7-250x250.png",
+      "imageUrl": "https://elbadrgroupeg.store/image/cache/catalog/Samsung/JhFltoflfY9Qdq3FOYhEubAbH7-250x250.png.webp",
       "specs": {
         "template": "opencart",
         "pageCategory": "storage"
@@ -14274,7 +14274,7 @@
       "originalPriceEgp": null,
       "stockStatus": "out_of_stock",
       "productUrl": "https://elbadrgroupeg.store/samsung-990-pro-1tb-pcie-gen4.-x4-nvme-2.0c-m.2-internal-ssd?path=108",
-      "imageUrl": "https://elbadrgroupeg.store/image/cache/catalog/Samsung/UPih6yBt6YqXQrAUvMwtzz9UJs-250x250.png",
+      "imageUrl": "https://elbadrgroupeg.store/image/cache/catalog/Samsung/UPih6yBt6YqXQrAUvMwtzz9UJs-250x250.png.webp",
       "specs": {
         "template": "opencart",
         "pageCategory": "storage"
@@ -14290,7 +14290,7 @@
       "originalPriceEgp": null,
       "stockStatus": "out_of_stock",
       "productUrl": "https://elbadrgroupeg.store/samsung-990-pro-with-heatsink-nvme-m.2-ssd-2tb?path=108",
-      "imageUrl": "https://elbadrgroupeg.store/image/cache/catalog/Samsung/aNp5ClCZjfvFtxiDeZ1ncnlacn-250x250.png",
+      "imageUrl": "https://elbadrgroupeg.store/image/cache/catalog/Samsung/aNp5ClCZjfvFtxiDeZ1ncnlacn-250x250.png.webp",
       "specs": {
         "template": "opencart",
         "pageCategory": "storage"
@@ -14306,7 +14306,7 @@
       "originalPriceEgp": null,
       "stockStatus": "in_stock",
       "productUrl": "https://elbadrgroupeg.store/samsung-ssd-990-pro-2tb-nvme-m.2-pcle-4.0-mz-v9p2t0bw?path=108",
-      "imageUrl": "https://elbadrgroupeg.store/image/cache/catalog/Samsung/p5bscD8oaKrPeUKJVURYCnpfzO-250x250.png",
+      "imageUrl": "https://elbadrgroupeg.store/image/cache/catalog/Samsung/p5bscD8oaKrPeUKJVURYCnpfzO-250x250.png.webp",
       "specs": {
         "template": "opencart",
         "pageCategory": "storage"
@@ -14322,7 +14322,7 @@
       "originalPriceEgp": null,
       "stockStatus": "out_of_stock",
       "productUrl": "https://elbadrgroupeg.store/samsung-ssd-990-pro?path=108",
-      "imageUrl": "https://elbadrgroupeg.store/image/cache/catalog/Samsung/bVBYdQ5BF5RmBwBszR6y0k9864-250x250.png",
+      "imageUrl": "https://elbadrgroupeg.store/image/cache/catalog/Samsung/bVBYdQ5BF5RmBwBszR6y0k9864-250x250.png.webp",
       "specs": {
         "template": "opencart",
         "pageCategory": "storage"
@@ -14338,7 +14338,7 @@
       "originalPriceEgp": null,
       "stockStatus": "out_of_stock",
       "productUrl": "https://elbadrgroupeg.store/sandisk-1tb-extreme-portable-ssd?path=108",
-      "imageUrl": "https://elbadrgroupeg.store/image/cache/catalog/SanDisk/wvqKZVswGsGpBuxdxo5urdwUQC-250x250.png",
+      "imageUrl": "https://elbadrgroupeg.store/image/cache/catalog/SanDisk/wvqKZVswGsGpBuxdxo5urdwUQC-250x250.png.webp",
       "specs": {
         "template": "opencart",
         "pageCategory": "storage"
@@ -14354,7 +14354,7 @@
       "originalPriceEgp": null,
       "stockStatus": "out_of_stock",
       "productUrl": "https://elbadrgroupeg.store/sdssde61-1t00-g25?path=108",
-      "imageUrl": "https://elbadrgroupeg.store/image/cache/catalog/SanDisk/NGvgNbZXHv33Q8XzxIgZ0FJFjr-250x250.png",
+      "imageUrl": "https://elbadrgroupeg.store/image/cache/catalog/SanDisk/NGvgNbZXHv33Q8XzxIgZ0FJFjr-250x250.png.webp",
       "specs": {
         "template": "opencart",
         "pageCategory": "storage"
@@ -14370,7 +14370,7 @@
       "originalPriceEgp": null,
       "stockStatus": "in_stock",
       "productUrl": "https://elbadrgroupeg.store/sdssde30-1t00-g26?path=108",
-      "imageUrl": "https://elbadrgroupeg.store/image/cache/catalog/SanDisk/nzP0rLnODlDE2MwqdDQKq3IEz4-250x250.png",
+      "imageUrl": "https://elbadrgroupeg.store/image/cache/catalog/SanDisk/nzP0rLnODlDE2MwqdDQKq3IEz4-250x250.png.webp",
       "specs": {
         "template": "opencart",
         "pageCategory": "storage"
@@ -14386,7 +14386,7 @@
       "originalPriceEgp": null,
       "stockStatus": "out_of_stock",
       "productUrl": "https://elbadrgroupeg.store/sdssde82-2t00-g25?path=108",
-      "imageUrl": "https://elbadrgroupeg.store/image/cache/catalog/SanDisk/ik84MRojHojJcs5bCIEeuguFz1-250x250.png",
+      "imageUrl": "https://elbadrgroupeg.store/image/cache/catalog/SanDisk/ik84MRojHojJcs5bCIEeuguFz1-250x250.png.webp",
       "specs": {
         "template": "opencart",
         "pageCategory": "storage"
@@ -14402,7 +14402,7 @@
       "originalPriceEgp": null,
       "stockStatus": "out_of_stock",
       "productUrl": "https://elbadrgroupeg.store/sandisk-2tb-usb-3-2-portable-ssd-800mbps?path=108",
-      "imageUrl": "https://elbadrgroupeg.store/image/cache/catalog/SanDisk/aGowodfwgt9NOh6cPqPoOumwm4-250x250.png",
+      "imageUrl": "https://elbadrgroupeg.store/image/cache/catalog/SanDisk/aGowodfwgt9NOh6cPqPoOumwm4-250x250.png.webp",
       "specs": {
         "template": "opencart",
         "pageCategory": "storage"
@@ -14418,7 +14418,7 @@
       "originalPriceEgp": null,
       "stockStatus": "out_of_stock",
       "productUrl": "https://elbadrgroupeg.store/sdssde82-4t00-g25?path=108",
-      "imageUrl": "https://elbadrgroupeg.store/image/cache/catalog/SanDisk/kVIJU9yI30qNpJoSEWwucP90Wo-250x250.png",
+      "imageUrl": "https://elbadrgroupeg.store/image/cache/catalog/SanDisk/kVIJU9yI30qNpJoSEWwucP90Wo-250x250.png.webp",
       "specs": {
         "template": "opencart",
         "pageCategory": "storage"
@@ -14434,7 +14434,7 @@
       "originalPriceEgp": 9500,
       "stockStatus": "in_stock",
       "productUrl": "https://elbadrgroupeg.store/sandisk-creator-portable-phone-ssd-1tb-magsafe?path=108",
-      "imageUrl": "https://elbadrgroupeg.store/image/cache/catalog/SanDisk/0oquITIjW8S0at8PAjLOoDA4rP-250x250.png",
+      "imageUrl": "https://elbadrgroupeg.store/image/cache/catalog/SanDisk/0oquITIjW8S0at8PAjLOoDA4rP-250x250.png.webp",
       "specs": {
         "template": "opencart",
         "pageCategory": "storage"
@@ -14450,7 +14450,7 @@
       "originalPriceEgp": 14100,
       "stockStatus": "out_of_stock",
       "productUrl": "https://elbadrgroupeg.store/sandisk-extreme-portable-ssd-2tb-usb-c-1000mbs-ps5-pc?path=108",
-      "imageUrl": "https://elbadrgroupeg.store/image/cache/catalog/SanDisk/Ts5gM6VIriMX9diMPRsaQ9OunS-250x250.png",
+      "imageUrl": "https://elbadrgroupeg.store/image/cache/catalog/SanDisk/Ts5gM6VIriMX9diMPRsaQ9OunS-250x250.png.webp",
       "specs": {
         "template": "opencart",
         "pageCategory": "storage"
@@ -14466,7 +14466,7 @@
       "originalPriceEgp": 9500,
       "stockStatus": "in_stock",
       "productUrl": "https://elbadrgroupeg.store/sandisk-extreme-portable-ssd-playstation-5-pc-1tb?path=108",
-      "imageUrl": "https://elbadrgroupeg.store/image/cache/catalog/SanDisk/RINHpTeEOh9Rp8G1BA7fXsU2lv-250x250.png",
+      "imageUrl": "https://elbadrgroupeg.store/image/cache/catalog/SanDisk/RINHpTeEOh9Rp8G1BA7fXsU2lv-250x250.png.webp",
       "specs": {
         "template": "opencart",
         "pageCategory": "storage"
@@ -14482,7 +14482,7 @@
       "originalPriceEgp": 23999,
       "stockStatus": "out_of_stock",
       "productUrl": "https://elbadrgroupeg.store/sandisk-extreme-portable-ssd-usb-3-2-4tb?path=108",
-      "imageUrl": "https://elbadrgroupeg.store/image/cache/catalog/SanDisk/A9uacpQgHduEpq1exWlPvZ31HT-250x250.png",
+      "imageUrl": "https://elbadrgroupeg.store/image/cache/catalog/SanDisk/A9uacpQgHduEpq1exWlPvZ31HT-250x250.png.webp",
       "specs": {
         "template": "opencart",
         "pageCategory": "storage"
@@ -14498,7 +14498,7 @@
       "originalPriceEgp": null,
       "stockStatus": "out_of_stock",
       "productUrl": "https://elbadrgroupeg.store/sandisk-extreme-pro-portable-ssd-1tb-usb-c-2000mbs?path=108",
-      "imageUrl": "https://elbadrgroupeg.store/image/cache/catalog/SanDisk/FMWd90gGYMhJVsD4V5vR9VVOFw-250x250.png",
+      "imageUrl": "https://elbadrgroupeg.store/image/cache/catalog/SanDisk/FMWd90gGYMhJVsD4V5vR9VVOFw-250x250.png.webp",
       "specs": {
         "template": "opencart",
         "pageCategory": "storage"
@@ -14514,7 +14514,7 @@
       "originalPriceEgp": null,
       "stockStatus": "in_stock",
       "productUrl": "https://elbadrgroupeg.store/sandisk-optimus-5100-nvme-ssd-1tb-m2-2280?path=108",
-      "imageUrl": "https://elbadrgroupeg.store/image/cache/catalog/SanDisk/HF7r2vb4Cse2LRwgSAFcqLnpjX-250x250.png",
+      "imageUrl": "https://elbadrgroupeg.store/image/cache/catalog/SanDisk/HF7r2vb4Cse2LRwgSAFcqLnpjX-250x250.png.webp",
       "specs": {
         "template": "opencart",
         "pageCategory": "storage"
@@ -14530,7 +14530,7 @@
       "originalPriceEgp": null,
       "stockStatus": "in_stock",
       "productUrl": "https://elbadrgroupeg.store/sandisk-optimus-5100-nvme-ssd-500gb-m2-2280?path=108",
-      "imageUrl": "https://elbadrgroupeg.store/image/cache/catalog/SanDisk/nWSKcMTPCulfUVOXXskHcmiph1-250x250.png",
+      "imageUrl": "https://elbadrgroupeg.store/image/cache/catalog/SanDisk/nWSKcMTPCulfUVOXXskHcmiph1-250x250.png.webp",
       "specs": {
         "template": "opencart",
         "pageCategory": "storage"
@@ -14546,7 +14546,7 @@
       "originalPriceEgp": null,
       "stockStatus": "out_of_stock",
       "productUrl": "https://elbadrgroupeg.store/seagate-8tb-st8000dm004?path=108",
-      "imageUrl": "https://elbadrgroupeg.store/image/cache/catalog/Seagate/wff5NaqOL1GgUwoe3JM0TTOKUt-250x250.png",
+      "imageUrl": "https://elbadrgroupeg.store/image/cache/catalog/Seagate/wff5NaqOL1GgUwoe3JM0TTOKUt-250x250.png.webp",
       "specs": {
         "template": "opencart",
         "pageCategory": "storage"
@@ -14562,7 +14562,7 @@
       "originalPriceEgp": null,
       "stockStatus": "in_stock",
       "productUrl": "https://elbadrgroupeg.store/seagate-exos-m-st28000nm003k-28tb-enterprise-hdd?path=108",
-      "imageUrl": "https://elbadrgroupeg.store/image/cache/catalog/Seagate/r2sJnleFuXMSV4xAkYMCCpOI3gIm3hopttxWJUzSfs-250x250.png",
+      "imageUrl": "https://elbadrgroupeg.store/image/cache/catalog/Seagate/r2sJnleFuXMSV4xAkYMCCpOI3gIm3hopttxWJUzSfs-250x250.png.webp",
       "specs": {
         "template": "opencart",
         "pageCategory": "storage"
@@ -14578,7 +14578,7 @@
       "originalPriceEgp": null,
       "stockStatus": "in_stock",
       "productUrl": "https://elbadrgroupeg.store/seagate-exos-m-30tb-st30000nm004k-enterprise-hdd?path=108",
-      "imageUrl": "https://elbadrgroupeg.store/image/cache/catalog/Seagate/r1IXFD8BH98QsiMcFdQqshtmPvlYItIw2Drgyqi70b-250x250.png",
+      "imageUrl": "https://elbadrgroupeg.store/image/cache/catalog/Seagate/r1IXFD8BH98QsiMcFdQqshtmPvlYItIw2Drgyqi70b-250x250.png.webp",
       "specs": {
         "template": "opencart",
         "pageCategory": "storage"
@@ -14594,7 +14594,7 @@
       "originalPriceEgp": null,
       "stockStatus": "in_stock",
       "productUrl": "https://elbadrgroupeg.store/seagate-expansion-desktop-stkp6000400-6tb-external-hdd?path=108",
-      "imageUrl": "https://elbadrgroupeg.store/image/cache/catalog/Seagate/cTY4Wa2fe2Q7BrNZCnEmSVOAGU-250x250.png",
+      "imageUrl": "https://elbadrgroupeg.store/image/cache/catalog/Seagate/cTY4Wa2fe2Q7BrNZCnEmSVOAGU-250x250.png.webp",
       "specs": {
         "template": "opencart",
         "pageCategory": "storage"
@@ -14610,7 +14610,7 @@
       "originalPriceEgp": null,
       "stockStatus": "in_stock",
       "productUrl": "https://elbadrgroupeg.store/seagate-ironwolf-st2000vn003-2tb-nas-hdd?path=108",
-      "imageUrl": "https://elbadrgroupeg.store/image/cache/catalog/Seagate/xoMbT58xAwRUy2HRL6O2MxPTHs-250x250.png",
+      "imageUrl": "https://elbadrgroupeg.store/image/cache/catalog/Seagate/xoMbT58xAwRUy2HRL6O2MxPTHs-250x250.png.webp",
       "specs": {
         "template": "opencart",
         "pageCategory": "storage"
@@ -14626,7 +14626,7 @@
       "originalPriceEgp": null,
       "stockStatus": "in_stock",
       "productUrl": "https://elbadrgroupeg.store/seagate-one-touch-desktop-stnb20000400-20tb-external-hdd?path=108",
-      "imageUrl": "https://elbadrgroupeg.store/image/cache/catalog/Seagate/Xdem140Cgg5eV5Z2SF48pNS2ZN-250x250.png",
+      "imageUrl": "https://elbadrgroupeg.store/image/cache/catalog/Seagate/Xdem140Cgg5eV5Z2SF48pNS2ZN-250x250.png.webp",
       "specs": {
         "template": "opencart",
         "pageCategory": "storage"
@@ -14642,7 +14642,7 @@
       "originalPriceEgp": null,
       "stockStatus": "in_stock",
       "productUrl": "https://elbadrgroupeg.store/seagate-one-touch-desktop-stnb24000400-24tb-external-hdd?path=108",
-      "imageUrl": "https://elbadrgroupeg.store/image/cache/catalog/Seagate/HSUZY4sIJti5kk4mRrM41L75Fo-250x250.png",
+      "imageUrl": "https://elbadrgroupeg.store/image/cache/catalog/Seagate/HSUZY4sIJti5kk4mRrM41L75Fo-250x250.png.webp",
       "specs": {
         "template": "opencart",
         "pageCategory": "storage"
@@ -14658,7 +14658,7 @@
       "originalPriceEgp": null,
       "stockStatus": "out_of_stock",
       "productUrl": "https://elbadrgroupeg.store/seagate-skyhawk-ai-16tb-3-5-inch-sata-256mb-7200rpm-hard-drive?path=108",
-      "imageUrl": "https://elbadrgroupeg.store/image/cache/catalog/products_2023/jRubkjH92qLKbKfGLafj9VzsHmITjQzULI2-250x250.png",
+      "imageUrl": "https://elbadrgroupeg.store/image/cache/catalog/products_2023/jRubkjH92qLKbKfGLafj9VzsHmITjQzULI2-250x250.png.webp",
       "specs": {
         "template": "opencart",
         "pageCategory": "storage"
@@ -14674,7 +14674,7 @@
       "originalPriceEgp": null,
       "stockStatus": "in_stock",
       "productUrl": "https://elbadrgroupeg.store/seagate-skyhawk-ai-st24000ve000-24tb-surveillance-hdd?path=108",
-      "imageUrl": "https://elbadrgroupeg.store/image/cache/catalog/Seagate/VoU4zjEmnEaNIi3YW1i1YbYTZy-250x250.png",
+      "imageUrl": "https://elbadrgroupeg.store/image/cache/catalog/Seagate/VoU4zjEmnEaNIi3YW1i1YbYTZy-250x250.png.webp",
       "specs": {
         "template": "opencart",
         "pageCategory": "storage"
@@ -14690,7 +14690,7 @@
       "originalPriceEgp": null,
       "stockStatus": "in_stock",
       "productUrl": "https://elbadrgroupeg.store/seagate-skyhawk-ai-st32000ve000-32tb-surveillance-hdd?path=108",
-      "imageUrl": "https://elbadrgroupeg.store/image/cache/catalog/Seagate/0kLQ65czNquZR6rGHd94iXOskO-250x250.png",
+      "imageUrl": "https://elbadrgroupeg.store/image/cache/catalog/Seagate/0kLQ65czNquZR6rGHd94iXOskO-250x250.png.webp",
       "specs": {
         "template": "opencart",
         "pageCategory": "storage"
@@ -14706,7 +14706,7 @@
       "originalPriceEgp": 4300,
       "stockStatus": "out_of_stock",
       "productUrl": "https://elbadrgroupeg.store/teamgroup-mp33-1tb-slc?path=108",
-      "imageUrl": "https://elbadrgroupeg.store/image/cache/catalog/Team-Group/poyuWMgySyhue30X6bOuOU9lrR-250x250.png",
+      "imageUrl": "https://elbadrgroupeg.store/image/cache/catalog/Team-Group/poyuWMgySyhue30X6bOuOU9lrR-250x250.png.webp",
       "specs": {
         "template": "opencart",
         "pageCategory": "storage"
@@ -14722,7 +14722,7 @@
       "originalPriceEgp": null,
       "stockStatus": "out_of_stock",
       "productUrl": "https://elbadrgroupeg.store/teamgroup-mp33-256gb-slc-cache?path=108",
-      "imageUrl": "https://elbadrgroupeg.store/image/cache/catalog/Team-Group/r8xquvn193WPaef36MWnVeyuXQsTDCP6O4zG2GvYyHS-250x250.png",
+      "imageUrl": "https://elbadrgroupeg.store/image/cache/catalog/Team-Group/r8xquvn193WPaef36MWnVeyuXQsTDCP6O4zG2GvYyHS-250x250.png.webp",
       "specs": {
         "template": "opencart",
         "pageCategory": "storage"
@@ -14738,7 +14738,7 @@
       "originalPriceEgp": null,
       "stockStatus": "out_of_stock",
       "productUrl": "https://elbadrgroupeg.store/teamgroup-t-force-cardea-zero-z44l-500gb?path=108",
-      "imageUrl": "https://elbadrgroupeg.store/image/cache/catalog/Team-Group/Ycnu819DDVMYw2doCsANKxDXwpDrSbTuMVsjqlAG1qZ-250x250.png",
+      "imageUrl": "https://elbadrgroupeg.store/image/cache/catalog/Team-Group/Ycnu819DDVMYw2doCsANKxDXwpDrSbTuMVsjqlAG1qZ-250x250.png.webp",
       "specs": {
         "template": "opencart",
         "pageCategory": "storage"
@@ -14754,7 +14754,7 @@
       "originalPriceEgp": null,
       "stockStatus": "out_of_stock",
       "productUrl": "https://elbadrgroupeg.store/twinmos-alphapro-512gb?path=108",
-      "imageUrl": "https://elbadrgroupeg.store/image/cache/catalog/TwinMos/TfZNufyUff21s6JkafkidU8jqa-250x250.png",
+      "imageUrl": "https://elbadrgroupeg.store/image/cache/catalog/TwinMos/TfZNufyUff21s6JkafkidU8jqa-250x250.png.webp",
       "specs": {
         "template": "opencart",
         "pageCategory": "storage"
@@ -14770,7 +14770,7 @@
       "originalPriceEgp": 2900,
       "stockStatus": "in_stock",
       "productUrl": "https://elbadrgroupeg.store/twinmos-hyper-ssd-h2-ultra-256gb-sata-iii?path=108",
-      "imageUrl": "https://elbadrgroupeg.store/image/cache/catalog/TwinMos/nf4JbOJh72BtoBLKkJTJRYJdGs-250x250.png",
+      "imageUrl": "https://elbadrgroupeg.store/image/cache/catalog/TwinMos/nf4JbOJh72BtoBLKkJTJRYJdGs-250x250.png.webp",
       "specs": {
         "template": "opencart",
         "pageCategory": "storage"
@@ -14786,7 +14786,7 @@
       "originalPriceEgp": null,
       "stockStatus": "out_of_stock",
       "productUrl": "https://elbadrgroupeg.store/twinmos-xtreme-nv1tbg42280v-1tb-m.2-2280?path=108",
-      "imageUrl": "https://elbadrgroupeg.store/image/cache/catalog/TwinMos/XVbvMt7mvApl1I59oMdfQJsxXLjKl7sN5m9eYxSogQ-250x250.png",
+      "imageUrl": "https://elbadrgroupeg.store/image/cache/catalog/TwinMos/XVbvMt7mvApl1I59oMdfQJsxXLjKl7sN5m9eYxSogQ-250x250.png.webp",
       "specs": {
         "template": "opencart",
         "pageCategory": "storage"
@@ -14802,7 +14802,7 @@
       "originalPriceEgp": null,
       "stockStatus": "out_of_stock",
       "productUrl": "https://elbadrgroupeg.store/wd-black-1tb-sn850p-nvme-m.2-ssd?path=108",
-      "imageUrl": "https://elbadrgroupeg.store/image/cache/catalog/WD/nTAK7FDVvfgao5sNbeKHwl4ojj-250x250.png",
+      "imageUrl": "https://elbadrgroupeg.store/image/cache/catalog/WD/nTAK7FDVvfgao5sNbeKHwl4ojj-250x250.png.webp",
       "specs": {
         "template": "opencart",
         "pageCategory": "storage"
@@ -14818,7 +14818,7 @@
       "originalPriceEgp": null,
       "stockStatus": "out_of_stock",
       "productUrl": "https://elbadrgroupeg.store/wd-black-6tb-performance-desktop-hard-disk-drive-7200-rpm-sata-6gb-s-256mb-cache-3-5-inch?path=108",
-      "imageUrl": "https://elbadrgroupeg.store/image/cache/catalog/WD/HpnyNkprViIcvajLh5oZP0CxShFJmoF4FOIp7MF8ndE-250x250w.jpg",
+      "imageUrl": "https://elbadrgroupeg.store/image/cache/catalog/WD/HpnyNkprViIcvajLh5oZP0CxShFJmoF4FOIp7MF8ndE-250x250w.jpg.webp",
       "specs": {
         "template": "opencart",
         "pageCategory": "storage"
@@ -14834,7 +14834,7 @@
       "originalPriceEgp": null,
       "stockStatus": "out_of_stock",
       "productUrl": "https://elbadrgroupeg.store/wd-blue-m-2-500gb-internal-ssd-solid-state-drive-sata-6gb-s?path=108",
-      "imageUrl": "https://elbadrgroupeg.store/image/cache/catalog/20-250-082-04-250x250w.jpg",
+      "imageUrl": "https://elbadrgroupeg.store/image/cache/catalog/20-250-082-04-250x250w.jpg.webp",
       "specs": {
         "template": "opencart",
         "pageCategory": "storage"
@@ -14850,7 +14850,7 @@
       "originalPriceEgp": null,
       "stockStatus": "out_of_stock",
       "productUrl": "https://elbadrgroupeg.store/wd-blue-sn5000-nvme-ssd-500gb?path=108",
-      "imageUrl": "https://elbadrgroupeg.store/image/cache/catalog/WD/ySzvERJCmClRVEMQJuWGqgCEQa-250x250.png",
+      "imageUrl": "https://elbadrgroupeg.store/image/cache/catalog/WD/ySzvERJCmClRVEMQJuWGqgCEQa-250x250.png.webp",
       "specs": {
         "template": "opencart",
         "pageCategory": "storage"
@@ -14866,7 +14866,7 @@
       "originalPriceEgp": null,
       "stockStatus": "out_of_stock",
       "productUrl": "https://elbadrgroupeg.store/wd-blue-sn5000-wds200t4b0e-2tb-nvme-ssd?path=108",
-      "imageUrl": "https://elbadrgroupeg.store/image/cache/catalog/WD/bhP4WZmjtpaK2YB8QMVh25iMno-250x250.png",
+      "imageUrl": "https://elbadrgroupeg.store/image/cache/catalog/WD/bhP4WZmjtpaK2YB8QMVh25iMno-250x250.png.webp",
       "specs": {
         "template": "opencart",
         "pageCategory": "storage"
@@ -14877,12 +14877,12 @@
       "externalId": "6862",
       "name": "WD Blue SN5000 WDS400T4B0E 4TB NVMe SSD — M.2 2280, PCIe Gen4 x4 Interface, Sequential Read up to 5,500 MB/s, Sequential Write up to 4,880 MB/s, 690K IOPS Random Read, 900K IOPS Random Write, 1200 TBW Endurance, Western Digital 3D NAND",
       "category": "storage",
-      "priceEgp": 18999,
+      "priceEgp": 29999,
       "priceIsPlaceholder": false,
-      "originalPriceEgp": 29999,
+      "originalPriceEgp": null,
       "stockStatus": "out_of_stock",
       "productUrl": "https://elbadrgroupeg.store/wd-blue-sn5000-wds400t4b0e-4tb-nvme-ssd?path=108",
-      "imageUrl": "https://elbadrgroupeg.store/image/cache/catalog/WD/loQKyDDNxd8TUAjDnx35qPW7L7-250x250.png",
+      "imageUrl": "https://elbadrgroupeg.store/image/cache/catalog/WD/loQKyDDNxd8TUAjDnx35qPW7L7-250x250.png.webp",
       "specs": {
         "template": "opencart",
         "pageCategory": "storage"
@@ -14898,7 +14898,7 @@
       "originalPriceEgp": 5300,
       "stockStatus": "in_stock",
       "productUrl": "https://elbadrgroupeg.store/wd-blue-sn5100-nvme-ssd-500gb-m2-2280?path=108",
-      "imageUrl": "https://elbadrgroupeg.store/image/cache/catalog/WD/lDUfFL5kqqH7gbnppSFFHbkKrm-250x250.png",
+      "imageUrl": "https://elbadrgroupeg.store/image/cache/catalog/WD/lDUfFL5kqqH7gbnppSFFHbkKrm-250x250.png.webp",
       "specs": {
         "template": "opencart",
         "pageCategory": "storage"
@@ -14914,7 +14914,7 @@
       "originalPriceEgp": null,
       "stockStatus": "out_of_stock",
       "productUrl": "https://elbadrgroupeg.store/wd-my-book-desktop-external-hdd-24tb-black-usb-3-2?path=108",
-      "imageUrl": "https://elbadrgroupeg.store/image/cache/catalog/WD/Mi21rwfAwqH8lC0PdQNwcPI0up-250x250.png",
+      "imageUrl": "https://elbadrgroupeg.store/image/cache/catalog/WD/Mi21rwfAwqH8lC0PdQNwcPI0up-250x250.png.webp",
       "specs": {
         "template": "opencart",
         "pageCategory": "storage"
@@ -14930,7 +14930,7 @@
       "originalPriceEgp": null,
       "stockStatus": "in_stock",
       "productUrl": "https://elbadrgroupeg.store/wd-my-passport-2tb-portable-external-hdd-usb-3-2-gen-1-hardware-encryption?path=108",
-      "imageUrl": "https://elbadrgroupeg.store/image/cache/catalog/WD/lHFdtbwhkSsyi1UujdfOhEGpKO-250x250.png",
+      "imageUrl": "https://elbadrgroupeg.store/image/cache/catalog/WD/lHFdtbwhkSsyi1UujdfOhEGpKO-250x250.png.webp",
       "specs": {
         "template": "opencart",
         "pageCategory": "storage"
@@ -14946,7 +14946,7 @@
       "originalPriceEgp": null,
       "stockStatus": "in_stock",
       "productUrl": "https://elbadrgroupeg.store/wd-purple-pro-24tb-surveillance-hdd-wd241purp?path=108",
-      "imageUrl": "https://elbadrgroupeg.store/image/cache/catalog/WD/tPPAkFGlKR7PXlgb6GgnkPBblt79bL1inr3AVvq6Qu-250x250.png",
+      "imageUrl": "https://elbadrgroupeg.store/image/cache/catalog/WD/tPPAkFGlKR7PXlgb6GgnkPBblt79bL1inr3AVvq6Qu-250x250.png.webp",
       "specs": {
         "template": "opencart",
         "pageCategory": "storage"
@@ -14962,7 +14962,7 @@
       "originalPriceEgp": 9500,
       "stockStatus": "in_stock",
       "productUrl": "https://elbadrgroupeg.store/wd-black-sn7100-1tb-nvme-ssd-m2-2280-pcie-gen4-x4-wds100t4x0e-00cja0?path=108",
-      "imageUrl": "https://elbadrgroupeg.store/image/cache/catalog/WD/rBRra9sEVtWq5FjyktQj2V9wCnBt5JSkl0BD9mlrzOcsyZFRmhDJNcSajsU-250x250.jpg",
+      "imageUrl": "https://elbadrgroupeg.store/image/cache/catalog/WD/rBRra9sEVtWq5FjyktQj2V9wCnBt5JSkl0BD9mlrzOcsyZFRmhDJNcSajsU-250x250.jpg.webp",
       "specs": {
         "template": "opencart",
         "pageCategory": "storage"
@@ -14978,7 +14978,7 @@
       "originalPriceEgp": 9500,
       "stockStatus": "out_of_stock",
       "productUrl": "https://elbadrgroupeg.store/wd_black-sn7100-nvme-ssd-1tb-m-2-2280?path=108",
-      "imageUrl": "https://elbadrgroupeg.store/image/cache/catalog/WD/n4UMLPR03j8lyzOYYjGXkFwrb3-250x250.png",
+      "imageUrl": "https://elbadrgroupeg.store/image/cache/catalog/WD/n4UMLPR03j8lyzOYYjGXkFwrb3-250x250.png.webp",
       "specs": {
         "template": "opencart",
         "pageCategory": "storage"
@@ -14994,7 +14994,7 @@
       "originalPriceEgp": null,
       "stockStatus": "in_stock",
       "productUrl": "https://elbadrgroupeg.store/wd-black-sn770-nvme-m2-ssd-wds250g3x0e?path=108",
-      "imageUrl": "https://elbadrgroupeg.store/image/cache/catalog/WD/rMORhajrdKXKwh8aIQtrsL3VIK-250x250.png",
+      "imageUrl": "https://elbadrgroupeg.store/image/cache/catalog/WD/rMORhajrdKXKwh8aIQtrsL3VIK-250x250.png.webp",
       "specs": {
         "template": "opencart",
         "pageCategory": "storage"
@@ -15010,7 +15010,7 @@
       "originalPriceEgp": null,
       "stockStatus": "in_stock",
       "productUrl": "https://elbadrgroupeg.store/wd_black-sn8100-1tb-nvme-ssd-pcie-5.0-x4-(gen-5),-m.2-2280,-up-to-14,900-mb-s-read-11,000-mb-s-write,-no-heatsink-(wds100t1x0m-00cmt0)?path=108",
-      "imageUrl": "https://elbadrgroupeg.store/image/cache/catalog/WD/e4ZUQWfTuNy4cIOZckDcMTDugo-250x250.png",
+      "imageUrl": "https://elbadrgroupeg.store/image/cache/catalog/WD/e4ZUQWfTuNy4cIOZckDcMTDugo-250x250.png.webp",
       "specs": {
         "template": "opencart",
         "pageCategory": "storage"
@@ -15026,7 +15026,7 @@
       "originalPriceEgp": null,
       "stockStatus": "in_stock",
       "productUrl": "https://elbadrgroupeg.store/wd-black-sn8100-2tb-nvme-ssd-pcie5-gen5-14900mbs?path=108",
-      "imageUrl": "https://elbadrgroupeg.store/image/cache/catalog/WD/9aI0pq98y0LZkOWVngMa7HYwNE-250x250.png",
+      "imageUrl": "https://elbadrgroupeg.store/image/cache/catalog/WD/9aI0pq98y0LZkOWVngMa7HYwNE-250x250.png.webp",
       "specs": {
         "template": "opencart",
         "pageCategory": "storage"
@@ -15042,7 +15042,7 @@
       "originalPriceEgp": null,
       "stockStatus": "out_of_stock",
       "productUrl": "https://elbadrgroupeg.store/western-digital-2tb-wd-blue?path=108",
-      "imageUrl": "https://elbadrgroupeg.store/image/cache/catalog/WD/BhlGUGKWsyUVctKZdIKjcilaJl-250x250.png",
+      "imageUrl": "https://elbadrgroupeg.store/image/cache/catalog/WD/BhlGUGKWsyUVctKZdIKjcilaJl-250x250.png.webp",
       "specs": {
         "template": "opencart",
         "pageCategory": "storage"
@@ -15058,7 +15058,7 @@
       "originalPriceEgp": null,
       "stockStatus": "in_stock",
       "productUrl": "https://elbadrgroupeg.store/western-digital-blue-sa510-1tb?path=108",
-      "imageUrl": "https://elbadrgroupeg.store/image/cache/catalog/WD/8ElBo2567jCcGXT12LelXqr8T9s2mHeyDFrsIu614t-250x250.png",
+      "imageUrl": "https://elbadrgroupeg.store/image/cache/catalog/WD/8ElBo2567jCcGXT12LelXqr8T9s2mHeyDFrsIu614t-250x250.png.webp",
       "specs": {
         "template": "opencart",
         "pageCategory": "storage"
@@ -15074,7 +15074,7 @@
       "originalPriceEgp": null,
       "stockStatus": "in_stock",
       "productUrl": "https://elbadrgroupeg.store/ultrastar-dc-ha340-10tb-sata-data-center-hdd?path=108",
-      "imageUrl": "https://elbadrgroupeg.store/image/cache/catalog/WD/XYhX6hHtwqhhIRanYAzUaDH5Tl-250x250.png",
+      "imageUrl": "https://elbadrgroupeg.store/image/cache/catalog/WD/XYhX6hHtwqhhIRanYAzUaDH5Tl-250x250.png.webp",
       "specs": {
         "template": "opencart",
         "pageCategory": "storage"
@@ -15090,7 +15090,7 @@
       "originalPriceEgp": null,
       "stockStatus": "in_stock",
       "productUrl": "https://elbadrgroupeg.store/ultrastar-dc-ha340-12tb-sata-data-center-hdd?path=108",
-      "imageUrl": "https://elbadrgroupeg.store/image/cache/catalog/WD/2GB9tXS160B6Rbeeo2Nq6239T1-250x250.png",
+      "imageUrl": "https://elbadrgroupeg.store/image/cache/catalog/WD/2GB9tXS160B6Rbeeo2Nq6239T1-250x250.png.webp",
       "specs": {
         "template": "opencart",
         "pageCategory": "storage"
@@ -15106,7 +15106,7 @@
       "originalPriceEgp": null,
       "stockStatus": "in_stock",
       "productUrl": "https://elbadrgroupeg.store/ultrastar-dc-hc320-8tb-sas-data-center-hdd?path=108",
-      "imageUrl": "https://elbadrgroupeg.store/image/cache/catalog/WD/03VAX3i8M9zk1yDS9QsCaNPbd0-250x250.png",
+      "imageUrl": "https://elbadrgroupeg.store/image/cache/catalog/WD/03VAX3i8M9zk1yDS9QsCaNPbd0-250x250.png.webp",
       "specs": {
         "template": "opencart",
         "pageCategory": "storage"
@@ -15122,7 +15122,7 @@
       "originalPriceEgp": null,
       "stockStatus": "in_stock",
       "productUrl": "https://elbadrgroupeg.store/western-digital-ultrastar-dc-hc555-20tb-sata-enterprise-hdd?path=108",
-      "imageUrl": "https://elbadrgroupeg.store/image/cache/catalog/products_2026/hSa1yGhYhmz4pambiG7VER1Qum-250x250.png",
+      "imageUrl": "https://elbadrgroupeg.store/image/cache/catalog/products_2026/hSa1yGhYhmz4pambiG7VER1Qum-250x250.png.webp",
       "specs": {
         "template": "opencart",
         "pageCategory": "storage"
@@ -15138,7 +15138,7 @@
       "originalPriceEgp": null,
       "stockStatus": "in_stock",
       "productUrl": "https://elbadrgroupeg.store/wd-ultrastar-dc-hc580-24tb-sata-enterprise-hdd?path=108",
-      "imageUrl": "https://elbadrgroupeg.store/image/cache/catalog/WD/9ojWwhZPV02IgnLZveOJSE6JT6-250x250.png",
+      "imageUrl": "https://elbadrgroupeg.store/image/cache/catalog/WD/9ojWwhZPV02IgnLZveOJSE6JT6-250x250.png.webp",
       "specs": {
         "template": "opencart",
         "pageCategory": "storage"
@@ -15154,7 +15154,7 @@
       "originalPriceEgp": null,
       "stockStatus": "out_of_stock",
       "productUrl": "https://elbadrgroupeg.store/western-digital-ultrastar-dc-hc590-26tb-sata-enterprise-hdd?path=108",
-      "imageUrl": "https://elbadrgroupeg.store/image/cache/catalog/WD/ugqhDWujWU3O3CFU3EeQ886c47-250x250.png",
+      "imageUrl": "https://elbadrgroupeg.store/image/cache/catalog/WD/ugqhDWujWU3O3CFU3EeQ886c47-250x250.png.webp",
       "specs": {
         "template": "opencart",
         "pageCategory": "storage"
@@ -15170,7 +15170,7 @@
       "originalPriceEgp": null,
       "stockStatus": "out_of_stock",
       "productUrl": "https://elbadrgroupeg.store/western-digital-wd_black-sn7100-2tb?path=108",
-      "imageUrl": "https://elbadrgroupeg.store/image/cache/catalog/WD/i9Gd453ch1m3MVL7bAHnZ2nPWh-250x250.png",
+      "imageUrl": "https://elbadrgroupeg.store/image/cache/catalog/WD/i9Gd453ch1m3MVL7bAHnZ2nPWh-250x250.png.webp",
       "specs": {
         "template": "opencart",
         "pageCategory": "storage"
@@ -15186,7 +15186,7 @@
       "originalPriceEgp": null,
       "stockStatus": "out_of_stock",
       "productUrl": "https://elbadrgroupeg.store/western-digital-wd_black-sn7100-4tb?path=108",
-      "imageUrl": "https://elbadrgroupeg.store/image/cache/catalog/WD/mtJiY9VFNzr9DfD54b7IOH6NPO-250x250.png",
+      "imageUrl": "https://elbadrgroupeg.store/image/cache/catalog/WD/mtJiY9VFNzr9DfD54b7IOH6NPO-250x250.png.webp",
       "specs": {
         "template": "opencart",
         "pageCategory": "storage"
@@ -15202,7 +15202,7 @@
       "originalPriceEgp": null,
       "stockStatus": "in_stock",
       "productUrl": "https://elbadrgroupeg.store/wd-black-sn850x-1tb?path=108",
-      "imageUrl": "https://elbadrgroupeg.store/image/cache/catalog/WD/rhCa1pSNtmfvvnNcbcebmzaPlT-250x250.png",
+      "imageUrl": "https://elbadrgroupeg.store/image/cache/catalog/WD/rhCa1pSNtmfvvnNcbcebmzaPlT-250x250.png.webp",
       "specs": {
         "template": "opencart",
         "pageCategory": "storage"
@@ -15218,7 +15218,7 @@
       "originalPriceEgp": null,
       "stockStatus": "out_of_stock",
       "productUrl": "https://elbadrgroupeg.store/western-digital-wd_black-sn850x-1tb?path=108",
-      "imageUrl": "https://elbadrgroupeg.store/image/cache/catalog/WD/TeHtLUEOP5tF4EBH6XX6hJRieH-250x250.png",
+      "imageUrl": "https://elbadrgroupeg.store/image/cache/catalog/WD/TeHtLUEOP5tF4EBH6XX6hJRieH-250x250.png.webp",
       "specs": {
         "template": "opencart",
         "pageCategory": "storage"
@@ -15234,7 +15234,7 @@
       "originalPriceEgp": null,
       "stockStatus": "out_of_stock",
       "productUrl": "https://elbadrgroupeg.store/western-digital-wd_black-sn850x-2tb?path=108",
-      "imageUrl": "https://elbadrgroupeg.store/image/cache/catalog/WD/A8CYCKGa1hvdUqXlNZAa6D5VhI-250x250.png",
+      "imageUrl": "https://elbadrgroupeg.store/image/cache/catalog/WD/A8CYCKGa1hvdUqXlNZAa6D5VhI-250x250.png.webp",
       "specs": {
         "template": "opencart",
         "pageCategory": "storage"
@@ -15250,7 +15250,7 @@
       "originalPriceEgp": null,
       "stockStatus": "out_of_stock",
       "productUrl": "https://elbadrgroupeg.store/western-digital-wd_black-sn850x-4tb?path=108",
-      "imageUrl": "https://elbadrgroupeg.store/image/cache/catalog/WD/1adoWFa8THb3J01815AeajradQ-250x250.png",
+      "imageUrl": "https://elbadrgroupeg.store/image/cache/catalog/WD/1adoWFa8THb3J01815AeajradQ-250x250.png.webp",
       "specs": {
         "template": "opencart",
         "pageCategory": "storage"
@@ -15266,7 +15266,7 @@
       "originalPriceEgp": null,
       "stockStatus": "in_stock",
       "productUrl": "https://elbadrgroupeg.store/western-digital-wd_black-sn850x-8tb?path=108",
-      "imageUrl": "https://elbadrgroupeg.store/image/cache/catalog/WD/N5PJu423jRrLIbzB69syoaXF6M-250x250.png",
+      "imageUrl": "https://elbadrgroupeg.store/image/cache/catalog/WD/N5PJu423jRrLIbzB69syoaXF6M-250x250.png.webp",
       "specs": {
         "template": "opencart",
         "pageCategory": "storage"
@@ -15282,7 +15282,7 @@
       "originalPriceEgp": null,
       "stockStatus": "out_of_stock",
       "productUrl": "https://elbadrgroupeg.store/xpg-gammix-s11-240gb-3d-nand-nvme-gen3x4-m-2-2280-solid-state-drive?path=108",
-      "imageUrl": "https://elbadrgroupeg.store/image/cache/catalog/600-250x250.jpg",
+      "imageUrl": "https://elbadrgroupeg.store/image/cache/catalog/600-250x250.jpg.webp",
       "specs": {
         "template": "opencart",
         "pageCategory": "storage"
@@ -15295,10 +15295,10 @@
       "category": "storage",
       "priceEgp": 1499,
       "priceIsPlaceholder": false,
-      "originalPriceEgp": 1750,
+      "originalPriceEgp": 3650,
       "stockStatus": "out_of_stock",
       "productUrl": "https://elbadrgroupeg.store/xpg-gammix-s11-480gb-3d-nand-nvme-gen3x4-m-2-2280-solid-state-drive?path=108",
-      "imageUrl": "https://elbadrgroupeg.store/image/cache/catalog/71PIWB+-PKL._SL1500_-250x250.jpg",
+      "imageUrl": "https://elbadrgroupeg.store/image/cache/catalog/71PIWB+-PKL._SL1500_-250x250.jpg.webp",
       "specs": {
         "template": "opencart",
         "pageCategory": "storage"

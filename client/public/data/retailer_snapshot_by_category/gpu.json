@@ -1,5 +1,5 @@
 {
-  "capturedAt": "2026-12-13T16:59:07.568Z",
+  "capturedAt": "2026-12-15T22:35:53.118Z",
   "products": [
     {
       "retailerId": "alfrensia",
@@ -5121,7 +5121,7 @@
       "externalId": "msi-geforce-gt-730-n730-4gd3v2-4gb-ddr3-128-bit-graphic-card",
       "name": "MSI GeForce GT 730 N730-4GD3V2 4GB DDR3 128-Bit Graphic Card",
       "category": "gpu",
-      "priceEgp": 4499,
+      "priceEgp": 4999,
       "originalPriceEgp": null,
       "stockStatus": "unknown",
       "productUrl": "https://alfrensia.com/en/product/msi-geforce-gt-730-n730-4gd3v2-4gb-ddr3-128-bit-graphic-card/",
@@ -8066,7 +8066,7 @@
       "originalPriceEgp": null,
       "stockStatus": "in_stock",
       "productUrl": "https://elbadrgroupeg.store/aorus-geforce-rtx-5070-master-12g?path=24",
-      "imageUrl": "https://elbadrgroupeg.store/image/cache/catalog/Gigabyte/4S3uRrtwgUU8uUaK5yzGjTfOEU-250x250.png",
+      "imageUrl": "https://elbadrgroupeg.store/image/cache/catalog/Gigabyte/4S3uRrtwgUU8uUaK5yzGjTfOEU-250x250.png.webp",
       "specs": {
         "template": "opencart",
         "pageCategory": "gpu"
@@ -8082,7 +8082,7 @@
       "originalPriceEgp": null,
       "stockStatus": "out_of_stock",
       "productUrl": "https://elbadrgroupeg.store/aorus-geforce-rtx-5080-master-16g?path=24",
-      "imageUrl": "https://elbadrgroupeg.store/image/cache/catalog/Gigabyte/oYEG9h66GrD6UlmPIhdLQCD686-250x250.png",
+      "imageUrl": "https://elbadrgroupeg.store/image/cache/catalog/Gigabyte/oYEG9h66GrD6UlmPIhdLQCD686-250x250.png.webp",
       "specs": {
         "template": "opencart",
         "pageCategory": "gpu"
@@ -8098,7 +8098,7 @@
       "originalPriceEgp": null,
       "stockStatus": "in_stock",
       "productUrl": "https://elbadrgroupeg.store/aorus-geforce-rtx-5080-master-ice-16g?path=24",
-      "imageUrl": "https://elbadrgroupeg.store/image/cache/catalog/Gigabyte/KG88AQU3dUMyASgulqIv5BJzOC-250x250.png",
+      "imageUrl": "https://elbadrgroupeg.store/image/cache/catalog/Gigabyte/KG88AQU3dUMyASgulqIv5BJzOC-250x250.png.webp",
       "specs": {
         "template": "opencart",
         "pageCategory": "gpu"
@@ -8114,7 +8114,7 @@
       "originalPriceEgp": null,
       "stockStatus": "in_stock",
       "productUrl": "https://elbadrgroupeg.store/gigabyte-aorus-geforce-rtx-3080-xtreme-waterforce-wb-10g-graphics-card-waterforce-water-block-cooling-system-10gb-320-bit-gddr6x-gv-n3080aorusx-wb-10gd-video-card-1?path=24",
-      "imageUrl": "https://elbadrgroupeg.store/image/cache/catalog/Gigabyte/8a1MpwMcwxcyyTt08Hv3W4MKnzbEGjtPNQKGNNr-250x250w.jpg",
+      "imageUrl": "https://elbadrgroupeg.store/image/cache/catalog/Gigabyte/8a1MpwMcwxcyyTt08Hv3W4MKnzbEGjtPNQKGNNr-250x250w.jpg.webp",
       "specs": {
         "template": "opencart",
         "pageCategory": "gpu"
@@ -8130,7 +8130,7 @@
       "originalPriceEgp": null,
       "stockStatus": "in_stock",
       "productUrl": "https://elbadrgroupeg.store/asus-dual-geforce-rtx-3050-oc-edition-6gb-gddr6?path=24",
-      "imageUrl": "https://elbadrgroupeg.store/image/cache/catalog/Asus/eRpu2t69z4P5uH3W0hEvuAYfCy-250x250.png",
+      "imageUrl": "https://elbadrgroupeg.store/image/cache/catalog/Asus/eRpu2t69z4P5uH3W0hEvuAYfCy-250x250.png.webp",
       "specs": {
         "template": "opencart",
         "pageCategory": "gpu"
@@ -8146,7 +8146,7 @@
       "originalPriceEgp": null,
       "stockStatus": "in_stock",
       "productUrl": "https://elbadrgroupeg.store/asus-dual-geforce-rtx-5050-oc-edition-8gb-gddr6?path=24",
-      "imageUrl": "https://elbadrgroupeg.store/image/cache/catalog/Asus/LguhxHNayigoWmtilcrzUpxru6-250x250.png",
+      "imageUrl": "https://elbadrgroupeg.store/image/cache/catalog/Asus/LguhxHNayigoWmtilcrzUpxru6-250x250.png.webp",
       "specs": {
         "template": "opencart",
         "pageCategory": "gpu"
@@ -8157,12 +8157,12 @@
       "externalId": "6635",
       "name": "ASUS Dual GeForce RTX 5060 Ti 16GB GDDR7 OC Edition Graphics Card — 2.5-Slot, PCIe 5.0, 4608 CUDA Cores, 2632 MHz OC Clock, 28 Gbps Memory Speed, 128-bit Memory Interface, 2x Axial-tech Fans, HDMI 2.1b, 3x DisplayPort 2.1b, 550W PSU Recommended",
       "category": "gpu",
-      "priceEgp": 42500,
+      "priceEgp": 44500,
       "priceIsPlaceholder": false,
       "originalPriceEgp": null,
       "stockStatus": "in_stock",
       "productUrl": "https://elbadrgroupeg.store/asus-dual-geforce-rtx-5060-ti-16gb-gddr7-oc?path=24",
-      "imageUrl": "https://elbadrgroupeg.store/image/cache/catalog/Asus/SnHf69EvJZOqyedpMzKpSOmcM5-250x250.png",
+      "imageUrl": "https://elbadrgroupeg.store/image/cache/catalog/Asus/SnHf69EvJZOqyedpMzKpSOmcM5-250x250.png.webp",
       "specs": {
         "template": "opencart",
         "pageCategory": "gpu"
@@ -8178,7 +8178,7 @@
       "originalPriceEgp": null,
       "stockStatus": "in_stock",
       "productUrl": "https://elbadrgroupeg.store/asus-dual-geforce-rtx-5060-ti-16gb-gddr7-white-oc?path=24",
-      "imageUrl": "https://elbadrgroupeg.store/image/cache/catalog/Asus/hmYSLgi0aCoRlgp6ccMHrf3Wmc-250x250.png",
+      "imageUrl": "https://elbadrgroupeg.store/image/cache/catalog/Asus/hmYSLgi0aCoRlgp6ccMHrf3Wmc-250x250.png.webp",
       "specs": {
         "template": "opencart",
         "pageCategory": "gpu"
@@ -8194,7 +8194,23 @@
       "originalPriceEgp": null,
       "stockStatus": "in_stock",
       "productUrl": "https://elbadrgroupeg.store/asus-dual-geforce-rtx-5060-ti-8gb-gddr7-oc?path=24",
-      "imageUrl": "https://elbadrgroupeg.store/image/cache/catalog/Asus/aeQnKh4TkzksOmEjUYPssFFUU0-250x250.png",
+      "imageUrl": "https://elbadrgroupeg.store/image/cache/catalog/Asus/aeQnKh4TkzksOmEjUYPssFFUU0-250x250.png.webp",
+      "specs": {
+        "template": "opencart",
+        "pageCategory": "gpu"
+      }
+    },
+    {
+      "retailerId": "elbadr",
+      "externalId": "7330",
+      "name": "ASUS Dual GeForce RTX 5060 Ti OC 16GB White Edition – GDDR7, PCIe 5.0, 2.5-Slot, Axial-Tech Fans, Dual BIOS, Vented Backplate",
+      "category": "gpu",
+      "priceEgp": 46500,
+      "priceIsPlaceholder": false,
+      "originalPriceEgp": null,
+      "stockStatus": "in_stock",
+      "productUrl": "https://elbadrgroupeg.store/asus-dual-rtx-5060-ti-oc-16gb-white?path=24",
+      "imageUrl": "https://elbadrgroupeg.store/image/cache/catalog/Asus/yIhZyZBsi0DdrSMAcmOc3RwxUg-250x250.png.webp",
       "specs": {
         "template": "opencart",
         "pageCategory": "gpu"
@@ -8210,7 +8226,7 @@
       "originalPriceEgp": null,
       "stockStatus": "out_of_stock",
       "productUrl": "https://elbadrgroupeg.store/asus-dual-geforce-rtx-5060-white-oc-edition-8gb-gddr7?path=24",
-      "imageUrl": "https://elbadrgroupeg.store/image/cache/catalog/Asus/2AaADZE64Oz2TCysf7ZXvwUiiq-250x250.png",
+      "imageUrl": "https://elbadrgroupeg.store/image/cache/catalog/Asus/2AaADZE64Oz2TCysf7ZXvwUiiq-250x250.png.webp",
       "specs": {
         "template": "opencart",
         "pageCategory": "gpu"
@@ -8226,7 +8242,7 @@
       "originalPriceEgp": null,
       "stockStatus": "in_stock",
       "productUrl": "https://elbadrgroupeg.store/asus-dual-geforce-rtx-5070-12gb-gddr7-oc?path=24",
-      "imageUrl": "https://elbadrgroupeg.store/image/cache/catalog/Asus/EBEcyEFCHIssm83W5RX42k8nIw-250x250.png",
+      "imageUrl": "https://elbadrgroupeg.store/image/cache/catalog/Asus/EBEcyEFCHIssm83W5RX42k8nIw-250x250.png.webp",
       "specs": {
         "template": "opencart",
         "pageCategory": "gpu"
@@ -8242,7 +8258,7 @@
       "originalPriceEgp": null,
       "stockStatus": "in_stock",
       "productUrl": "https://elbadrgroupeg.store/asus-dual-radeon-rx-9060xt-16gb?path=24",
-      "imageUrl": "https://elbadrgroupeg.store/image/cache/catalog/Asus/kEq95Lsd68qCUNfWTyO7WwuBdj-250x250.png",
+      "imageUrl": "https://elbadrgroupeg.store/image/cache/catalog/Asus/kEq95Lsd68qCUNfWTyO7WwuBdj-250x250.png.webp",
       "specs": {
         "template": "opencart",
         "pageCategory": "gpu"
@@ -8258,7 +8274,7 @@
       "originalPriceEgp": null,
       "stockStatus": "in_stock",
       "productUrl": "https://elbadrgroupeg.store/asus-dual-radeon-rx-9060-xt-8gb-gddr6?path=24",
-      "imageUrl": "https://elbadrgroupeg.store/image/cache/catalog/Asus/hkkHd7MEHLIFb1eNldGBCZHeKK-250x250.png",
+      "imageUrl": "https://elbadrgroupeg.store/image/cache/catalog/Asus/hkkHd7MEHLIFb1eNldGBCZHeKK-250x250.png.webp",
       "specs": {
         "template": "opencart",
         "pageCategory": "gpu"
@@ -8274,7 +8290,7 @@
       "originalPriceEgp": null,
       "stockStatus": "out_of_stock",
       "productUrl": "https://elbadrgroupeg.store/asus-dual-rtx-3050-8gb?path=24",
-      "imageUrl": "https://elbadrgroupeg.store/image/cache/catalog/Asus/34cqeGsCg2Q1b99LoW6ieSSolFC81uMKecP4a-250x250.png",
+      "imageUrl": "https://elbadrgroupeg.store/image/cache/catalog/Asus/34cqeGsCg2Q1b99LoW6ieSSolFC81uMKecP4a-250x250.png.webp",
       "specs": {
         "template": "opencart",
         "pageCategory": "gpu"
@@ -8290,7 +8306,7 @@
       "originalPriceEgp": null,
       "stockStatus": "out_of_stock",
       "productUrl": "https://elbadrgroupeg.store/asus-dual-rtx-3060-12gb-gddr6-pci-express-4.0?path=24",
-      "imageUrl": "https://elbadrgroupeg.store/image/cache/catalog/Asus/y1MKW6qm4gnLdBCX0e3EY80iLh-250x250.png",
+      "imageUrl": "https://elbadrgroupeg.store/image/cache/catalog/Asus/y1MKW6qm4gnLdBCX0e3EY80iLh-250x250.png.webp",
       "specs": {
         "template": "opencart",
         "pageCategory": "gpu"
@@ -8306,7 +8322,7 @@
       "originalPriceEgp": null,
       "stockStatus": "in_stock",
       "productUrl": "https://elbadrgroupeg.store/asus-dual-rtx-3060-v2-oc-edition-12gb-gddr6?path=24",
-      "imageUrl": "https://elbadrgroupeg.store/image/cache/catalog/Asus/vcL5lN2yURnvSFtNiLMEoEok6e-250x250.png",
+      "imageUrl": "https://elbadrgroupeg.store/image/cache/catalog/Asus/vcL5lN2yURnvSFtNiLMEoEok6e-250x250.png.webp",
       "specs": {
         "template": "opencart",
         "pageCategory": "gpu"
@@ -8322,7 +8338,7 @@
       "originalPriceEgp": null,
       "stockStatus": "out_of_stock",
       "productUrl": "https://elbadrgroupeg.store/asus-phoenix-nvidia-geforce-rtx-3060-v2-gaming-graphics-card-pcie-4-0-12gb-gddr6-memory-hdmi-2-1-displayport-1-4a-axial-tech-fan-design-protective-backplate-dual-ball-fan-bearings-auto-extreme?path=24",
-      "imageUrl": "https://elbadrgroupeg.store/image/cache/catalog/Asus/Bno7SN64kwSvcHiuom9w6USkE0bgu6TyaHz-250x250.jpg",
+      "imageUrl": "https://elbadrgroupeg.store/image/cache/catalog/Asus/Bno7SN64kwSvcHiuom9w6USkE0bgu6TyaHz-250x250.jpg.webp",
       "specs": {
         "template": "opencart",
         "pageCategory": "gpu"
@@ -8338,7 +8354,7 @@
       "originalPriceEgp": null,
       "stockStatus": "in_stock",
       "productUrl": "https://elbadrgroupeg.store/asus-prime-geforce-rtx-5050-oc-edition-8gb-gddr6?path=24",
-      "imageUrl": "https://elbadrgroupeg.store/image/cache/catalog/Asus/Xvief2WbHXVoVMQsDUrJGU1YOg-250x250.png",
+      "imageUrl": "https://elbadrgroupeg.store/image/cache/catalog/Asus/Xvief2WbHXVoVMQsDUrJGU1YOg-250x250.png.webp",
       "specs": {
         "template": "opencart",
         "pageCategory": "gpu"
@@ -8349,12 +8365,12 @@
       "externalId": "6638",
       "name": "ASUS PRIME GeForce RTX 5060 8GB GDDR7 OC Edition Graphics Card — PCIe 5.0, 3840 CUDA Cores, 2595 MHz OC Clock, 28 Gbps Memory Speed, 128-bit Memory Interface, 2.5-Slot, Triple Axial-tech Fans, HDMI 2.1b, 3x DisplayPort 2.1b, 550W PSU Recommended",
       "category": "gpu",
-      "priceEgp": 32000,
+      "priceEgp": 34000,
       "priceIsPlaceholder": false,
       "originalPriceEgp": null,
       "stockStatus": "in_stock",
       "productUrl": "https://elbadrgroupeg.store/asus-prime-geforce-rtx-5060-8gb-gddr7-oc?path=24",
-      "imageUrl": "https://elbadrgroupeg.store/image/cache/catalog/products_2025/tXL1yXHUfk2IXNo5zmHT4Yo2IR-250x250.png",
+      "imageUrl": "https://elbadrgroupeg.store/image/cache/catalog/products_2025/tXL1yXHUfk2IXNo5zmHT4Yo2IR-250x250.png.webp",
       "specs": {
         "template": "opencart",
         "pageCategory": "gpu"
@@ -8370,7 +8386,7 @@
       "originalPriceEgp": null,
       "stockStatus": "out_of_stock",
       "productUrl": "https://elbadrgroupeg.store/asus-prime-geforce-rtx-5070-ti?path=24",
-      "imageUrl": "https://elbadrgroupeg.store/image/cache/catalog/Asus/j0y5jZ5EiZPNiwsgupdQrtw297-250x250.png",
+      "imageUrl": "https://elbadrgroupeg.store/image/cache/catalog/Asus/j0y5jZ5EiZPNiwsgupdQrtw297-250x250.png.webp",
       "specs": {
         "template": "opencart",
         "pageCategory": "gpu"
@@ -8386,7 +8402,7 @@
       "originalPriceEgp": null,
       "stockStatus": "in_stock",
       "productUrl": "https://elbadrgroupeg.store/asus-prime-geforce-rtx-5080-16gb-gddr7-oc-edition?path=24",
-      "imageUrl": "https://elbadrgroupeg.store/image/cache/catalog/Asus/CHM2JysTxDqhhfbCknS2oahoNi-250x250.png",
+      "imageUrl": "https://elbadrgroupeg.store/image/cache/catalog/Asus/CHM2JysTxDqhhfbCknS2oahoNi-250x250.png.webp",
       "specs": {
         "template": "opencart",
         "pageCategory": "gpu"
@@ -8402,7 +8418,7 @@
       "originalPriceEgp": null,
       "stockStatus": "out_of_stock",
       "productUrl": "https://elbadrgroupeg.store/asus-prime-radeon-rx-9060-xt-oc-16gb-gddr6?path=24",
-      "imageUrl": "https://elbadrgroupeg.store/image/cache/catalog/Asus/CMRoigD9ctZLfAYVXS9M8lFTjK-250x250.png",
+      "imageUrl": "https://elbadrgroupeg.store/image/cache/catalog/Asus/CMRoigD9ctZLfAYVXS9M8lFTjK-250x250.png.webp",
       "specs": {
         "template": "opencart",
         "pageCategory": "gpu"
@@ -8418,7 +8434,7 @@
       "originalPriceEgp": null,
       "stockStatus": "in_stock",
       "productUrl": "https://elbadrgroupeg.store/asus-prime-radeon-rx-9070-evo-oc-16gb?path=24",
-      "imageUrl": "https://elbadrgroupeg.store/image/cache/catalog/Asus/A3HjmUxVMtvdxkZ7DUVYq8yMK0-250x250.png",
+      "imageUrl": "https://elbadrgroupeg.store/image/cache/catalog/Asus/A3HjmUxVMtvdxkZ7DUVYq8yMK0-250x250.png.webp",
       "specs": {
         "template": "opencart",
         "pageCategory": "gpu"
@@ -8434,7 +8450,7 @@
       "originalPriceEgp": null,
       "stockStatus": "in_stock",
       "productUrl": "https://elbadrgroupeg.store/asus-prime-radeon-rx-9070-gre-oc-edition-12gb?path=24",
-      "imageUrl": "https://elbadrgroupeg.store/image/cache/catalog/Asus/htq9VMpDpzXSmmlUYGGhLZ2IgFCY4iodJ2lj3k3vxCaCDic-250x250.jpg",
+      "imageUrl": "https://elbadrgroupeg.store/image/cache/catalog/Asus/htq9VMpDpzXSmmlUYGGhLZ2IgFCY4iodJ2lj3k3vxCaCDic-250x250.jpg.webp",
       "specs": {
         "template": "opencart",
         "pageCategory": "gpu"
@@ -8450,7 +8466,7 @@
       "originalPriceEgp": null,
       "stockStatus": "out_of_stock",
       "productUrl": "https://elbadrgroupeg.store/asus-prime-radeon-rx-9070-oc?path=24",
-      "imageUrl": "https://elbadrgroupeg.store/image/cache/catalog/Asus/XGt4cqjmz4LChY5cVC5zqBczpL-250x250.png",
+      "imageUrl": "https://elbadrgroupeg.store/image/cache/catalog/Asus/XGt4cqjmz4LChY5cVC5zqBczpL-250x250.png.webp",
       "specs": {
         "template": "opencart",
         "pageCategory": "gpu"
@@ -8466,7 +8482,7 @@
       "originalPriceEgp": null,
       "stockStatus": "in_stock",
       "productUrl": "https://elbadrgroupeg.store/asus-prime-radeon-rx-9070-xt-oc?path=24",
-      "imageUrl": "https://elbadrgroupeg.store/image/cache/catalog/Asus/dVk9bouGe6AHUZWNYBpVhm6dJW-250x250.png",
+      "imageUrl": "https://elbadrgroupeg.store/image/cache/catalog/Asus/dVk9bouGe6AHUZWNYBpVhm6dJW-250x250.png.webp",
       "specs": {
         "template": "opencart",
         "pageCategory": "gpu"
@@ -8482,7 +8498,7 @@
       "originalPriceEgp": null,
       "stockStatus": "out_of_stock",
       "productUrl": "https://elbadrgroupeg.store/asus-proart-geforce-rtx-5080-o16g-16gb-gddr7-graphics-card?path=24",
-      "imageUrl": "https://elbadrgroupeg.store/image/cache/catalog/Asus/y5mb1ZIv63QonIKRPwfQKEriV7U-250x250.png",
+      "imageUrl": "https://elbadrgroupeg.store/image/cache/catalog/Asus/y5mb1ZIv63QonIKRPwfQKEriV7U-250x250.png.webp",
       "specs": {
         "template": "opencart",
         "pageCategory": "gpu"
@@ -8498,7 +8514,7 @@
       "originalPriceEgp": null,
       "stockStatus": "in_stock",
       "productUrl": "https://elbadrgroupeg.store/asus-rog-astral-geforce-rtx-5080-16gb-gddr7-white-oc?path=24",
-      "imageUrl": "https://elbadrgroupeg.store/image/cache/catalog/Asus/zK2QroAP5lJt6d4b31FwLHGYSm-250x250.png",
+      "imageUrl": "https://elbadrgroupeg.store/image/cache/catalog/Asus/zK2QroAP5lJt6d4b31FwLHGYSm-250x250.png.webp",
       "specs": {
         "template": "opencart",
         "pageCategory": "gpu"
@@ -8514,7 +8530,7 @@
       "originalPriceEgp": null,
       "stockStatus": "in_stock",
       "productUrl": "https://elbadrgroupeg.store/asus-rog-astral-geforce-rtx-5080-dhahab-core-oc?path=24",
-      "imageUrl": "https://elbadrgroupeg.store/image/cache/catalog/Asus/3696HImCdf6NFay0gWZXMtN6P6-250x250.png",
+      "imageUrl": "https://elbadrgroupeg.store/image/cache/catalog/Asus/3696HImCdf6NFay0gWZXMtN6P6-250x250.png.webp",
       "specs": {
         "template": "opencart",
         "pageCategory": "gpu"
@@ -8530,7 +8546,7 @@
       "originalPriceEgp": null,
       "stockStatus": "in_stock",
       "productUrl": "https://elbadrgroupeg.store/asus-rog-astral-geforce-rtx-5090?path=24",
-      "imageUrl": "https://elbadrgroupeg.store/image/cache/catalog/Asus/5V9uvHaJQiesvx2Glq0Z4julZ8-250x250.png",
+      "imageUrl": "https://elbadrgroupeg.store/image/cache/catalog/Asus/5V9uvHaJQiesvx2Glq0Z4julZ8-250x250.png.webp",
       "specs": {
         "template": "opencart",
         "pageCategory": "gpu"
@@ -8546,7 +8562,7 @@
       "originalPriceEgp": null,
       "stockStatus": "in_stock",
       "productUrl": "https://elbadrgroupeg.store/asus-rog-astral-rtx-5090-32gb-gddr7-white-oc-edition?path=24",
-      "imageUrl": "https://elbadrgroupeg.store/image/cache/catalog/Asus/K03emO4q55crU0kOEemwmEJY2N-250x250.png",
+      "imageUrl": "https://elbadrgroupeg.store/image/cache/catalog/Asus/K03emO4q55crU0kOEemwmEJY2N-250x250.png.webp",
       "specs": {
         "template": "opencart",
         "pageCategory": "gpu"
@@ -8562,7 +8578,7 @@
       "originalPriceEgp": null,
       "stockStatus": "in_stock",
       "productUrl": "https://elbadrgroupeg.store/asus-rog-astral-geforce-rtx-5090-dhahab-oc?path=24",
-      "imageUrl": "https://elbadrgroupeg.store/image/cache/catalog/Asus/f70Mn79dgiHGIrKlR6QqrAUD0u-250x250.png",
+      "imageUrl": "https://elbadrgroupeg.store/image/cache/catalog/Asus/f70Mn79dgiHGIrKlR6QqrAUD0u-250x250.png.webp",
       "specs": {
         "template": "opencart",
         "pageCategory": "gpu"
@@ -8573,12 +8589,12 @@
       "externalId": "6142",
       "name": "ASUS ROG Astral GeForce RTX™ 5080 16GB GDDR7 OC Edition Graphics Card - PCI Express 5.0 - 1899 TOPs AI Performance - 10752 CUDA Cores - 30 Gbps Memory Speed - 256-bit Interface - 3 x DisplayPort 2.1b & 2 x HDMI 2.1b - Aura Sync ARGB",
       "category": "gpu",
-      "priceEgp": 116999,
+      "priceEgp": 119999,
       "priceIsPlaceholder": false,
       "originalPriceEgp": null,
       "stockStatus": "in_stock",
       "productUrl": "https://elbadrgroupeg.store/asus-rog-astral-geforce-rtx-5080-16gb-gddr7-oc?path=24",
-      "imageUrl": "https://elbadrgroupeg.store/image/cache/catalog/Asus/xm5uq2muvh9eopf97WbCo4QLxS-250x250.png",
+      "imageUrl": "https://elbadrgroupeg.store/image/cache/catalog/Asus/xm5uq2muvh9eopf97WbCo4QLxS-250x250.png.webp",
       "specs": {
         "template": "opencart",
         "pageCategory": "gpu"
@@ -8594,7 +8610,7 @@
       "originalPriceEgp": null,
       "stockStatus": "out_of_stock",
       "productUrl": "https://elbadrgroupeg.store/asus-rog-strix-geforce-rtx-5070-ti-16gb-gddr7-oc-edition?path=24",
-      "imageUrl": "https://elbadrgroupeg.store/image/cache/catalog/Asus/dEOMfgTrF1OjK7UWdPvfZ9gphj-250x250.png",
+      "imageUrl": "https://elbadrgroupeg.store/image/cache/catalog/Asus/dEOMfgTrF1OjK7UWdPvfZ9gphj-250x250.png.webp",
       "specs": {
         "template": "opencart",
         "pageCategory": "gpu"
@@ -8610,7 +8626,7 @@
       "originalPriceEgp": null,
       "stockStatus": "out_of_stock",
       "productUrl": "https://elbadrgroupeg.store/asus-rtx-4090-rog-strix-oc-edition-24gb-gddr6x-pcie-4.0,-24gb-gddr6x,-hdmi-2.1a,-displayport-1.4a?path=24",
-      "imageUrl": "https://elbadrgroupeg.store/image/cache/catalog/Asus/8pwCTqKrgm56WoR6IwzDdi3ZTq-250x250.png",
+      "imageUrl": "https://elbadrgroupeg.store/image/cache/catalog/Asus/8pwCTqKrgm56WoR6IwzDdi3ZTq-250x250.png.webp",
       "specs": {
         "template": "opencart",
         "pageCategory": "gpu"
@@ -8623,10 +8639,10 @@
       "category": "gpu",
       "priceEgp": 105000,
       "priceIsPlaceholder": false,
-      "originalPriceEgp": 1750,
+      "originalPriceEgp": 3650,
       "stockStatus": "out_of_stock",
       "productUrl": "https://elbadrgroupeg.store/asus-tuf-gaming-geforce-rtx-4090-oc-edition-24gb-gddr6x-384-bit-memory?path=24",
-      "imageUrl": "https://elbadrgroupeg.store/image/cache/catalog/Asus/Iitmi3my8dQWe9rbbH2eY2fK9X-250x250.png",
+      "imageUrl": "https://elbadrgroupeg.store/image/cache/catalog/Asus/Iitmi3my8dQWe9rbbH2eY2fK9X-250x250.png.webp",
       "specs": {
         "template": "opencart",
         "pageCategory": "gpu"
@@ -8642,7 +8658,7 @@
       "originalPriceEgp": null,
       "stockStatus": "out_of_stock",
       "productUrl": "https://elbadrgroupeg.store/asus-tuf-gaming-geforce-rtx-5070ti-16gb-gddr7-btf-white-edition-pcie5?path=24",
-      "imageUrl": "https://elbadrgroupeg.store/image/cache/catalog/Asus/0ywOzAtfhIXni2tAyC4a7Arpgs-250x250.png",
+      "imageUrl": "https://elbadrgroupeg.store/image/cache/catalog/Asus/0ywOzAtfhIXni2tAyC4a7Arpgs-250x250.png.webp",
       "specs": {
         "template": "opencart",
         "pageCategory": "gpu"
@@ -8658,7 +8674,7 @@
       "originalPriceEgp": null,
       "stockStatus": "out_of_stock",
       "productUrl": "https://elbadrgroupeg.store/asus-tuf-gaming-geforce-rtx-5070-ti?path=24",
-      "imageUrl": "https://elbadrgroupeg.store/image/cache/catalog/Asus/EsfftPDa7Y8K67VCUux4CRcNv2-250x250.png",
+      "imageUrl": "https://elbadrgroupeg.store/image/cache/catalog/Asus/EsfftPDa7Y8K67VCUux4CRcNv2-250x250.png.webp",
       "specs": {
         "template": "opencart",
         "pageCategory": "gpu"
@@ -8674,7 +8690,7 @@
       "originalPriceEgp": null,
       "stockStatus": "out_of_stock",
       "productUrl": "https://elbadrgroupeg.store/asus-tuf-gaming-geforce-rtx-5070-ti-16gb-gddr7-oc-white?path=24",
-      "imageUrl": "https://elbadrgroupeg.store/image/cache/catalog/Asus/HWsfAT11njBFxKxiOjShMvJJXz-250x250.png",
+      "imageUrl": "https://elbadrgroupeg.store/image/cache/catalog/Asus/HWsfAT11njBFxKxiOjShMvJJXz-250x250.png.webp",
       "specs": {
         "template": "opencart",
         "pageCategory": "gpu"
@@ -8690,7 +8706,7 @@
       "originalPriceEgp": null,
       "stockStatus": "in_stock",
       "productUrl": "https://elbadrgroupeg.store/asus-tuf-rtx-5090-oc-32gb-gddr7-pcie-5?path=24",
-      "imageUrl": "https://elbadrgroupeg.store/image/cache/catalog/Asus/99VjPhfdG9QpnPJmv7SBe89K4Q-250x250.png",
+      "imageUrl": "https://elbadrgroupeg.store/image/cache/catalog/Asus/99VjPhfdG9QpnPJmv7SBe89K4Q-250x250.png.webp",
       "specs": {
         "template": "opencart",
         "pageCategory": "gpu"
@@ -8706,7 +8722,7 @@
       "originalPriceEgp": null,
       "stockStatus": "in_stock",
       "productUrl": "https://elbadrgroupeg.store/asus-tuf-gaming-geforce-rtx-5080-16gb-gddr7?path=24",
-      "imageUrl": "https://elbadrgroupeg.store/image/cache/catalog/Asus/2LiY32djQ5dzwaV9ARmr1cB8nQ-250x250.png",
+      "imageUrl": "https://elbadrgroupeg.store/image/cache/catalog/Asus/2LiY32djQ5dzwaV9ARmr1cB8nQ-250x250.png.webp",
       "specs": {
         "template": "opencart",
         "pageCategory": "gpu"
@@ -8722,7 +8738,7 @@
       "originalPriceEgp": null,
       "stockStatus": "in_stock",
       "productUrl": "https://elbadrgroupeg.store/asus-tuf-gaming-geforce-rtx-5090?path=24",
-      "imageUrl": "https://elbadrgroupeg.store/image/cache/catalog/Asus/rREqHr5RhfzsGXLx599WKy8yg8-250x250.png",
+      "imageUrl": "https://elbadrgroupeg.store/image/cache/catalog/Asus/rREqHr5RhfzsGXLx599WKy8yg8-250x250.png.webp",
       "specs": {
         "template": "opencart",
         "pageCategory": "gpu"
@@ -8738,7 +8754,7 @@
       "originalPriceEgp": null,
       "stockStatus": "out_of_stock",
       "productUrl": "https://elbadrgroupeg.store/asus-tuf-gaming-radeon-rx-9070-oc?path=24",
-      "imageUrl": "https://elbadrgroupeg.store/image/cache/catalog/Asus/MCE3e9GtTWnpyN19yE15Rfkoou-250x250.png",
+      "imageUrl": "https://elbadrgroupeg.store/image/cache/catalog/Asus/MCE3e9GtTWnpyN19yE15Rfkoou-250x250.png.webp",
       "specs": {
         "template": "opencart",
         "pageCategory": "gpu"
@@ -8754,7 +8770,7 @@
       "originalPriceEgp": null,
       "stockStatus": "out_of_stock",
       "productUrl": "https://elbadrgroupeg.store/galax-geforce-rtx-3060-1-click-oc-12gb-gddr6-192-bit-dp*3-hdmi?path=24",
-      "imageUrl": "https://elbadrgroupeg.store/image/cache/catalog/GALAX/DaemCUhWIIwz3itiZdXTzwBe1QYLZ7Aq0Hb0nFMQm7d2wmZGe-250x250.jpg",
+      "imageUrl": "https://elbadrgroupeg.store/image/cache/catalog/GALAX/DaemCUhWIIwz3itiZdXTzwBe1QYLZ7Aq0Hb0nFMQm7d2wmZGe-250x250.jpg.webp",
       "specs": {
         "template": "opencart",
         "pageCategory": "gpu"
@@ -8770,7 +8786,7 @@
       "originalPriceEgp": null,
       "stockStatus": "out_of_stock",
       "productUrl": "https://elbadrgroupeg.store/galax-rtx-3060-8gb-1-click-oc-gddr6-displayport-1.4a,-hdmi-2.1-hdcp-2.3-vr-ready?path=24",
-      "imageUrl": "https://elbadrgroupeg.store/image/cache/catalog/GALAX/IfWtEam61OxA8k59acyjURkdccmwpwRWwFsQXgftw-250x250.jpg",
+      "imageUrl": "https://elbadrgroupeg.store/image/cache/catalog/GALAX/IfWtEam61OxA8k59acyjURkdccmwpwRWwFsQXgftw-250x250.jpg.webp",
       "specs": {
         "template": "opencart",
         "pageCategory": "gpu"
@@ -8786,7 +8802,7 @@
       "originalPriceEgp": null,
       "stockStatus": "in_stock",
       "productUrl": "https://elbadrgroupeg.store/geforce-rtx-5060-infinity-2-oc-8gb-gddr7-graphics-card?path=24",
-      "imageUrl": "https://elbadrgroupeg.store/image/cache/catalog/Palit/J4umyCBoXUiL04H6bzW4dhdsPz2-250x250.png",
+      "imageUrl": "https://elbadrgroupeg.store/image/cache/catalog/Palit/J4umyCBoXUiL04H6bzW4dhdsPz2-250x250.png.webp",
       "specs": {
         "template": "opencart",
         "pageCategory": "gpu"
@@ -8802,7 +8818,7 @@
       "originalPriceEgp": 146000,
       "stockStatus": "out_of_stock",
       "productUrl": "https://elbadrgroupeg.store/gigabyte-aero-geforce-rtx-4090-24gb-gddr6x-pci-express-4-0-x16-atx-video-card-gv-n4090aero-oc-24gd?path=24",
-      "imageUrl": "https://elbadrgroupeg.store/image/cache/catalog/Gigabyte/pXKtxZKwGxKZsqsLbspTjHRYDv-250x250.png",
+      "imageUrl": "https://elbadrgroupeg.store/image/cache/catalog/Gigabyte/pXKtxZKwGxKZsqsLbspTjHRYDv-250x250.png.webp",
       "specs": {
         "template": "opencart",
         "pageCategory": "gpu"
@@ -8818,7 +8834,7 @@
       "originalPriceEgp": null,
       "stockStatus": "out_of_stock",
       "productUrl": "https://elbadrgroupeg.store/gigabyte-aorus-geforce-rtx-4090-master-24g-graphics-card-3x-windforce-fans-24gb-384-bit-gddr6x?path=24",
-      "imageUrl": "https://elbadrgroupeg.store/image/cache/catalog/Gigabyte/Hzl52KOKjijJYxi7laCfwiipbX-250x250.png",
+      "imageUrl": "https://elbadrgroupeg.store/image/cache/catalog/Gigabyte/Hzl52KOKjijJYxi7laCfwiipbX-250x250.png.webp",
       "specs": {
         "template": "opencart",
         "pageCategory": "gpu"
@@ -8834,7 +8850,7 @@
       "originalPriceEgp": null,
       "stockStatus": "in_stock",
       "productUrl": "https://elbadrgroupeg.store/gigabyte-aorus-geforce-rtx-5090-master-32g?path=24",
-      "imageUrl": "https://elbadrgroupeg.store/image/cache/catalog/Gigabyte/R6YHdCetJbXZXs7iwx84LM2D8D-250x250.png",
+      "imageUrl": "https://elbadrgroupeg.store/image/cache/catalog/Gigabyte/R6YHdCetJbXZXs7iwx84LM2D8D-250x250.png.webp",
       "specs": {
         "template": "opencart",
         "pageCategory": "gpu"
@@ -8850,7 +8866,7 @@
       "originalPriceEgp": null,
       "stockStatus": "in_stock",
       "productUrl": "https://elbadrgroupeg.store/gigabyte-aorus-geforce-rtx-5090-master-ice-32g?path=24",
-      "imageUrl": "https://elbadrgroupeg.store/image/cache/catalog/Gigabyte/sKJF8PRgrvrLxzqJoHQ2KS7zAx-250x250.png",
+      "imageUrl": "https://elbadrgroupeg.store/image/cache/catalog/Gigabyte/sKJF8PRgrvrLxzqJoHQ2KS7zAx-250x250.png.webp",
       "specs": {
         "template": "opencart",
         "pageCategory": "gpu"
@@ -8866,7 +8882,7 @@
       "originalPriceEgp": null,
       "stockStatus": "out_of_stock",
       "productUrl": "https://elbadrgroupeg.store/gigabyte-aorus-geforce-rtx-5090-xtreme?path=24",
-      "imageUrl": "https://elbadrgroupeg.store/image/cache/catalog/Gigabyte/baNf3Ng5d0aOEQy68RRtLJa0DY-250x250.png",
+      "imageUrl": "https://elbadrgroupeg.store/image/cache/catalog/Gigabyte/baNf3Ng5d0aOEQy68RRtLJa0DY-250x250.png.webp",
       "specs": {
         "template": "opencart",
         "pageCategory": "gpu"
@@ -8882,7 +8898,7 @@
       "originalPriceEgp": null,
       "stockStatus": "in_stock",
       "productUrl": "https://elbadrgroupeg.store/gigabyte-aorus-radeon-rx-9070-xt-elite-16g?path=24",
-      "imageUrl": "https://elbadrgroupeg.store/image/cache/catalog/Gigabyte/x85UsN0rpxXSordorNCfgcu7vn-250x250.png",
+      "imageUrl": "https://elbadrgroupeg.store/image/cache/catalog/Gigabyte/x85UsN0rpxXSordorNCfgcu7vn-250x250.png.webp",
       "specs": {
         "template": "opencart",
         "pageCategory": "gpu"
@@ -8898,7 +8914,7 @@
       "originalPriceEgp": null,
       "stockStatus": "in_stock",
       "productUrl": "https://elbadrgroupeg.store/gv-n3050wf2ocv2-6gd?path=24",
-      "imageUrl": "https://elbadrgroupeg.store/image/cache/catalog/Gigabyte/mSR0NsR7uzUYHJiKg40baL4mkf-250x250.png",
+      "imageUrl": "https://elbadrgroupeg.store/image/cache/catalog/Gigabyte/mSR0NsR7uzUYHJiKg40baL4mkf-250x250.png.webp",
       "specs": {
         "template": "opencart",
         "pageCategory": "gpu"
@@ -8914,7 +8930,7 @@
       "originalPriceEgp": null,
       "stockStatus": "out_of_stock",
       "productUrl": "https://elbadrgroupeg.store/gigabyte-geforce-rtx-4090-windforce-v2-24g?path=24",
-      "imageUrl": "https://elbadrgroupeg.store/image/cache/catalog/Gigabyte/fRg99QBxlxPsNdpIDWvjceZroq-250x250.png",
+      "imageUrl": "https://elbadrgroupeg.store/image/cache/catalog/Gigabyte/fRg99QBxlxPsNdpIDWvjceZroq-250x250.png.webp",
       "specs": {
         "template": "opencart",
         "pageCategory": "gpu"
@@ -8930,7 +8946,7 @@
       "originalPriceEgp": null,
       "stockStatus": "in_stock",
       "productUrl": "https://elbadrgroupeg.store/gigabyte-geforce-rtx-5050-gaming-oc-8g-graphics-card-gddr6-pcie5-windforce?path=24",
-      "imageUrl": "https://elbadrgroupeg.store/image/cache/catalog/Gigabyte/MKsaP4AVIPecMNkbaimX1PosgC-250x250.png",
+      "imageUrl": "https://elbadrgroupeg.store/image/cache/catalog/Gigabyte/MKsaP4AVIPecMNkbaimX1PosgC-250x250.png.webp",
       "specs": {
         "template": "opencart",
         "pageCategory": "gpu"
@@ -8946,7 +8962,7 @@
       "originalPriceEgp": null,
       "stockStatus": "in_stock",
       "productUrl": "https://elbadrgroupeg.store/gigabyte-geforce-rtx-5050-windforce-oc-8g-graphics-card-gddr6-pcie5?path=24",
-      "imageUrl": "https://elbadrgroupeg.store/image/cache/catalog/Gigabyte/7640O9ik0xxI1IcMHpk6GcjLBh-250x250.png",
+      "imageUrl": "https://elbadrgroupeg.store/image/cache/catalog/Gigabyte/7640O9ik0xxI1IcMHpk6GcjLBh-250x250.png.webp",
       "specs": {
         "template": "opencart",
         "pageCategory": "gpu"
@@ -8962,7 +8978,7 @@
       "originalPriceEgp": null,
       "stockStatus": "in_stock",
       "productUrl": "https://elbadrgroupeg.store/gigabyte-geforce-rtx-5060-gaming-oc-8g-graphics-card-gddr7-pcie5-windforce?path=24",
-      "imageUrl": "https://elbadrgroupeg.store/image/cache/catalog/Gigabyte/0FuEsJqrFeLxxnlD4F2S7Ihu1l-250x250.png",
+      "imageUrl": "https://elbadrgroupeg.store/image/cache/catalog/Gigabyte/0FuEsJqrFeLxxnlD4F2S7Ihu1l-250x250.png.webp",
       "specs": {
         "template": "opencart",
         "pageCategory": "gpu"
@@ -8978,7 +8994,7 @@
       "originalPriceEgp": null,
       "stockStatus": "in_stock",
       "productUrl": "https://elbadrgroupeg.store/gv-n506twf2max-oc-16gd?path=24",
-      "imageUrl": "https://elbadrgroupeg.store/image/cache/catalog/Gigabyte/6iDJICQzGrHatSAAczNG6pQBEp-250x250.png",
+      "imageUrl": "https://elbadrgroupeg.store/image/cache/catalog/Gigabyte/6iDJICQzGrHatSAAczNG6pQBEp-250x250.png.webp",
       "specs": {
         "template": "opencart",
         "pageCategory": "gpu"
@@ -8994,7 +9010,7 @@
       "originalPriceEgp": null,
       "stockStatus": "in_stock",
       "productUrl": "https://elbadrgroupeg.store/gigabyte-geforce-rtx-5060-windforce-max-oc-8gb-gddr7?path=24",
-      "imageUrl": "https://elbadrgroupeg.store/image/cache/catalog/products_2026/T17M1ZRxF4mkemQhgK1CO6lOgm-250x250.png",
+      "imageUrl": "https://elbadrgroupeg.store/image/cache/catalog/products_2026/T17M1ZRxF4mkemQhgK1CO6lOgm-250x250.png.webp",
       "specs": {
         "template": "opencart",
         "pageCategory": "gpu"
@@ -9010,7 +9026,7 @@
       "originalPriceEgp": null,
       "stockStatus": "in_stock",
       "productUrl": "https://elbadrgroupeg.store/gigabyte-geforce-rtx-5070-eagle-oc-sff-12g?path=24",
-      "imageUrl": "https://elbadrgroupeg.store/image/cache/catalog/Gigabyte/OoUANV1WQ7mU1lTLw1fLpsRCCS-250x250.png",
+      "imageUrl": "https://elbadrgroupeg.store/image/cache/catalog/Gigabyte/OoUANV1WQ7mU1lTLw1fLpsRCCS-250x250.png.webp",
       "specs": {
         "template": "opencart",
         "pageCategory": "gpu"
@@ -9026,7 +9042,7 @@
       "originalPriceEgp": null,
       "stockStatus": "in_stock",
       "productUrl": "https://elbadrgroupeg.store/gigabyte-geforce-rtx-5070-gaming-oc-12g?path=24",
-      "imageUrl": "https://elbadrgroupeg.store/image/cache/catalog/Gigabyte/Kk71hv71LZP3p6Z83txJQnIaiq-250x250.png",
+      "imageUrl": "https://elbadrgroupeg.store/image/cache/catalog/Gigabyte/Kk71hv71LZP3p6Z83txJQnIaiq-250x250.png.webp",
       "specs": {
         "template": "opencart",
         "pageCategory": "gpu"
@@ -9042,7 +9058,7 @@
       "originalPriceEgp": null,
       "stockStatus": "out_of_stock",
       "productUrl": "https://elbadrgroupeg.store/gigabyte-geforce-rtx-5070-ti-aero-oc-16g?path=24",
-      "imageUrl": "https://elbadrgroupeg.store/image/cache/catalog/Gigabyte/CZgpIOfr9JJOOgBEHHqaq0DVMv-250x250.png",
+      "imageUrl": "https://elbadrgroupeg.store/image/cache/catalog/Gigabyte/CZgpIOfr9JJOOgBEHHqaq0DVMv-250x250.png.webp",
       "specs": {
         "template": "opencart",
         "pageCategory": "gpu"
@@ -9058,7 +9074,7 @@
       "originalPriceEgp": null,
       "stockStatus": "out_of_stock",
       "productUrl": "https://elbadrgroupeg.store/gigabyte-geforce-rtx-5070-ti-eagle-oc-ice-sff-16g?path=24",
-      "imageUrl": "https://elbadrgroupeg.store/image/cache/catalog/Gigabyte/NY78T5pEhuk7UnwLNQ736L8yv9-250x250.png",
+      "imageUrl": "https://elbadrgroupeg.store/image/cache/catalog/Gigabyte/NY78T5pEhuk7UnwLNQ736L8yv9-250x250.png.webp",
       "specs": {
         "template": "opencart",
         "pageCategory": "gpu"
@@ -9074,7 +9090,7 @@
       "originalPriceEgp": null,
       "stockStatus": "out_of_stock",
       "productUrl": "https://elbadrgroupeg.store/gigabyte-geforce-rtx-5070-ti-eagle-oc-sff-16g?path=24",
-      "imageUrl": "https://elbadrgroupeg.store/image/cache/catalog/Gigabyte/UZnYpr7LaY2s4iKXCAWoTZqVXT-250x250.png",
+      "imageUrl": "https://elbadrgroupeg.store/image/cache/catalog/Gigabyte/UZnYpr7LaY2s4iKXCAWoTZqVXT-250x250.png.webp",
       "specs": {
         "template": "opencart",
         "pageCategory": "gpu"
@@ -9090,7 +9106,7 @@
       "originalPriceEgp": null,
       "stockStatus": "out_of_stock",
       "productUrl": "https://elbadrgroupeg.store/gigabyte-geforce-rtx-5070-ti-gaming-oc-16g?path=24",
-      "imageUrl": "https://elbadrgroupeg.store/image/cache/catalog/Gigabyte/3vUWMN8S4FpnHUnDcKsWmEhgg6-250x250.png",
+      "imageUrl": "https://elbadrgroupeg.store/image/cache/catalog/Gigabyte/3vUWMN8S4FpnHUnDcKsWmEhgg6-250x250.png.webp",
       "specs": {
         "template": "opencart",
         "pageCategory": "gpu"
@@ -9106,7 +9122,7 @@
       "originalPriceEgp": null,
       "stockStatus": "out_of_stock",
       "productUrl": "https://elbadrgroupeg.store/gigabyte-geforce-rtx-5070-ti-windforce-oc-sff-16g?path=24",
-      "imageUrl": "https://elbadrgroupeg.store/image/cache/catalog/Gigabyte/GWmxrHB9qOawS9UJZXnoRNzz2t-250x250.png",
+      "imageUrl": "https://elbadrgroupeg.store/image/cache/catalog/Gigabyte/GWmxrHB9qOawS9UJZXnoRNzz2t-250x250.png.webp",
       "specs": {
         "template": "opencart",
         "pageCategory": "gpu"
@@ -9122,7 +9138,7 @@
       "originalPriceEgp": null,
       "stockStatus": "in_stock",
       "productUrl": "https://elbadrgroupeg.store/gigabyte-geforce-rtx-5070-windforce-oc-sff-12g?path=24",
-      "imageUrl": "https://elbadrgroupeg.store/image/cache/catalog/Gigabyte/oLKec4oQuJFgT4GwgOapPIeeo7-250x250.png",
+      "imageUrl": "https://elbadrgroupeg.store/image/cache/catalog/Gigabyte/oLKec4oQuJFgT4GwgOapPIeeo7-250x250.png.webp",
       "specs": {
         "template": "opencart",
         "pageCategory": "gpu"
@@ -9138,7 +9154,7 @@
       "originalPriceEgp": null,
       "stockStatus": "in_stock",
       "productUrl": "https://elbadrgroupeg.store/gigabyte-geforce-rtx-5080-aero-oc-sff-16g?path=24",
-      "imageUrl": "https://elbadrgroupeg.store/image/cache/catalog/Gigabyte/TBoVgvb4ru3M8XPmiYx8MCuzLI-250x250.png",
+      "imageUrl": "https://elbadrgroupeg.store/image/cache/catalog/Gigabyte/TBoVgvb4ru3M8XPmiYx8MCuzLI-250x250.png.webp",
       "specs": {
         "template": "opencart",
         "pageCategory": "gpu"
@@ -9154,7 +9170,7 @@
       "originalPriceEgp": null,
       "stockStatus": "in_stock",
       "productUrl": "https://elbadrgroupeg.store/gigabyte-geforce-rtx-5080-windforce-oc-sff-16g?path=24",
-      "imageUrl": "https://elbadrgroupeg.store/image/cache/catalog/Gigabyte/GtPSbZyOieyBBd32l4Wv7tRDkO-250x250.png",
+      "imageUrl": "https://elbadrgroupeg.store/image/cache/catalog/Gigabyte/GtPSbZyOieyBBd32l4Wv7tRDkO-250x250.png.webp",
       "specs": {
         "template": "opencart",
         "pageCategory": "gpu"
@@ -9170,7 +9186,7 @@
       "originalPriceEgp": null,
       "stockStatus": "out_of_stock",
       "productUrl": "https://elbadrgroupeg.store/gigabyte-geforce-rtx-5090-32gb-gddr7-windforce-oc?path=24",
-      "imageUrl": "https://elbadrgroupeg.store/image/cache/catalog/Gigabyte/agVo0Tovpv8mxKooWvh5uyhfRHPmRIspUx-250x250w.png",
+      "imageUrl": "https://elbadrgroupeg.store/image/cache/catalog/Gigabyte/agVo0Tovpv8mxKooWvh5uyhfRHPmRIspUx-250x250w.png.webp",
       "specs": {
         "template": "opencart",
         "pageCategory": "gpu"
@@ -9186,7 +9202,7 @@
       "originalPriceEgp": null,
       "stockStatus": "in_stock",
       "productUrl": "https://elbadrgroupeg.store/gigabyte-geforce-rtx-5080-gaming-oc-16g?path=24",
-      "imageUrl": "https://elbadrgroupeg.store/image/cache/catalog/Gigabyte/KG30uI3CRF1wrD1sw599CCfuPD-250x250.png",
+      "imageUrl": "https://elbadrgroupeg.store/image/cache/catalog/Gigabyte/KG30uI3CRF1wrD1sw599CCfuPD-250x250.png.webp",
       "specs": {
         "template": "opencart",
         "pageCategory": "gpu"
@@ -9202,7 +9218,7 @@
       "originalPriceEgp": null,
       "stockStatus": "in_stock",
       "productUrl": "https://elbadrgroupeg.store/gigabyte-radeon-rx-9060-xt-gaming-oc-16gb?path=24",
-      "imageUrl": "https://elbadrgroupeg.store/image/cache/catalog/Gigabyte/gT1lfYAU0sswAuT25SkUh1RiYd-250x250.png",
+      "imageUrl": "https://elbadrgroupeg.store/image/cache/catalog/Gigabyte/gT1lfYAU0sswAuT25SkUh1RiYd-250x250.png.webp",
       "specs": {
         "template": "opencart",
         "pageCategory": "gpu"
@@ -9218,7 +9234,7 @@
       "originalPriceEgp": null,
       "stockStatus": "out_of_stock",
       "productUrl": "https://elbadrgroupeg.store/gigabyte-radeon-rx-9060-xt-gaming-oc-8gb?path=24",
-      "imageUrl": "https://elbadrgroupeg.store/image/cache/catalog/Gigabyte/yQ0YH63pzpSKoGa0OrclmgTsxX-250x250.png",
+      "imageUrl": "https://elbadrgroupeg.store/image/cache/catalog/Gigabyte/yQ0YH63pzpSKoGa0OrclmgTsxX-250x250.png.webp",
       "specs": {
         "template": "opencart",
         "pageCategory": "gpu"
@@ -9234,7 +9250,7 @@
       "originalPriceEgp": null,
       "stockStatus": "in_stock",
       "productUrl": "https://elbadrgroupeg.store/gigabyte-radeon-rx-9060-xt-gaming-oc-ice-16gb-gddr6?path=24",
-      "imageUrl": "https://elbadrgroupeg.store/image/cache/catalog/Gigabyte/MNCTc8K5oFpC7jpv4aJ4m6ba2b-250x250.png",
+      "imageUrl": "https://elbadrgroupeg.store/image/cache/catalog/Gigabyte/MNCTc8K5oFpC7jpv4aJ4m6ba2b-250x250.png.webp",
       "specs": {
         "template": "opencart",
         "pageCategory": "gpu"
@@ -9250,7 +9266,7 @@
       "originalPriceEgp": null,
       "stockStatus": "in_stock",
       "productUrl": "https://elbadrgroupeg.store/gigabyte-radeon-rx-9070-gaming-oc-16g?path=24",
-      "imageUrl": "https://elbadrgroupeg.store/image/cache/catalog/Gigabyte/Uc9vA2zftvKvPjSDRge6PbCScC-250x250.png",
+      "imageUrl": "https://elbadrgroupeg.store/image/cache/catalog/Gigabyte/Uc9vA2zftvKvPjSDRge6PbCScC-250x250.png.webp",
       "specs": {
         "template": "opencart",
         "pageCategory": "gpu"
@@ -9266,7 +9282,7 @@
       "originalPriceEgp": null,
       "stockStatus": "in_stock",
       "productUrl": "https://elbadrgroupeg.store/gigabyte-radeon-rx-9070-xt-gaming-oc-16g?path=24",
-      "imageUrl": "https://elbadrgroupeg.store/image/cache/catalog/Gigabyte/NN6K5FGqMltcL1OmvZDVz3E1XM-250x250.png",
+      "imageUrl": "https://elbadrgroupeg.store/image/cache/catalog/Gigabyte/NN6K5FGqMltcL1OmvZDVz3E1XM-250x250.png.webp",
       "specs": {
         "template": "opencart",
         "pageCategory": "gpu"
@@ -9282,7 +9298,7 @@
       "originalPriceEgp": null,
       "stockStatus": "out_of_stock",
       "productUrl": "https://elbadrgroupeg.store/gigabyte-rtx-3050-oc-low-profile-6g?path=24",
-      "imageUrl": "https://elbadrgroupeg.store/image/cache/catalog/Gigabyte/cjBINPXYsGHO8kfEYN1SOGtofO-250x250.png",
+      "imageUrl": "https://elbadrgroupeg.store/image/cache/catalog/Gigabyte/cjBINPXYsGHO8kfEYN1SOGtofO-250x250.png.webp",
       "specs": {
         "template": "opencart",
         "pageCategory": "gpu"
@@ -9298,7 +9314,7 @@
       "originalPriceEgp": null,
       "stockStatus": "out_of_stock",
       "productUrl": "https://elbadrgroupeg.store/gigabyte-rtx-3060-eagle-oc-12g-graphics-card-2-x-windforce-fans-12gb-192-bit-gddr6?path=24",
-      "imageUrl": "https://elbadrgroupeg.store/image/cache/catalog/Gigabyte/Rt2xO8xYgiUCVdCmazdzwQ9scpLt7vqi68Cki0f-250x250w.jpg",
+      "imageUrl": "https://elbadrgroupeg.store/image/cache/catalog/Gigabyte/Rt2xO8xYgiUCVdCmazdzwQ9scpLt7vqi68Cki0f-250x250w.jpg.webp",
       "specs": {
         "template": "opencart",
         "pageCategory": "gpu"
@@ -9311,10 +9327,10 @@
       "category": "gpu",
       "priceEgp": 16000,
       "priceIsPlaceholder": false,
-      "originalPriceEgp": 1750,
+      "originalPriceEgp": 3650,
       "stockStatus": "out_of_stock",
       "productUrl": "https://elbadrgroupeg.store/gigabyte-rtx-3060-gaming-oc-12g-graphics-card-3-x-windforce-fans-12gb-192-bit-gddr6?path=24",
-      "imageUrl": "https://elbadrgroupeg.store/image/cache/catalog/Gigabyte/j1rM6SL67648uzSYqNyYjIDEqMoSf4CSyNGEVar-250x250w.jpg",
+      "imageUrl": "https://elbadrgroupeg.store/image/cache/catalog/Gigabyte/j1rM6SL67648uzSYqNyYjIDEqMoSf4CSyNGEVar-250x250w.jpg.webp",
       "specs": {
         "template": "opencart",
         "pageCategory": "gpu"
@@ -9330,7 +9346,7 @@
       "originalPriceEgp": null,
       "stockStatus": "out_of_stock",
       "productUrl": "https://elbadrgroupeg.store/gigabyte-rtx-3060-gaming-oc-8g?path=24",
-      "imageUrl": "https://elbadrgroupeg.store/image/cache/catalog/Gigabyte/vsFa03vHkDSJu7omXcyyrX3s7s-250x250.png",
+      "imageUrl": "https://elbadrgroupeg.store/image/cache/catalog/Gigabyte/vsFa03vHkDSJu7omXcyyrX3s7s-250x250.png.webp",
       "specs": {
         "template": "opencart",
         "pageCategory": "gpu"
@@ -9346,7 +9362,7 @@
       "originalPriceEgp": null,
       "stockStatus": "out_of_stock",
       "productUrl": "https://elbadrgroupeg.store/gigabyte-rtx-3060-windforce-oc-12gb-gddr6-pci-express-4.0-x16-atx-video-card-gv-n3060wf2oc-12gd-rev2.0?path=24",
-      "imageUrl": "https://elbadrgroupeg.store/image/cache/catalog/Gigabyte/hM13wwV667qfKGCKPg6h73LK6H-250x250.png",
+      "imageUrl": "https://elbadrgroupeg.store/image/cache/catalog/Gigabyte/hM13wwV667qfKGCKPg6h73LK6H-250x250.png.webp",
       "specs": {
         "template": "opencart",
         "pageCategory": "gpu"
@@ -9362,7 +9378,7 @@
       "originalPriceEgp": null,
       "stockStatus": "out_of_stock",
       "productUrl": "https://elbadrgroupeg.store/gigabyte-rtx-4090-gaming-oc-24gb-gddr6x-pci-express-4-0-x16-atx-video-card?path=24",
-      "imageUrl": "https://elbadrgroupeg.store/image/cache/catalog/Gigabyte/TQmNUmnENEZfYh4w9EWMuJ2l7BZdJGuAo9qgPv-250x250w.jpg",
+      "imageUrl": "https://elbadrgroupeg.store/image/cache/catalog/Gigabyte/TQmNUmnENEZfYh4w9EWMuJ2l7BZdJGuAo9qgPv-250x250w.jpg.webp",
       "specs": {
         "template": "opencart",
         "pageCategory": "gpu"
@@ -9378,7 +9394,7 @@
       "originalPriceEgp": 175000,
       "stockStatus": "out_of_stock",
       "productUrl": "https://elbadrgroupeg.store/msi-gaming-x-trio-rtx-4090-24gb-gddr6x-pci-express-4-0?path=24",
-      "imageUrl": "https://elbadrgroupeg.store/image/cache/catalog/msi/IsvZJCixJGziAxpbkCvH3uQuPXPo8yytsZG2lU-250x250w.png",
+      "imageUrl": "https://elbadrgroupeg.store/image/cache/catalog/msi/IsvZJCixJGziAxpbkCvH3uQuPXPo8yytsZG2lU-250x250w.png.webp",
       "specs": {
         "template": "opencart",
         "pageCategory": "gpu"
@@ -9394,7 +9410,7 @@
       "originalPriceEgp": null,
       "stockStatus": "in_stock",
       "productUrl": "https://elbadrgroupeg.store/msi-geforce-rtx-3050-ventus-2x-6g-oc-graphics-card-gddr6-pcie4?path=24",
-      "imageUrl": "https://elbadrgroupeg.store/image/cache/catalog/MSI/cb5TJqoFNCIxnLz6nVtPZ7fSIK-250x250.png",
+      "imageUrl": "https://elbadrgroupeg.store/image/cache/catalog/MSI/cb5TJqoFNCIxnLz6nVtPZ7fSIK-250x250.png.webp",
       "specs": {
         "template": "opencart",
         "pageCategory": "gpu"
@@ -9410,7 +9426,7 @@
       "originalPriceEgp": null,
       "stockStatus": "in_stock",
       "productUrl": "https://elbadrgroupeg.store/msi-geforce-rtx-3050-ventus-2x-8g-oc-gddr6-pci-express-4-0-graphic-card?path=24",
-      "imageUrl": "https://elbadrgroupeg.store/image/cache/catalog/msi/Ps8GqMzxue37gqrZdfSFuIeU6mDxZ-250x250w.png",
+      "imageUrl": "https://elbadrgroupeg.store/image/cache/catalog/msi/Ps8GqMzxue37gqrZdfSFuIeU6mDxZ-250x250w.png.webp",
       "specs": {
         "template": "opencart",
         "pageCategory": "gpu"
@@ -9426,7 +9442,7 @@
       "originalPriceEgp": null,
       "stockStatus": "in_stock",
       "productUrl": "https://elbadrgroupeg.store/msi-geforce-rtx-5050-8g-gaming-oc-8gb-graphics-card?path=24",
-      "imageUrl": "https://elbadrgroupeg.store/image/cache/catalog/MSI/HJXtRrM8wcozZt5xYBnr1tGOjY-250x250.png",
+      "imageUrl": "https://elbadrgroupeg.store/image/cache/catalog/MSI/HJXtRrM8wcozZt5xYBnr1tGOjY-250x250.png.webp",
       "specs": {
         "template": "opencart",
         "pageCategory": "gpu"
@@ -9442,7 +9458,7 @@
       "originalPriceEgp": null,
       "stockStatus": "in_stock",
       "productUrl": "https://elbadrgroupeg.store/msi-geforce-rtx-5050-8g-shadow-2x-oc-8gb-graphics-card?path=24",
-      "imageUrl": "https://elbadrgroupeg.store/image/cache/catalog/MSI/YJPiAzoRZgiK2zAn1r4ioVHtjN-250x250.png",
+      "imageUrl": "https://elbadrgroupeg.store/image/cache/catalog/MSI/YJPiAzoRZgiK2zAn1r4ioVHtjN-250x250.png.webp",
       "specs": {
         "template": "opencart",
         "pageCategory": "gpu"
@@ -9458,7 +9474,7 @@
       "originalPriceEgp": null,
       "stockStatus": "in_stock",
       "productUrl": "https://elbadrgroupeg.store/msi-geforce-rtx-5060-8g-gaming-oc-graphics-card?path=24",
-      "imageUrl": "https://elbadrgroupeg.store/image/cache/catalog/MSI/P7CScb4KFvz9XKlY9aVbIajeZ1-250x250.png",
+      "imageUrl": "https://elbadrgroupeg.store/image/cache/catalog/MSI/P7CScb4KFvz9XKlY9aVbIajeZ1-250x250.png.webp",
       "specs": {
         "template": "opencart",
         "pageCategory": "gpu"
@@ -9474,7 +9490,7 @@
       "originalPriceEgp": null,
       "stockStatus": "in_stock",
       "productUrl": "https://elbadrgroupeg.store/msi-geforce-rtx-5060-8g-shadow-2x-oc-8gb-gddr7?path=24",
-      "imageUrl": "https://elbadrgroupeg.store/image/cache/catalog/MSI/SeTdMCXG090O3ZZReRjOIV8fEA-250x250.png",
+      "imageUrl": "https://elbadrgroupeg.store/image/cache/catalog/MSI/SeTdMCXG090O3ZZReRjOIV8fEA-250x250.png.webp",
       "specs": {
         "template": "opencart",
         "pageCategory": "gpu"
@@ -9490,7 +9506,7 @@
       "originalPriceEgp": null,
       "stockStatus": "in_stock",
       "productUrl": "https://elbadrgroupeg.store/msi-geforce-rtx-5060-8g-ventus-2x-oc-8gb-gddr7?path=24",
-      "imageUrl": "https://elbadrgroupeg.store/image/cache/catalog/MSI/PUCleV1m0VC73o8GEGyTyFAXyh-250x250.png",
+      "imageUrl": "https://elbadrgroupeg.store/image/cache/catalog/MSI/PUCleV1m0VC73o8GEGyTyFAXyh-250x250.png.webp",
       "specs": {
         "template": "opencart",
         "pageCategory": "gpu"
@@ -9506,7 +9522,7 @@
       "originalPriceEgp": null,
       "stockStatus": "in_stock",
       "productUrl": "https://elbadrgroupeg.store/msi-rtx-5060-8g-ventus-2x-oc-white?path=24",
-      "imageUrl": "https://elbadrgroupeg.store/image/cache/catalog/products_2026/UIihfyy7xdk4a6qVu0kCTOzmy0-250x250.png",
+      "imageUrl": "https://elbadrgroupeg.store/image/cache/catalog/products_2026/UIihfyy7xdk4a6qVu0kCTOzmy0-250x250.png.webp",
       "specs": {
         "template": "opencart",
         "pageCategory": "gpu"
@@ -9522,7 +9538,7 @@
       "originalPriceEgp": null,
       "stockStatus": "in_stock",
       "productUrl": "https://elbadrgroupeg.store/msi-geforce-rtx-5060-ti-16g-shadow-2x-oc-plus?path=24",
-      "imageUrl": "https://elbadrgroupeg.store/image/cache/catalog/MSI/sDX4Fhv1iw1xDUWcX3ARF32COZ-250x250.png",
+      "imageUrl": "https://elbadrgroupeg.store/image/cache/catalog/MSI/sDX4Fhv1iw1xDUWcX3ARF32COZ-250x250.png.webp",
       "specs": {
         "template": "opencart",
         "pageCategory": "gpu"
@@ -9538,7 +9554,7 @@
       "originalPriceEgp": null,
       "stockStatus": "in_stock",
       "productUrl": "https://elbadrgroupeg.store/msi-geforce-rtx-5060-ti-16g-ventus-2x-oc-plus?path=24",
-      "imageUrl": "https://elbadrgroupeg.store/image/cache/catalog/MSI/KSDNe6na6KMRqzV1UDFrFG38EQ-250x250.png",
+      "imageUrl": "https://elbadrgroupeg.store/image/cache/catalog/MSI/KSDNe6na6KMRqzV1UDFrFG38EQ-250x250.png.webp",
       "specs": {
         "template": "opencart",
         "pageCategory": "gpu"
@@ -9554,7 +9570,7 @@
       "originalPriceEgp": null,
       "stockStatus": "in_stock",
       "productUrl": "https://elbadrgroupeg.store/msi-rtx-5060-ti-16g-ventus-3x-oc?path=24",
-      "imageUrl": "https://elbadrgroupeg.store/image/cache/catalog/MSI/hnYR3Meh65sDrc1CVSC1OJUXQB-250x250.png",
+      "imageUrl": "https://elbadrgroupeg.store/image/cache/catalog/MSI/hnYR3Meh65sDrc1CVSC1OJUXQB-250x250.png.webp",
       "specs": {
         "template": "opencart",
         "pageCategory": "gpu"
@@ -9570,7 +9586,7 @@
       "originalPriceEgp": null,
       "stockStatus": "out_of_stock",
       "productUrl": "https://elbadrgroupeg.store/msi-geforce-rtx-5060-ti-8g-shadow-2x-oc-plus?path=24",
-      "imageUrl": "https://elbadrgroupeg.store/image/cache/catalog/MSI/cNR31KVPa0h7nVA97cQirP9EbN-250x250.png",
+      "imageUrl": "https://elbadrgroupeg.store/image/cache/catalog/MSI/cNR31KVPa0h7nVA97cQirP9EbN-250x250.png.webp",
       "specs": {
         "template": "opencart",
         "pageCategory": "gpu"
@@ -9586,7 +9602,7 @@
       "originalPriceEgp": null,
       "stockStatus": "out_of_stock",
       "productUrl": "https://elbadrgroupeg.store/msi-rtx-5060-ti-8g-ventus-2x-oc-white-plus?path=24",
-      "imageUrl": "https://elbadrgroupeg.store/image/cache/catalog/MSI/iFlWWIoWaFinrdjb69FjU5Ahcd-250x250.png",
+      "imageUrl": "https://elbadrgroupeg.store/image/cache/catalog/MSI/iFlWWIoWaFinrdjb69FjU5Ahcd-250x250.png.webp",
       "specs": {
         "template": "opencart",
         "pageCategory": "gpu"
@@ -9602,7 +9618,7 @@
       "originalPriceEgp": null,
       "stockStatus": "in_stock",
       "productUrl": "https://elbadrgroupeg.store/msi-geforce-rtx-5060-ti-8g-ventus-2x-plus?path=24",
-      "imageUrl": "https://elbadrgroupeg.store/image/cache/catalog/MSI/Kow4qPiflodIFCG0e8cmq7HhM8-250x250.png",
+      "imageUrl": "https://elbadrgroupeg.store/image/cache/catalog/MSI/Kow4qPiflodIFCG0e8cmq7HhM8-250x250.png.webp",
       "specs": {
         "template": "opencart",
         "pageCategory": "gpu"
@@ -9618,7 +9634,7 @@
       "originalPriceEgp": null,
       "stockStatus": "in_stock",
       "productUrl": "https://elbadrgroupeg.store/msi-geforce-rtx-5070-12g-gaming-trio-oc?path=24",
-      "imageUrl": "https://elbadrgroupeg.store/image/cache/catalog/MSI/zBznpNu5KQE7uVHaX4oqPWuguk-250x250.png",
+      "imageUrl": "https://elbadrgroupeg.store/image/cache/catalog/MSI/zBznpNu5KQE7uVHaX4oqPWuguk-250x250.png.webp",
       "specs": {
         "template": "opencart",
         "pageCategory": "gpu"
@@ -9634,7 +9650,7 @@
       "originalPriceEgp": null,
       "stockStatus": "out_of_stock",
       "productUrl": "https://elbadrgroupeg.store/msi-geforce-rtx-5070-12g-vanguard-soc-launch-edition?path=24",
-      "imageUrl": "https://elbadrgroupeg.store/image/cache/catalog/MSI/wYNWa3p8r4jf4hFt7J6gv3zL2L-250x250.png",
+      "imageUrl": "https://elbadrgroupeg.store/image/cache/catalog/MSI/wYNWa3p8r4jf4hFt7J6gv3zL2L-250x250.png.webp",
       "specs": {
         "template": "opencart",
         "pageCategory": "gpu"
@@ -9650,7 +9666,7 @@
       "originalPriceEgp": null,
       "stockStatus": "in_stock",
       "productUrl": "https://elbadrgroupeg.store/msi-geforce-rtx-5070-12g-ventus-2x-oc-12gb-gddr7-192bit-pcie5?path=24",
-      "imageUrl": "https://elbadrgroupeg.store/image/cache/catalog/MSI/n5iaOkwC07JyDStFLGBsuo8Ml8-250x250.png",
+      "imageUrl": "https://elbadrgroupeg.store/image/cache/catalog/MSI/n5iaOkwC07JyDStFLGBsuo8Ml8-250x250.png.webp",
       "specs": {
         "template": "opencart",
         "pageCategory": "gpu"
@@ -9666,7 +9682,7 @@
       "originalPriceEgp": null,
       "stockStatus": "out_of_stock",
       "productUrl": "https://elbadrgroupeg.store/msi-geforce-rtx-5070-ti-16g-gaming-trio-oc-white?path=24",
-      "imageUrl": "https://elbadrgroupeg.store/image/cache/catalog/MSI/Fuea1MPeFpW2RUDWNtVnk4hSxv-250x250.png",
+      "imageUrl": "https://elbadrgroupeg.store/image/cache/catalog/MSI/Fuea1MPeFpW2RUDWNtVnk4hSxv-250x250.png.webp",
       "specs": {
         "template": "opencart",
         "pageCategory": "gpu"
@@ -9682,7 +9698,7 @@
       "originalPriceEgp": null,
       "stockStatus": "out_of_stock",
       "productUrl": "https://elbadrgroupeg.store/msi-geforce-rtx-5070-ti-16g-inspire-3x-oc-plus?path=24",
-      "imageUrl": "https://elbadrgroupeg.store/image/cache/catalog/MSI/hexTCW56fHOCNYZbSb3l4gA3Sf-250x250.png",
+      "imageUrl": "https://elbadrgroupeg.store/image/cache/catalog/MSI/hexTCW56fHOCNYZbSb3l4gA3Sf-250x250.png.webp",
       "specs": {
         "template": "opencart",
         "pageCategory": "gpu"
@@ -9698,7 +9714,7 @@
       "originalPriceEgp": null,
       "stockStatus": "out_of_stock",
       "productUrl": "https://elbadrgroupeg.store/msi-geforce-rtx-5070-ti-16g-ventus-3x-oc?path=24",
-      "imageUrl": "https://elbadrgroupeg.store/image/cache/catalog/MSI/pmknkGnBdtWio3MRSfRjJdm6Uu-250x250.png",
+      "imageUrl": "https://elbadrgroupeg.store/image/cache/catalog/MSI/pmknkGnBdtWio3MRSfRjJdm6Uu-250x250.png.webp",
       "specs": {
         "template": "opencart",
         "pageCategory": "gpu"
@@ -9714,7 +9730,7 @@
       "originalPriceEgp": null,
       "stockStatus": "out_of_stock",
       "productUrl": "https://elbadrgroupeg.store/msi-geforce-rtx-5080-16g-shadow-3x-oc?path=24",
-      "imageUrl": "https://elbadrgroupeg.store/image/cache/catalog/MSI/v5R3n1Qm3naIyqpx5fZRydGSED-250x250.png",
+      "imageUrl": "https://elbadrgroupeg.store/image/cache/catalog/MSI/v5R3n1Qm3naIyqpx5fZRydGSED-250x250.png.webp",
       "specs": {
         "template": "opencart",
         "pageCategory": "gpu"
@@ -9730,7 +9746,7 @@
       "originalPriceEgp": null,
       "stockStatus": "out_of_stock",
       "productUrl": "https://elbadrgroupeg.store/msi-geforce-rtx-5080-16g-shadow-3x-oc-16gb-gddr7?path=24",
-      "imageUrl": "https://elbadrgroupeg.store/image/cache/catalog/MSI/c5BSkZvyLdDzq9GAODehYGOSaP-250x250.png",
+      "imageUrl": "https://elbadrgroupeg.store/image/cache/catalog/MSI/c5BSkZvyLdDzq9GAODehYGOSaP-250x250.png.webp",
       "specs": {
         "template": "opencart",
         "pageCategory": "gpu"
@@ -9746,7 +9762,7 @@
       "originalPriceEgp": null,
       "stockStatus": "out_of_stock",
       "productUrl": "https://elbadrgroupeg.store/msi-geforce-rtx-5080-16g-vanguard-soc?path=24",
-      "imageUrl": "https://elbadrgroupeg.store/image/cache/catalog/MSI/QFN3ch8SHOrpztLFqKIDWmb254-250x250.png",
+      "imageUrl": "https://elbadrgroupeg.store/image/cache/catalog/MSI/QFN3ch8SHOrpztLFqKIDWmb254-250x250.png.webp",
       "specs": {
         "template": "opencart",
         "pageCategory": "gpu"
@@ -9762,7 +9778,7 @@
       "originalPriceEgp": null,
       "stockStatus": "in_stock",
       "productUrl": "https://elbadrgroupeg.store/msi-geforce-rtx-5090-32gb-gddr7-suprim-soc?path=24",
-      "imageUrl": "https://elbadrgroupeg.store/image/cache/catalog/MSI/T9AzAzfRHa5sH72K1F81CRpsS8-250x250.png",
+      "imageUrl": "https://elbadrgroupeg.store/image/cache/catalog/MSI/T9AzAzfRHa5sH72K1F81CRpsS8-250x250.png.webp",
       "specs": {
         "template": "opencart",
         "pageCategory": "gpu"
@@ -9778,7 +9794,7 @@
       "originalPriceEgp": null,
       "stockStatus": "in_stock",
       "productUrl": "https://elbadrgroupeg.store/msi-rtx-5090-suprim-soc-32gb-gddr7-gpu?path=24",
-      "imageUrl": "https://elbadrgroupeg.store/image/cache/catalog/MSI/82to3uSfYgz2Y1pMc0aEX695b5-250x250.png",
+      "imageUrl": "https://elbadrgroupeg.store/image/cache/catalog/MSI/82to3uSfYgz2Y1pMc0aEX695b5-250x250.png.webp",
       "specs": {
         "template": "opencart",
         "pageCategory": "gpu"
@@ -9794,7 +9810,7 @@
       "originalPriceEgp": null,
       "stockStatus": "in_stock",
       "productUrl": "https://elbadrgroupeg.store/msi-geforce-rtx-5070-12g-shadow-2x-oc-graphics-card?path=24",
-      "imageUrl": "https://elbadrgroupeg.store/image/cache/catalog/MSI/adrE72AtSPAQdPBcsp3XyCIYS3-250x250.png",
+      "imageUrl": "https://elbadrgroupeg.store/image/cache/catalog/MSI/adrE72AtSPAQdPBcsp3XyCIYS3-250x250.png.webp",
       "specs": {
         "template": "opencart",
         "pageCategory": "gpu"
@@ -9810,7 +9826,7 @@
       "originalPriceEgp": null,
       "stockStatus": "out_of_stock",
       "productUrl": "https://elbadrgroupeg.store/msi-geforce-rtx-5070-ti-16g-shadow-3x-oc-graphics-card?path=24",
-      "imageUrl": "https://elbadrgroupeg.store/image/cache/catalog/MSI/7shQ9UGeN3Y7tNZSgzIqUMyXPg-250x250.png",
+      "imageUrl": "https://elbadrgroupeg.store/image/cache/catalog/MSI/7shQ9UGeN3Y7tNZSgzIqUMyXPg-250x250.png.webp",
       "specs": {
         "template": "opencart",
         "pageCategory": "gpu"
@@ -9826,7 +9842,7 @@
       "originalPriceEgp": null,
       "stockStatus": "in_stock",
       "productUrl": "https://elbadrgroupeg.store/msi-geforce-rtx-5090-32g-vanguard-soc?path=24",
-      "imageUrl": "https://elbadrgroupeg.store/image/cache/catalog/MSI/FFqf10ls6Dj8e8kCFInF9uDTf4-250x250.png",
+      "imageUrl": "https://elbadrgroupeg.store/image/cache/catalog/MSI/FFqf10ls6Dj8e8kCFInF9uDTf4-250x250.png.webp",
       "specs": {
         "template": "opencart",
         "pageCategory": "gpu"
@@ -9842,7 +9858,7 @@
       "originalPriceEgp": null,
       "stockStatus": "out_of_stock",
       "productUrl": "https://elbadrgroupeg.store/msi-geforce-rtx-5090-ventus-3x-oc-32g?path=24",
-      "imageUrl": "https://elbadrgroupeg.store/image/cache/catalog/MSI/AXasECBGD0uN0Lq3XJ887XUZnE-250x250.png",
+      "imageUrl": "https://elbadrgroupeg.store/image/cache/catalog/MSI/AXasECBGD0uN0Lq3XJ887XUZnE-250x250.png.webp",
       "specs": {
         "template": "opencart",
         "pageCategory": "gpu"
@@ -9858,7 +9874,7 @@
       "originalPriceEgp": null,
       "stockStatus": "out_of_stock",
       "productUrl": "https://elbadrgroupeg.store/msi-mag-a750gl-pcie5-750w?path=57",
-      "imageUrl": "https://elbadrgroupeg.store/image/cache/catalog/MSI/FktMmg8VQ1hTNNrTOkgZRS6CnR-250x250.png",
+      "imageUrl": "https://elbadrgroupeg.store/image/cache/catalog/MSI/FktMmg8VQ1hTNNrTOkgZRS6CnR-250x250.png.webp",
       "specs": {
         "template": "opencart",
         "pageCategory": "psu"
@@ -9874,7 +9890,7 @@
       "originalPriceEgp": null,
       "stockStatus": "out_of_stock",
       "productUrl": "https://elbadrgroupeg.store/msi-rtx-3060-gaming-x-12g-12gb-192-bit-gddr6-pci-express-4-0-hdcp-ready-video-card?path=24",
-      "imageUrl": "https://elbadrgroupeg.store/image/cache/catalog/msi/gki4eIBL0H2J4qWrpHBLOyoDmnomq4KRjEdZ7Sf-250x250w.jpg",
+      "imageUrl": "https://elbadrgroupeg.store/image/cache/catalog/msi/gki4eIBL0H2J4qWrpHBLOyoDmnomq4KRjEdZ7Sf-250x250w.jpg.webp",
       "specs": {
         "template": "opencart",
         "pageCategory": "gpu"
@@ -9890,7 +9906,7 @@
       "originalPriceEgp": null,
       "stockStatus": "out_of_stock",
       "productUrl": "https://elbadrgroupeg.store/msi-rtx-3060-ventus-2x-12g-oc-12gb-192-bit-gddr6-pci-express-4-0-hdcp-ready-video-card?path=24",
-      "imageUrl": "https://elbadrgroupeg.store/image/cache/catalog/msi/G1kcYZXhDL1GkcNCAOP0IbozroQtiHvWZEvRWoH-250x250w.jpg",
+      "imageUrl": "https://elbadrgroupeg.store/image/cache/catalog/msi/G1kcYZXhDL1GkcNCAOP0IbozroQtiHvWZEvRWoH-250x250w.jpg.webp",
       "specs": {
         "template": "opencart",
         "pageCategory": "gpu"
@@ -9906,7 +9922,7 @@
       "originalPriceEgp": null,
       "stockStatus": "out_of_stock",
       "productUrl": "https://elbadrgroupeg.store/msi-rtx-3060-ventus-3x-12g-oc-12gb-192-bit-gddr6-pci-express-4-0-hdcp-ready-video-card?path=24",
-      "imageUrl": "https://elbadrgroupeg.store/image/cache/catalog/msi/hJc8UlhgZUDJRVZJvFxw2JLakajn8uPrzEHB1KN-250x250w.jpg",
+      "imageUrl": "https://elbadrgroupeg.store/image/cache/catalog/msi/hJc8UlhgZUDJRVZJvFxw2JLakajn8uPrzEHB1KN-250x250w.jpg.webp",
       "specs": {
         "template": "opencart",
         "pageCategory": "gpu"
@@ -9922,7 +9938,7 @@
       "originalPriceEgp": null,
       "stockStatus": "out_of_stock",
       "productUrl": "https://elbadrgroupeg.store/msi-rx-7900-xtx-gaming-trio-classic-24gb-gddr6-ray-tracing-graphics-card,-6144-streams,-2500mhz-boost?path=24",
-      "imageUrl": "https://elbadrgroupeg.store/image/cache/catalog/MSI/9Mu96lGmYRu6hylhODGVAkuqsr-250x250.png",
+      "imageUrl": "https://elbadrgroupeg.store/image/cache/catalog/MSI/9Mu96lGmYRu6hylhODGVAkuqsr-250x250.png.webp",
       "specs": {
         "template": "opencart",
         "pageCategory": "gpu"
@@ -9938,7 +9954,7 @@
       "originalPriceEgp": 185000,
       "stockStatus": "out_of_stock",
       "productUrl": "https://elbadrgroupeg.store/msi-suprim-geforce-rtx-4090-24gb-gddr6x-pci-express-4-0?path=24",
-      "imageUrl": "https://elbadrgroupeg.store/image/cache/catalog/msi/RCDf6rqGtDcJWlSH9JWIMCTBXaiCwpRozvP3-250x250.jpg",
+      "imageUrl": "https://elbadrgroupeg.store/image/cache/catalog/msi/RCDf6rqGtDcJWlSH9JWIMCTBXaiCwpRozvP3-250x250.jpg.webp",
       "specs": {
         "template": "opencart",
         "pageCategory": "gpu"
@@ -9954,7 +9970,7 @@
       "originalPriceEgp": null,
       "stockStatus": "out_of_stock",
       "productUrl": "https://elbadrgroupeg.store/palit-geforce-rtx-3050-dual-8gb-gddr6-graphics-card?path=24",
-      "imageUrl": "https://elbadrgroupeg.store/image/cache/catalog/Palit/qyWMdDVVRZhr4MRCnPilqQUKMp-250x250.png",
+      "imageUrl": "https://elbadrgroupeg.store/image/cache/catalog/Palit/qyWMdDVVRZhr4MRCnPilqQUKMp-250x250.png.webp",
       "specs": {
         "template": "opencart",
         "pageCategory": "gpu"
@@ -9970,7 +9986,7 @@
       "originalPriceEgp": null,
       "stockStatus": "out_of_stock",
       "productUrl": "https://elbadrgroupeg.store/palit-geforce-rtx-3060-dual-12gb-gddr6-graphics-card-3584-core-1320-mhz-gpu-1777-mhz-boost-ampere-architecture-3-x-displayport-hdmi-dual-fans-with-0-db-tech?path=24",
-      "imageUrl": "https://elbadrgroupeg.store/image/cache/catalog/Palit/LFCmzXBABcGKh2bV3pDiMqBE7Hyxjt1GFBE9wuBgaDnWDB9bp0HRvex7ex-250x250w.png",
+      "imageUrl": "https://elbadrgroupeg.store/image/cache/catalog/Palit/LFCmzXBABcGKh2bV3pDiMqBE7Hyxjt1GFBE9wuBgaDnWDB9bp0HRvex7ex-250x250w.png.webp",
       "specs": {
         "template": "opencart",
         "pageCategory": "gpu"
@@ -9986,7 +10002,7 @@
       "originalPriceEgp": null,
       "stockStatus": "in_stock",
       "productUrl": "https://elbadrgroupeg.store/palit-geforce-rtx-5050-dual-8gb-gddr6?path=24",
-      "imageUrl": "https://elbadrgroupeg.store/image/cache/catalog/Palit/G1KcL15JD8LQmOOPaAZI7WN3CV-250x250.png",
+      "imageUrl": "https://elbadrgroupeg.store/image/cache/catalog/Palit/G1KcL15JD8LQmOOPaAZI7WN3CV-250x250.png.webp",
       "specs": {
         "template": "opencart",
         "pageCategory": "gpu"
@@ -10002,7 +10018,7 @@
       "originalPriceEgp": null,
       "stockStatus": "in_stock",
       "productUrl": "https://elbadrgroupeg.store/palit-geforce-rtx-5060-ti-infinity-3-oc-16gb-gddr7-graphics-card?path=24",
-      "imageUrl": "https://elbadrgroupeg.store/image/cache/catalog/Palit/YKyttBXv4aP6tFJaaaZVRihHrY-250x250.png",
+      "imageUrl": "https://elbadrgroupeg.store/image/cache/catalog/Palit/YKyttBXv4aP6tFJaaaZVRihHrY-250x250.png.webp",
       "specs": {
         "template": "opencart",
         "pageCategory": "gpu"
@@ -10018,7 +10034,7 @@
       "originalPriceEgp": null,
       "stockStatus": "out_of_stock",
       "productUrl": "https://elbadrgroupeg.store/palit-geforce-rtx-5070-gamingpro-12gb-gddr7?path=24",
-      "imageUrl": "https://elbadrgroupeg.store/image/cache/catalog/Palit/pffsLZxOFaNF7kE6QA1yvyNrLN-250x250.png",
+      "imageUrl": "https://elbadrgroupeg.store/image/cache/catalog/Palit/pffsLZxOFaNF7kE6QA1yvyNrLN-250x250.png.webp",
       "specs": {
         "template": "opencart",
         "pageCategory": "gpu"
@@ -10029,12 +10045,12 @@
       "externalId": "7809",
       "name": "Palit GeForce RTX 5070 Ti GamingPro-S 16GB – NVIDIA Blackwell, PCIe 5.0, Dual BIOS",
       "category": "gpu",
-      "priceEgp": 74999,
+      "priceEgp": 72999,
       "priceIsPlaceholder": false,
       "originalPriceEgp": null,
       "stockStatus": "in_stock",
       "productUrl": "https://elbadrgroupeg.store/palit-geforce-rtx-5070-ti-gamingpro-s-16gb-gddr7?path=24",
-      "imageUrl": "https://elbadrgroupeg.store/image/cache/catalog/Palit/xCiP1xpB4hIzxxOjkCUMlqDcfu-250x250.png",
+      "imageUrl": "https://elbadrgroupeg.store/image/cache/catalog/Palit/xCiP1xpB4hIzxxOjkCUMlqDcfu-250x250.png.webp",
       "specs": {
         "template": "opencart",
         "pageCategory": "gpu"
@@ -10050,7 +10066,7 @@
       "originalPriceEgp": null,
       "stockStatus": "out_of_stock",
       "productUrl": "https://elbadrgroupeg.store/palit-geforce-rtx-5070-white-oc-12gb-gddr7-ne75070u19k9?path=24",
-      "imageUrl": "https://elbadrgroupeg.store/image/cache/catalog/Palit/QYpQvsrXS1xYt4LlKWUhN96vVN-250x250.png",
+      "imageUrl": "https://elbadrgroupeg.store/image/cache/catalog/Palit/QYpQvsrXS1xYt4LlKWUhN96vVN-250x250.png.webp",
       "specs": {
         "template": "opencart",
         "pageCategory": "gpu"
@@ -10066,7 +10082,7 @@
       "originalPriceEgp": null,
       "stockStatus": "in_stock",
       "productUrl": "https://elbadrgroupeg.store/pny-geforce-rtx-5050-8gb-gddr6-single-fan?path=24",
-      "imageUrl": "https://elbadrgroupeg.store/image/cache/catalog/PNY/Fzt6MMupdxMh3FudzlOG2IGUTU-250x250.png",
+      "imageUrl": "https://elbadrgroupeg.store/image/cache/catalog/PNY/Fzt6MMupdxMh3FudzlOG2IGUTU-250x250.png.webp",
       "specs": {
         "template": "opencart",
         "pageCategory": "gpu"
@@ -10082,7 +10098,7 @@
       "originalPriceEgp": null,
       "stockStatus": "in_stock",
       "productUrl": "https://elbadrgroupeg.store/pny-geforce-rtx-5060-8gb-argb-epic-x-rgb-oc-graphics-card-triple-fan-pcie-5-hdmi-displayport?path=24",
-      "imageUrl": "https://elbadrgroupeg.store/image/cache/catalog/PNY/KdKFZrfH8og6I9o6fDXJOyz7ld-250x250.png",
+      "imageUrl": "https://elbadrgroupeg.store/image/cache/catalog/PNY/KdKFZrfH8og6I9o6fDXJOyz7ld-250x250.png.webp",
       "specs": {
         "template": "opencart",
         "pageCategory": "gpu"
@@ -10098,7 +10114,7 @@
       "originalPriceEgp": null,
       "stockStatus": "in_stock",
       "productUrl": "https://elbadrgroupeg.store/pny-geforce-rtx-5060-8gb-gddr7-single-fan?path=24",
-      "imageUrl": "https://elbadrgroupeg.store/image/cache/catalog/PNY/Jg8vWhztN4lbkH6n4NgH8yUhZk-250x250.png",
+      "imageUrl": "https://elbadrgroupeg.store/image/cache/catalog/PNY/Jg8vWhztN4lbkH6n4NgH8yUhZk-250x250.png.webp",
       "specs": {
         "template": "opencart",
         "pageCategory": "gpu"
@@ -10114,7 +10130,7 @@
       "originalPriceEgp": null,
       "stockStatus": "in_stock",
       "productUrl": "https://elbadrgroupeg.store/pny-geforce-rtx-5060-ti-8gb-gddr7-oc-triple-fan?path=24",
-      "imageUrl": "https://elbadrgroupeg.store/image/cache/catalog/PNY/2NcfAoZi8IGvKCsUxv1Jle21tD-250x250.png",
+      "imageUrl": "https://elbadrgroupeg.store/image/cache/catalog/PNY/2NcfAoZi8IGvKCsUxv1Jle21tD-250x250.png.webp",
       "specs": {
         "template": "opencart",
         "pageCategory": "gpu"
@@ -10130,7 +10146,7 @@
       "originalPriceEgp": null,
       "stockStatus": "in_stock",
       "productUrl": "https://elbadrgroupeg.store/pny-geforce-rtx-5060-ti-8gb-oc-dual-fan-graphics-card-gddr7-pcie-5-hdmi-displayport?path=24",
-      "imageUrl": "https://elbadrgroupeg.store/image/cache/catalog/PNY/E6KITGlctyo90s4woWaIGpnFKs-250x250.png",
+      "imageUrl": "https://elbadrgroupeg.store/image/cache/catalog/PNY/E6KITGlctyo90s4woWaIGpnFKs-250x250.png.webp",
       "specs": {
         "template": "opencart",
         "pageCategory": "gpu"
@@ -10146,7 +10162,7 @@
       "originalPriceEgp": null,
       "stockStatus": "in_stock",
       "productUrl": "https://elbadrgroupeg.store/pny-geforce-rtx-5070-argb-epic-x?path=24",
-      "imageUrl": "https://elbadrgroupeg.store/image/cache/catalog/PNY/cDNyCEFI67JT140dViZe3vssHp-250x250.png",
+      "imageUrl": "https://elbadrgroupeg.store/image/cache/catalog/PNY/cDNyCEFI67JT140dViZe3vssHp-250x250.png.webp",
       "specs": {
         "template": "opencart",
         "pageCategory": "gpu"
@@ -10162,7 +10178,7 @@
       "originalPriceEgp": null,
       "stockStatus": "out_of_stock",
       "productUrl": "https://elbadrgroupeg.store/pny-geforce-rtx-5070-oc-12gb-gddr7-graphics-card-triple-fan-pcie-5-hdmi-displayport?path=24",
-      "imageUrl": "https://elbadrgroupeg.store/image/cache/catalog/PNY/Mq7rpEhwrFLxHWTuJ1FMhuWkBT-250x250.png",
+      "imageUrl": "https://elbadrgroupeg.store/image/cache/catalog/PNY/Mq7rpEhwrFLxHWTuJ1FMhuWkBT-250x250.png.webp",
       "specs": {
         "template": "opencart",
         "pageCategory": "gpu"
@@ -10178,7 +10194,7 @@
       "originalPriceEgp": null,
       "stockStatus": "out_of_stock",
       "productUrl": "https://elbadrgroupeg.store/pny-geforce-rtx-5070-ti-16gb-verto-oc?path=24",
-      "imageUrl": "https://elbadrgroupeg.store/image/cache/catalog/PNY/ltcs6KZcR9MGMS0X18KxU5V7Cw-250x250.png",
+      "imageUrl": "https://elbadrgroupeg.store/image/cache/catalog/PNY/ltcs6KZcR9MGMS0X18KxU5V7Cw-250x250.png.webp",
       "specs": {
         "template": "opencart",
         "pageCategory": "gpu"
@@ -10194,7 +10210,7 @@
       "originalPriceEgp": null,
       "stockStatus": "in_stock",
       "productUrl": "https://elbadrgroupeg.store/pny-geforce-rtx-5080-16gb-gddr7-oc-triple-fan?path=24",
-      "imageUrl": "https://elbadrgroupeg.store/image/cache/catalog/PNY/Zj7fqkB6QJMTkZvG3oofU37did-250x250.png",
+      "imageUrl": "https://elbadrgroupeg.store/image/cache/catalog/PNY/Zj7fqkB6QJMTkZvG3oofU37did-250x250.png.webp",
       "specs": {
         "template": "opencart",
         "pageCategory": "gpu"
@@ -10210,7 +10226,7 @@
       "originalPriceEgp": null,
       "stockStatus": "in_stock",
       "productUrl": "https://elbadrgroupeg.store/vcg508016tfxxpb1-o?path=24",
-      "imageUrl": "https://elbadrgroupeg.store/image/cache/catalog/PNY/RMFwusF4GRY4n76K2UikLnkf7e-250x250.png",
+      "imageUrl": "https://elbadrgroupeg.store/image/cache/catalog/PNY/RMFwusF4GRY4n76K2UikLnkf7e-250x250.png.webp",
       "specs": {
         "template": "opencart",
         "pageCategory": "gpu"
@@ -10226,7 +10242,7 @@
       "originalPriceEgp": null,
       "stockStatus": "out_of_stock",
       "productUrl": "https://elbadrgroupeg.store/pny-nvidia-quadro-rtx-4000-the-world-s-first-ray-tracing-gpu?path=24",
-      "imageUrl": "https://elbadrgroupeg.store/image/cache/catalog/PNY/JK2oHzNwW8vkt7sGnLaPaTKKDuwXSYt20kj326WALeQ2QRQTrFR9om-250x250.png",
+      "imageUrl": "https://elbadrgroupeg.store/image/cache/catalog/PNY/JK2oHzNwW8vkt7sGnLaPaTKKDuwXSYt20kj326WALeQ2QRQTrFR9om-250x250.png.webp",
       "specs": {
         "template": "opencart",
         "pageCategory": "gpu"
@@ -10242,7 +10258,7 @@
       "originalPriceEgp": null,
       "stockStatus": "out_of_stock",
       "productUrl": "https://elbadrgroupeg.store/pny-nvidia-rtx-a4000?path=24",
-      "imageUrl": "https://elbadrgroupeg.store/image/cache/catalog/PNY/rQYFvi8hyA7WpcP7IHGE0CEEaD-250x250.png",
+      "imageUrl": "https://elbadrgroupeg.store/image/cache/catalog/PNY/rQYFvi8hyA7WpcP7IHGE0CEEaD-250x250.png.webp",
       "specs": {
         "template": "opencart",
         "pageCategory": "gpu"
@@ -10258,7 +10274,7 @@
       "originalPriceEgp": null,
       "stockStatus": "in_stock",
       "productUrl": "https://elbadrgroupeg.store/pny-nvidia-rtx-pro-6000-blackwell-server-edition-96gb-gpu?path=24",
-      "imageUrl": "https://elbadrgroupeg.store/image/cache/catalog/PNY/cdua2jWf7qVESyhjT6wDLhhQS99OuZ0aZotqVd68Bz-250x250.png",
+      "imageUrl": "https://elbadrgroupeg.store/image/cache/catalog/PNY/cdua2jWf7qVESyhjT6wDLhhQS99OuZ0aZotqVd68Bz-250x250.png.webp",
       "specs": {
         "template": "opencart",
         "pageCategory": "gpu"
@@ -10274,7 +10290,7 @@
       "originalPriceEgp": null,
       "stockStatus": "out_of_stock",
       "productUrl": "https://elbadrgroupeg.store/pny-rtx-3060-8gb-verto-dual-fan?path=24",
-      "imageUrl": "https://elbadrgroupeg.store/image/cache/catalog/PNY/1bhytEdgCDkDDrPAORAtQxuJ3IwSAzBF7rpW6NHxELIyyXITOj3uaDtE4-250x250.jpg",
+      "imageUrl": "https://elbadrgroupeg.store/image/cache/catalog/PNY/1bhytEdgCDkDDrPAORAtQxuJ3IwSAzBF7rpW6NHxELIyyXITOj3uaDtE4-250x250.jpg.webp",
       "specs": {
         "template": "opencart",
         "pageCategory": "gpu"
@@ -10290,7 +10306,7 @@
       "originalPriceEgp": null,
       "stockStatus": "out_of_stock",
       "productUrl": "https://elbadrgroupeg.store/pny-rtx-4090-24gb-xlr8-gaming-verto-epic-x-rgb-triple-fan-graphics-card?path=24",
-      "imageUrl": "https://elbadrgroupeg.store/image/cache/catalog/PNY/SDmBz6VLLqWQOT7KcyTM2CYJsNCNJY5m85Ekm-250x250.jpg",
+      "imageUrl": "https://elbadrgroupeg.store/image/cache/catalog/PNY/SDmBz6VLLqWQOT7KcyTM2CYJsNCNJY5m85Ekm-250x250.jpg.webp",
       "specs": {
         "template": "opencart",
         "pageCategory": "gpu"
@@ -10306,7 +10322,7 @@
       "originalPriceEgp": null,
       "stockStatus": "out_of_stock",
       "productUrl": "https://elbadrgroupeg.store/sapphire-nitro-amd-radeon-rx-7900-xt-vapor-x-20gb-gddr6?path=24",
-      "imageUrl": "https://elbadrgroupeg.store/image/cache/catalog/SAPPHIRE/T2foMAqrv3Ao8gbDxEJ4rE7yO7-250x250.png",
+      "imageUrl": "https://elbadrgroupeg.store/image/cache/catalog/SAPPHIRE/T2foMAqrv3Ao8gbDxEJ4rE7yO7-250x250.png.webp",
       "specs": {
         "template": "opencart",
         "pageCategory": "gpu"
@@ -10322,7 +10338,7 @@
       "originalPriceEgp": null,
       "stockStatus": "out_of_stock",
       "productUrl": "https://elbadrgroupeg.store/sapphire-nitro-amd-radeon-rx-9060-xt-16gb-gddr6?path=24",
-      "imageUrl": "https://elbadrgroupeg.store/image/cache/catalog/SAPPHIRE/LtpCvSTWzbLJGLx3GQ1uxgHtYI-250x250.png",
+      "imageUrl": "https://elbadrgroupeg.store/image/cache/catalog/SAPPHIRE/LtpCvSTWzbLJGLx3GQ1uxgHtYI-250x250.png.webp",
       "specs": {
         "template": "opencart",
         "pageCategory": "gpu"
@@ -10338,7 +10354,7 @@
       "originalPriceEgp": null,
       "stockStatus": "out_of_stock",
       "productUrl": "https://elbadrgroupeg.store/sapphire-nitro-amd-radeon-rx-9070?path=24",
-      "imageUrl": "https://elbadrgroupeg.store/image/cache/catalog/SAPPHIRE/DGc2hhFnxAcINirsmfYifRlPbf-250x250.png",
+      "imageUrl": "https://elbadrgroupeg.store/image/cache/catalog/SAPPHIRE/DGc2hhFnxAcINirsmfYifRlPbf-250x250.png.webp",
       "specs": {
         "template": "opencart",
         "pageCategory": "gpu"
@@ -10354,7 +10370,7 @@
       "originalPriceEgp": null,
       "stockStatus": "out_of_stock",
       "productUrl": "https://elbadrgroupeg.store/sapphire-nitro-amd-radeon-rx-9070-xt?path=24",
-      "imageUrl": "https://elbadrgroupeg.store/image/cache/catalog/SAPPHIRE/oJijT6dzBQIWNmutK8xiWizHAT-250x250.png",
+      "imageUrl": "https://elbadrgroupeg.store/image/cache/catalog/SAPPHIRE/oJijT6dzBQIWNmutK8xiWizHAT-250x250.png.webp",
       "specs": {
         "template": "opencart",
         "pageCategory": "gpu"
@@ -10370,7 +10386,7 @@
       "originalPriceEgp": null,
       "stockStatus": "in_stock",
       "productUrl": "https://elbadrgroupeg.store/sapphire-pulse-amd-radeon-rx-7900-xt-20gb-gddr6?path=24",
-      "imageUrl": "https://elbadrgroupeg.store/image/cache/catalog/products_2025/nFlVFNEHSENhIpnkSzVwP7mQAZ-250x250.png",
+      "imageUrl": "https://elbadrgroupeg.store/image/cache/catalog/products_2025/nFlVFNEHSENhIpnkSzVwP7mQAZ-250x250.png.webp",
       "specs": {
         "template": "opencart",
         "pageCategory": "gpu"
@@ -10386,7 +10402,7 @@
       "originalPriceEgp": 49500,
       "stockStatus": "out_of_stock",
       "productUrl": "https://elbadrgroupeg.store/sapphire-pulse-amd-radeon-rx-7900-xtx-24gb-gddr6?path=24",
-      "imageUrl": "https://elbadrgroupeg.store/image/cache/catalog/SAPPHIRE/r3kZrWwq5cs9byho86S3u0rtNv-250x250.png",
+      "imageUrl": "https://elbadrgroupeg.store/image/cache/catalog/SAPPHIRE/r3kZrWwq5cs9byho86S3u0rtNv-250x250.png.webp",
       "specs": {
         "template": "opencart",
         "pageCategory": "gpu"
@@ -10402,7 +10418,7 @@
       "originalPriceEgp": null,
       "stockStatus": "in_stock",
       "productUrl": "https://elbadrgroupeg.store/sapphire-pulse-amd-radeon-rx-9060-xt-16gb-gddr6?path=24",
-      "imageUrl": "https://elbadrgroupeg.store/image/cache/catalog/products_2025/FkRi2QZeMd0BeVtg8OJheOvcXh-250x250.png",
+      "imageUrl": "https://elbadrgroupeg.store/image/cache/catalog/products_2025/FkRi2QZeMd0BeVtg8OJheOvcXh-250x250.png.webp",
       "specs": {
         "template": "opencart",
         "pageCategory": "gpu"
@@ -10418,7 +10434,7 @@
       "originalPriceEgp": null,
       "stockStatus": "out_of_stock",
       "productUrl": "https://elbadrgroupeg.store/sapphire-pulse-amd-radeon-rx-9060-xt-8gb-gddr6?path=24",
-      "imageUrl": "https://elbadrgroupeg.store/image/cache/catalog/SAPPHIRE/zuf2yOcQjaXAWC7jJCdgst06Aj-250x250.png",
+      "imageUrl": "https://elbadrgroupeg.store/image/cache/catalog/SAPPHIRE/zuf2yOcQjaXAWC7jJCdgst06Aj-250x250.png.webp",
       "specs": {
         "template": "opencart",
         "pageCategory": "gpu"
@@ -10434,7 +10450,7 @@
       "originalPriceEgp": null,
       "stockStatus": "in_stock",
       "productUrl": "https://elbadrgroupeg.store/sapphire-pulse-amd-radeon-rx-9070-xt?path=24",
-      "imageUrl": "https://elbadrgroupeg.store/image/cache/catalog/SAPPHIRE/Sa1yy5j0FLh4Gn0cevpjJHrAqN-250x250.png",
+      "imageUrl": "https://elbadrgroupeg.store/image/cache/catalog/SAPPHIRE/Sa1yy5j0FLh4Gn0cevpjJHrAqN-250x250.png.webp",
       "specs": {
         "template": "opencart",
         "pageCategory": "gpu"
@@ -10450,7 +10466,7 @@
       "originalPriceEgp": 47500,
       "stockStatus": "out_of_stock",
       "productUrl": "https://elbadrgroupeg.store/sapphire-pure-amd-radeon-rx-9070-xt?path=24",
-      "imageUrl": "https://elbadrgroupeg.store/image/cache/catalog/SAPPHIRE/RC7A4yINwqofQbnqOwve9DTG2M-250x250.png",
+      "imageUrl": "https://elbadrgroupeg.store/image/cache/catalog/SAPPHIRE/RC7A4yINwqofQbnqOwve9DTG2M-250x250.png.webp",
       "specs": {
         "template": "opencart",
         "pageCategory": "gpu"
@@ -10466,7 +10482,7 @@
       "originalPriceEgp": null,
       "stockStatus": "out_of_stock",
       "productUrl": "https://elbadrgroupeg.store/sapphire-pure-radeon-rx-9060-xt-oc-16gb-gddr6?path=24",
-      "imageUrl": "https://elbadrgroupeg.store/image/cache/catalog/SAPPHIRE/YAys1QXf1W5GrYFUHr3zQ0Uil6RlLCRnI7FXVNtZfQI7fVF31yJpHPyVsK90d-250x250w.jpg",
+      "imageUrl": "https://elbadrgroupeg.store/image/cache/catalog/SAPPHIRE/YAys1QXf1W5GrYFUHr3zQ0Uil6RlLCRnI7FXVNtZfQI7fVF31yJpHPyVsK90d-250x250w.jpg.webp",
       "specs": {
         "template": "opencart",
         "pageCategory": "gpu"
@@ -10482,7 +10498,7 @@
       "originalPriceEgp": null,
       "stockStatus": "out_of_stock",
       "productUrl": "https://elbadrgroupeg.store/sapphire-radeon-rx-7900-xt-gaming-graphics-card-with-20gb-gddr6-amd-rdna-3?path=24",
-      "imageUrl": "https://elbadrgroupeg.store/image/cache/catalog/SAPPHIRE/ZLrwWjJQ3s2phoTdaKzvgU8sY45RTrMlNwggsfGF3I3mmfoO-250x250w.jpg",
+      "imageUrl": "https://elbadrgroupeg.store/image/cache/catalog/SAPPHIRE/ZLrwWjJQ3s2phoTdaKzvgU8sY45RTrMlNwggsfGF3I3mmfoO-250x250w.jpg.webp",
       "specs": {
         "template": "opencart",
         "pageCategory": "gpu"
@@ -10498,7 +10514,7 @@
       "originalPriceEgp": null,
       "stockStatus": "out_of_stock",
       "productUrl": "https://elbadrgroupeg.store/sapphire-radeon-rx-7900-xtx-gaming-graphics-card-with-24gb-gddr6-amd-rdna-3?path=24",
-      "imageUrl": "https://elbadrgroupeg.store/image/cache/catalog/SAPPHIRE/mH42VZ4Momat4i5Ep7y7Y7kX2Oh2rBkQ0T90TQbCKF1yf7Wm-250x250w.jpg",
+      "imageUrl": "https://elbadrgroupeg.store/image/cache/catalog/SAPPHIRE/mH42VZ4Momat4i5Ep7y7Y7kX2Oh2rBkQ0T90TQbCKF1yf7Wm-250x250w.jpg.webp",
       "specs": {
         "template": "opencart",
         "pageCategory": "gpu"
@@ -10514,7 +10530,7 @@
       "originalPriceEgp": null,
       "stockStatus": "out_of_stock",
       "productUrl": "https://elbadrgroupeg.store/xfx-rx-6750-xt-speedster-qick-319?path=24",
-      "imageUrl": "https://elbadrgroupeg.store/image/cache/catalog/XFX/3Rvxtd30M5BCzkJpOFI32lvgTI-250x250.png",
+      "imageUrl": "https://elbadrgroupeg.store/image/cache/catalog/XFX/3Rvxtd30M5BCzkJpOFI32lvgTI-250x250.png.webp",
       "specs": {
         "template": "opencart",
         "pageCategory": "gpu"
@@ -10530,7 +10546,7 @@
       "originalPriceEgp": null,
       "stockStatus": "in_stock",
       "productUrl": "https://elbadrgroupeg.store/xfx-rx-7900-xt-speedster-merc-310?path=24",
-      "imageUrl": "https://elbadrgroupeg.store/image/cache/catalog/XFX/bHkS2QHCbbldEW2SsMySGR0lVT-250x250.png",
+      "imageUrl": "https://elbadrgroupeg.store/image/cache/catalog/XFX/bHkS2QHCbbldEW2SsMySGR0lVT-250x250.png.webp",
       "specs": {
         "template": "opencart",
         "pageCategory": "gpu"
@@ -10546,7 +10562,7 @@
       "originalPriceEgp": null,
       "stockStatus": "in_stock",
       "productUrl": "https://elbadrgroupeg.store/xfx-rx-7900-xtx-mercury?path=24",
-      "imageUrl": "https://elbadrgroupeg.store/image/cache/catalog/XFX/xLYwjzKATMGRCoOymxAJvPcTrr-250x250.png",
+      "imageUrl": "https://elbadrgroupeg.store/image/cache/catalog/XFX/xLYwjzKATMGRCoOymxAJvPcTrr-250x250.png.webp",
       "specs": {
         "template": "opencart",
         "pageCategory": "gpu"
@@ -10562,7 +10578,7 @@
       "originalPriceEgp": null,
       "stockStatus": "in_stock",
       "productUrl": "https://elbadrgroupeg.store/zotac-gaming-geforce-rtx-3050-6gb-gddr6-twin-edge-graphics-card?path=24",
-      "imageUrl": "https://elbadrgroupeg.store/image/cache/catalog/Zotac/aAwFUoB3YD22KzVAD1v9wnq0TD-250x250.png",
+      "imageUrl": "https://elbadrgroupeg.store/image/cache/catalog/Zotac/aAwFUoB3YD22KzVAD1v9wnq0TD-250x250.png.webp",
       "specs": {
         "template": "opencart",
         "pageCategory": "gpu"
@@ -10578,7 +10594,7 @@
       "originalPriceEgp": null,
       "stockStatus": "in_stock",
       "productUrl": "https://elbadrgroupeg.store/zotac-gaming-geforce-rtx-3050-eco-edition-8gb-gddr6?path=24",
-      "imageUrl": "https://elbadrgroupeg.store/image/cache/catalog/Zotac/BUdqyiY8OU1D0r8Y1E5vTZkUzl-250x250.png",
+      "imageUrl": "https://elbadrgroupeg.store/image/cache/catalog/Zotac/BUdqyiY8OU1D0r8Y1E5vTZkUzl-250x250.png.webp",
       "specs": {
         "template": "opencart",
         "pageCategory": "gpu"
@@ -10594,7 +10610,7 @@
       "originalPriceEgp": null,
       "stockStatus": "out_of_stock",
       "productUrl": "https://elbadrgroupeg.store/zotac-gaming-geforce-rtx-3050-twin-edge-8gb-gddr6-128-bit-14-gbps-pcie-4-0-gaming-graphics-card-icestorm-2-0-advanced-cooling-freeze-fan-stop-active-fan-control-zt-a30500e-10m-1-1?path=24",
-      "imageUrl": "https://elbadrgroupeg.store/image/cache/catalog/Zotac/zDTeeNVgdfqUJPCI3goMWfY2nKHqjoyx6bLSZVSAtPa5adO-250x250w.jpg",
+      "imageUrl": "https://elbadrgroupeg.store/image/cache/catalog/Zotac/zDTeeNVgdfqUJPCI3goMWfY2nKHqjoyx6bLSZVSAtPa5adO-250x250w.jpg.webp",
       "specs": {
         "template": "opencart",
         "pageCategory": "gpu"
@@ -10610,7 +10626,7 @@
       "originalPriceEgp": null,
       "stockStatus": "out_of_stock",
       "productUrl": "https://elbadrgroupeg.store/zt-a30600p-10m?path=24",
-      "imageUrl": "https://elbadrgroupeg.store/image/cache/catalog/Zotac/6tIr6jNEU1qHvK5kmiR2TjKazT-250x250.png",
+      "imageUrl": "https://elbadrgroupeg.store/image/cache/catalog/Zotac/6tIr6jNEU1qHvK5kmiR2TjKazT-250x250.png.webp",
       "specs": {
         "template": "opencart",
         "pageCategory": "gpu"
@@ -10626,7 +10642,7 @@
       "originalPriceEgp": 19500,
       "stockStatus": "out_of_stock",
       "productUrl": "https://elbadrgroupeg.store/zotac-gaming-geforce-rtx-3060-amp-white-edition-12gb-gddr6-192-bit-1837-15000-hdcp-three-dp-hdmi-premium-pack?path=24",
-      "imageUrl": "https://elbadrgroupeg.store/image/cache/catalog/Zotac/m3dRVJEI0SZKpEY2O6dZ39ZXRJXWXaGhcLhQd3BMKFQOnKO-250x250w.jpg",
+      "imageUrl": "https://elbadrgroupeg.store/image/cache/catalog/Zotac/m3dRVJEI0SZKpEY2O6dZ39ZXRJXWXaGhcLhQd3BMKFQOnKO-250x250w.jpg.webp",
       "specs": {
         "template": "opencart",
         "pageCategory": "gpu"
@@ -10642,7 +10658,7 @@
       "originalPriceEgp": 115000,
       "stockStatus": "out_of_stock",
       "productUrl": "https://elbadrgroupeg.store/zotac-gaming-geforce-rtx-4090-24gb-gddr6x-trinity-oc?path=24",
-      "imageUrl": "https://elbadrgroupeg.store/image/cache/catalog/Zotac/49hafeImTDUKVKzqr7pHCfElszG4hC7VyRIRDUaQdtKtdisAU-250x250w.jpg",
+      "imageUrl": "https://elbadrgroupeg.store/image/cache/catalog/Zotac/49hafeImTDUKVKzqr7pHCfElszG4hC7VyRIRDUaQdtKtdisAU-250x250w.jpg.webp",
       "specs": {
         "template": "opencart",
         "pageCategory": "gpu"
@@ -10658,7 +10674,7 @@
       "originalPriceEgp": null,
       "stockStatus": "in_stock",
       "productUrl": "https://elbadrgroupeg.store/zotac-rtx-5060-ti-16gb-gddr7-twin-edge-oc?path=24",
-      "imageUrl": "https://elbadrgroupeg.store/image/cache/catalog/Zotac/UP5KelQDZqvQ0ndRcaFr2LCmt7-250x250.png",
+      "imageUrl": "https://elbadrgroupeg.store/image/cache/catalog/Zotac/UP5KelQDZqvQ0ndRcaFr2LCmt7-250x250.png.webp",
       "specs": {
         "template": "opencart",
         "pageCategory": "gpu"
@@ -10674,7 +10690,7 @@
       "originalPriceEgp": null,
       "stockStatus": "in_stock",
       "productUrl": "https://elbadrgroupeg.store/zotac-rtx-5060-ti-16gb-gddr7-twin-edge-oc-white?path=24",
-      "imageUrl": "https://elbadrgroupeg.store/image/cache/catalog/Zotac/RtyXApS6eQa54LCoJdgg6ugeqn-250x250.png",
+      "imageUrl": "https://elbadrgroupeg.store/image/cache/catalog/Zotac/RtyXApS6eQa54LCoJdgg6ugeqn-250x250.png.webp",
       "specs": {
         "template": "opencart",
         "pageCategory": "gpu"
@@ -10690,7 +10706,7 @@
       "originalPriceEgp": null,
       "stockStatus": "out_of_stock",
       "productUrl": "https://elbadrgroupeg.store/zotac-gaming-geforce-rtx-5060-ti-16gb-twin-edge-gddr7?path=24",
-      "imageUrl": "https://elbadrgroupeg.store/image/cache/catalog/Zotac/sNUbYC8E7NOLycmRpS6jQw4KJt-250x250.png",
+      "imageUrl": "https://elbadrgroupeg.store/image/cache/catalog/Zotac/sNUbYC8E7NOLycmRpS6jQw4KJt-250x250.png.webp",
       "specs": {
         "template": "opencart",
         "pageCategory": "gpu"
@@ -10706,7 +10722,7 @@
       "originalPriceEgp": null,
       "stockStatus": "out_of_stock",
       "productUrl": "https://elbadrgroupeg.store/zotac-gaming-geforce-rtx-5060-ti-twin-edge-8gb-gddr6?path=24",
-      "imageUrl": "https://elbadrgroupeg.store/image/cache/catalog/Zotac/PARsgbFb4bWc4qTKZpTaoszld5-250x250.png",
+      "imageUrl": "https://elbadrgroupeg.store/image/cache/catalog/Zotac/PARsgbFb4bWc4qTKZpTaoszld5-250x250.png.webp",
       "specs": {
         "template": "opencart",
         "pageCategory": "gpu"
@@ -10722,7 +10738,7 @@
       "originalPriceEgp": null,
       "stockStatus": "out_of_stock",
       "productUrl": "https://elbadrgroupeg.store/zotac-gaming-geforce-rtx-5060-ti-twin-edge-oc-8gb?path=24",
-      "imageUrl": "https://elbadrgroupeg.store/image/cache/catalog/Zotac/SDugtuQX6vOj7FkbJlccZS857r-250x250.png",
+      "imageUrl": "https://elbadrgroupeg.store/image/cache/catalog/Zotac/SDugtuQX6vOj7FkbJlccZS857r-250x250.png.webp",
       "specs": {
         "template": "opencart",
         "pageCategory": "gpu"
@@ -10738,7 +10754,7 @@
       "originalPriceEgp": null,
       "stockStatus": "in_stock",
       "productUrl": "https://elbadrgroupeg.store/zotac-rtx-5070-solid-12gb-gddr7-graphics-card?path=24",
-      "imageUrl": "https://elbadrgroupeg.store/image/cache/catalog/Zotac/TjfGD2O789bvxMtj3c0xV1bqV7-250x250.png",
+      "imageUrl": "https://elbadrgroupeg.store/image/cache/catalog/Zotac/TjfGD2O789bvxMtj3c0xV1bqV7-250x250.png.webp",
       "specs": {
         "template": "opencart",
         "pageCategory": "gpu"
@@ -10754,7 +10770,7 @@
       "originalPriceEgp": null,
       "stockStatus": "in_stock",
       "productUrl": "https://elbadrgroupeg.store/zotac-rtx-5070-solid-oc-12gb-gddr7-graphics-card?path=24",
-      "imageUrl": "https://elbadrgroupeg.store/image/cache/catalog/Zotac/QUPTbIMLwg5ZcAl2V2bOz2dq1h-250x250.png",
+      "imageUrl": "https://elbadrgroupeg.store/image/cache/catalog/Zotac/QUPTbIMLwg5ZcAl2V2bOz2dq1h-250x250.png.webp",
       "specs": {
         "template": "opencart",
         "pageCategory": "gpu"
@@ -10770,7 +10786,7 @@
       "originalPriceEgp": null,
       "stockStatus": "out_of_stock",
       "productUrl": "https://elbadrgroupeg.store/zotac-rtx-5070-ti-solid-core-oc-white-edition?path=24",
-      "imageUrl": "https://elbadrgroupeg.store/image/cache/catalog/Zotac/E9rV50Wa3zSrZaaqNa9mM2X8NS-250x250.png",
+      "imageUrl": "https://elbadrgroupeg.store/image/cache/catalog/Zotac/E9rV50Wa3zSrZaaqNa9mM2X8NS-250x250.png.webp",
       "specs": {
         "template": "opencart",
         "pageCategory": "gpu"
@@ -10786,7 +10802,7 @@
       "originalPriceEgp": null,
       "stockStatus": "in_stock",
       "productUrl": "https://elbadrgroupeg.store/zotac-rtx-5070-ti-solid-sff-oc-white-led?path=24",
-      "imageUrl": "https://elbadrgroupeg.store/image/cache/catalog/Zotac/l2K3P1W1A7Ocsnb0YNHtCzSxLt-250x250.png",
+      "imageUrl": "https://elbadrgroupeg.store/image/cache/catalog/Zotac/l2K3P1W1A7Ocsnb0YNHtCzSxLt-250x250.png.webp",
       "specs": {
         "template": "opencart",
         "pageCategory": "gpu"
@@ -10802,7 +10818,7 @@
       "originalPriceEgp": null,
       "stockStatus": "in_stock",
       "productUrl": "https://elbadrgroupeg.store/zotac-gaming-geforce-rtx-5080-amp-extreme-infinity-16g?path=24",
-      "imageUrl": "https://elbadrgroupeg.store/image/cache/catalog/Zotac/OQWdPZf2QTsIfYBHHveOHKaWMO-250x250.png",
+      "imageUrl": "https://elbadrgroupeg.store/image/cache/catalog/Zotac/OQWdPZf2QTsIfYBHHveOHKaWMO-250x250.png.webp",
       "specs": {
         "template": "opencart",
         "pageCategory": "gpu"
@@ -10818,7 +10834,7 @@
       "originalPriceEgp": null,
       "stockStatus": "in_stock",
       "productUrl": "https://elbadrgroupeg.store/zotac-rtx-5080-solid-core-oc-16gb-gddr7?path=24",
-      "imageUrl": "https://elbadrgroupeg.store/image/cache/catalog/Zotac/nrGrjJvDzBFZuiIKyvAwWRUnQU-250x250.png",
+      "imageUrl": "https://elbadrgroupeg.store/image/cache/catalog/Zotac/nrGrjJvDzBFZuiIKyvAwWRUnQU-250x250.png.webp",
       "specs": {
         "template": "opencart",
         "pageCategory": "gpu"
@@ -10834,7 +10850,7 @@
       "originalPriceEgp": null,
       "stockStatus": "in_stock",
       "productUrl": "https://elbadrgroupeg.store/zotac-rtx-5080-solid-oc-white-edition-16gb-gddr7?path=24",
-      "imageUrl": "https://elbadrgroupeg.store/image/cache/catalog/Zotac/bbE3pWNrv4XwlwJxx192zhsw8P-250x250.png",
+      "imageUrl": "https://elbadrgroupeg.store/image/cache/catalog/Zotac/bbE3pWNrv4XwlwJxx192zhsw8P-250x250.png.webp",
       "specs": {
         "template": "opencart",
         "pageCategory": "gpu"
@@ -10850,7 +10866,7 @@
       "originalPriceEgp": null,
       "stockStatus": "in_stock",
       "productUrl": "https://elbadrgroupeg.store/zotac-gaming-rtx-5070-ti-solid-sff-oc-16gb-gddr7?path=24",
-      "imageUrl": "https://elbadrgroupeg.store/image/cache/catalog/products_2025/uk73x3ajQZaDq73WUKnyOcohZG-250x250.png",
+      "imageUrl": "https://elbadrgroupeg.store/image/cache/catalog/products_2025/uk73x3ajQZaDq73WUKnyOcohZG-250x250.png.webp",
       "specs": {
         "template": "opencart",
         "pageCategory": "gpu"
@@ -10866,7 +10882,7 @@
       "originalPriceEgp": null,
       "stockStatus": "out_of_stock",
       "productUrl": "https://elbadrgroupeg.store/zotac-rtx-4090-amp-extreme-airo-dlss-3-24gb-gddr6x-384-bit-21-gbps-pcie-4.0-gaming-graphics-card,-icestorm-3.0-advanced-cooling,-spectra-2.0-rgb-lighting,-zt-d40900b-10p?path=24",
-      "imageUrl": "https://elbadrgroupeg.store/image/cache/catalog/products_2023/RyXEFOrRoinSWED42E0oQIGqZu-250x250.png",
+      "imageUrl": "https://elbadrgroupeg.store/image/cache/catalog/products_2023/RyXEFOrRoinSWED42E0oQIGqZu-250x250.png.webp",
       "specs": {
         "template": "opencart",
         "pageCategory": "gpu"

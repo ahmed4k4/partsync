@@ -1,5 +1,5 @@
 {
-  "capturedAt": "2026-12-13T16:59:07.568Z",
+  "capturedAt": "2026-12-15T22:35:53.118Z",
   "source": "bootstrap subset of retailer_snapshot.json (6 cheapest in-stock listings per category)",
   "retailers": [
     "elbadr",
@@ -16,7 +16,7 @@
       "originalPriceEgp": 2500,
       "stockStatus": "in_stock",
       "productUrl": "https://elbadrgroupeg.store/cpu/amd-ryzen-3-4100-4-core-8-thread-unlocked-desktop-processor-with-wraith-stealth-cooler-1",
-      "imageUrl": "https://elbadrgroupeg.store/image/cache/catalog/amd/Azg30kQNtAAYfsOcKtEwTfnpd5oB-250x250.png",
+      "imageUrl": "https://elbadrgroupeg.store/image/cache/catalog/amd/Azg30kQNtAAYfsOcKtEwTfnpd5oB-250x250.png.webp",
       "specs": {
         "template": "opencart",
         "pageCategory": "cpu"
@@ -32,7 +32,7 @@
       "originalPriceEgp": null,
       "stockStatus": "in_stock",
       "productUrl": "https://elbadrgroupeg.store/cpu/amd-ryzen-3-4100-4-core-8-thread-unlocked-desktop-processor-with-wraith-stealth-cooler",
-      "imageUrl": "https://elbadrgroupeg.store/image/cache/catalog/amd/ZnBXaW2tDy4uUTz7MURHZlJCBJBqGe4Ujl37REkSoeCW3w5B-250x250h.jpg",
+      "imageUrl": "https://elbadrgroupeg.store/image/cache/catalog/amd/ZnBXaW2tDy4uUTz7MURHZlJCBJBqGe4Ujl37REkSoeCW3w5B-250x250h.jpg.webp",
       "specs": {
         "template": "opencart",
         "pageCategory": "cpu"
@@ -48,7 +48,7 @@
       "originalPriceEgp": null,
       "stockStatus": "in_stock",
       "productUrl": "https://elbadrgroupeg.store/cpu/amd-ryzen-3-3200g-4-core-3-6-ghz-4-0-ghz-max-boost",
-      "imageUrl": "https://elbadrgroupeg.store/image/cache/catalog/19-113-571-V03-250x250w.jpg",
+      "imageUrl": "https://elbadrgroupeg.store/image/cache/catalog/19-113-571-V03-250x250w.jpg.webp",
       "specs": {
         "template": "opencart",
         "pageCategory": "cpu"
@@ -80,7 +80,7 @@
       "originalPriceEgp": null,
       "stockStatus": "in_stock",
       "productUrl": "https://elbadrgroupeg.store/cpu/amd-ryzen-5-5500-ryzen-5-5000-mpk",
-      "imageUrl": "https://elbadrgroupeg.store/image/cache/catalog/amd/CWy7ayJ2fmzdba7FVhL5FAGSJcebrq3FcwTdrbJ-250x250w.jpg",
+      "imageUrl": "https://elbadrgroupeg.store/image/cache/catalog/amd/CWy7ayJ2fmzdba7FVhL5FAGSJcebrq3FcwTdrbJ-250x250w.jpg.webp",
       "specs": {
         "template": "opencart",
         "pageCategory": "cpu"
@@ -96,7 +96,7 @@
       "originalPriceEgp": null,
       "stockStatus": "in_stock",
       "productUrl": "https://elbadrgroupeg.store/cpu/amd-ryzen-3-4300g-tray-4-core-am4-cpu",
-      "imageUrl": "https://elbadrgroupeg.store/image/cache/catalog/amd/pVRrLzhShfdCHLhzUETbK4dT4UK2LULYgdMOQszsy7LXLZZ-250x250.jpg",
+      "imageUrl": "https://elbadrgroupeg.store/image/cache/catalog/amd/pVRrLzhShfdCHLhzUETbK4dT4UK2LULYgdMOQszsy7LXLZZ-250x250.jpg.webp",
       "specs": {
         "template": "opencart",
         "pageCategory": "cpu"
@@ -128,7 +128,7 @@
       "originalPriceEgp": null,
       "stockStatus": "in_stock",
       "productUrl": "https://elbadrgroupeg.store/asus-dual-geforce-rtx-3050-oc-edition-6gb-gddr6?path=24",
-      "imageUrl": "https://elbadrgroupeg.store/image/cache/catalog/Asus/eRpu2t69z4P5uH3W0hEvuAYfCy-250x250.png",
+      "imageUrl": "https://elbadrgroupeg.store/image/cache/catalog/Asus/eRpu2t69z4P5uH3W0hEvuAYfCy-250x250.png.webp",
       "specs": {
         "template": "opencart",
         "pageCategory": "gpu"
@@ -144,7 +144,7 @@
       "originalPriceEgp": null,
       "stockStatus": "in_stock",
       "productUrl": "https://elbadrgroupeg.store/gv-n3050wf2ocv2-6gd?path=24",
-      "imageUrl": "https://elbadrgroupeg.store/image/cache/catalog/Gigabyte/mSR0NsR7uzUYHJiKg40baL4mkf-250x250.png",
+      "imageUrl": "https://elbadrgroupeg.store/image/cache/catalog/Gigabyte/mSR0NsR7uzUYHJiKg40baL4mkf-250x250.png.webp",
       "specs": {
         "template": "opencart",
         "pageCategory": "gpu"
@@ -160,7 +160,7 @@
       "originalPriceEgp": null,
       "stockStatus": "in_stock",
       "productUrl": "https://elbadrgroupeg.store/msi-geforce-rtx-3050-ventus-2x-6g-oc-graphics-card-gddr6-pcie4?path=24",
-      "imageUrl": "https://elbadrgroupeg.store/image/cache/catalog/MSI/cb5TJqoFNCIxnLz6nVtPZ7fSIK-250x250.png",
+      "imageUrl": "https://elbadrgroupeg.store/image/cache/catalog/MSI/cb5TJqoFNCIxnLz6nVtPZ7fSIK-250x250.png.webp",
       "specs": {
         "template": "opencart",
         "pageCategory": "gpu"
@@ -176,7 +176,7 @@
       "originalPriceEgp": null,
       "stockStatus": "in_stock",
       "productUrl": "https://elbadrgroupeg.store/zotac-gaming-geforce-rtx-3050-6gb-gddr6-twin-edge-graphics-card?path=24",
-      "imageUrl": "https://elbadrgroupeg.store/image/cache/catalog/Zotac/aAwFUoB3YD22KzVAD1v9wnq0TD-250x250.png",
+      "imageUrl": "https://elbadrgroupeg.store/image/cache/catalog/Zotac/aAwFUoB3YD22KzVAD1v9wnq0TD-250x250.png.webp",
       "specs": {
         "template": "opencart",
         "pageCategory": "gpu"
@@ -224,7 +224,7 @@
       "originalPriceEgp": null,
       "stockStatus": "in_stock",
       "productUrl": "https://elbadrgroupeg.store/gamdias-chione-m4-240?path=62",
-      "imageUrl": "https://elbadrgroupeg.store/image/cache/catalog/GAMDIAS/pdiQ4c3CkoYCMGM8UUxU9tKIFk-250x250.png",
+      "imageUrl": "https://elbadrgroupeg.store/image/cache/catalog/GAMDIAS/pdiQ4c3CkoYCMGM8UUxU9tKIFk-250x250.png.webp",
       "specs": {
         "template": "opencart",
         "pageCategory": "cooling"
@@ -248,22 +248,6 @@
     },
     {
       "retailerId": "elbadr",
-      "externalId": "6170",
-      "name": "GIGABYTE A520M K V2 - AMD AM4 Motherboard, Dual Channel DDR4, PCIe Gen3 x4 M.2, GbE LAN, 8-Channel HD Audio, HDMI/D-Sub, Smart Fan 5",
-      "category": "motherboard",
-      "priceEgp": 3299,
-      "priceIsPlaceholder": false,
-      "originalPriceEgp": null,
-      "stockStatus": "in_stock",
-      "productUrl": "https://elbadrgroupeg.store/gigabyte-a520m-k-v2?path=33",
-      "imageUrl": "https://elbadrgroupeg.store/image/cache/catalog/Gigabyte/fwZGhHqnly5MfoFSRtGs7kK0Ws-250x250.png",
-      "specs": {
-        "template": "opencart",
-        "pageCategory": "motherboard"
-      }
-    },
-    {
-      "retailerId": "elbadr",
       "externalId": "4920",
       "name": "GIGABYTE H610M K DDR4 LGA1700 MOTHERBOARD",
       "category": "motherboard",
@@ -272,7 +256,7 @@
       "originalPriceEgp": null,
       "stockStatus": "in_stock",
       "productUrl": "https://elbadrgroupeg.store/gigabyte-h610m-k-ddr4-lga1700-motherboard-pcie-4-0*-design-gen3-x4-m-2-gbe-lan-anti-sulfur-resistor-smart-fan-6?path=33",
-      "imageUrl": "https://elbadrgroupeg.store/image/cache/catalog/Gigabyte/eSj7Tpo5qJSXhrxF2NJVEfaulCguiQ-250x250.png",
+      "imageUrl": "https://elbadrgroupeg.store/image/cache/catalog/Gigabyte/eSj7Tpo5qJSXhrxF2NJVEfaulCguiQ-250x250.png.webp",
       "specs": {
         "template": "opencart",
         "pageCategory": "motherboard"
@@ -288,10 +272,26 @@
       "originalPriceEgp": null,
       "stockStatus": "in_stock",
       "productUrl": "https://elbadrgroupeg.store/msi-pro-h610m-e-ddr4?path=33",
-      "imageUrl": "https://elbadrgroupeg.store/image/cache/catalog/MSI/S1u6buuiXS0dKhyiUGVXi5IzkEHvl9UKyK-250x250.png",
+      "imageUrl": "https://elbadrgroupeg.store/image/cache/catalog/MSI/S1u6buuiXS0dKhyiUGVXi5IzkEHvl9UKyK-250x250.png.webp",
       "specs": {
         "template": "opencart",
         "pageCategory": "motherboard"
+      }
+    },
+    {
+      "retailerId": "elbadr",
+      "externalId": "5952",
+      "name": "GAMDIAS AURA GL360 V2 PERFORMANCE ARGB LIQUID COOLER — Hidden Cable Routing, 30 Built-in Lighting Effects, Motherboard Sync ARGB, Hydraulic PWM Fans, Fully Rotatable Pump Housing, Support LGA 1700 / AM5",
+      "category": "motherboard",
+      "priceEgp": 3800,
+      "priceIsPlaceholder": false,
+      "originalPriceEgp": null,
+      "stockStatus": "in_stock",
+      "productUrl": "https://elbadrgroupeg.store/gamdias-aura-gl360-v2?path=62",
+      "imageUrl": "https://elbadrgroupeg.store/image/cache/catalog/GAMDIAS/2h5WHjfzsOK7Yl9jL3gf7lbseg-250x250.png.webp",
+      "specs": {
+        "template": "opencart",
+        "pageCategory": "cooling"
       }
     },
     {
@@ -304,7 +304,7 @@
       "originalPriceEgp": null,
       "stockStatus": "in_stock",
       "productUrl": "https://elbadrgroupeg.store/apacer-au-8gb-ddr4-3200-cl22-desktop-memory-au08ggb32csybgh?path=18",
-      "imageUrl": "https://elbadrgroupeg.store/image/cache/catalog/Apacer/apacer-au08ggb32csybgh-ddr4-3200-8gb-udimm-front-250x250.jpg",
+      "imageUrl": "https://elbadrgroupeg.store/image/cache/catalog/Apacer/apacer-au08ggb32csybgh-ddr4-3200-8gb-udimm-front-250x250.jpg.webp",
       "specs": {
         "template": "opencart",
         "pageCategory": "ram"
@@ -320,7 +320,7 @@
       "originalPriceEgp": null,
       "stockStatus": "in_stock",
       "productUrl": "https://elbadrgroupeg.store/lexar-3200-mhz-udimm-dram-ddr4-8gb-desktop-memory?path=18",
-      "imageUrl": "https://elbadrgroupeg.store/image/cache/catalog/Lexar/iVXvcupwAzOs1BalaNNnBIqnODbMJPi5TzxxlZTB-250x250.png",
+      "imageUrl": "https://elbadrgroupeg.store/image/cache/catalog/Lexar/iVXvcupwAzOs1BalaNNnBIqnODbMJPi5TzxxlZTB-250x250.png.webp",
       "specs": {
         "template": "opencart",
         "pageCategory": "ram"
@@ -336,7 +336,7 @@
       "originalPriceEgp": null,
       "stockStatus": "in_stock",
       "productUrl": "https://elbadrgroupeg.store/twinmos-8gb-3200mhz-ddr4?path=18",
-      "imageUrl": "https://elbadrgroupeg.store/image/cache/catalog/TwinMos/dqXdIbHwMPRA9t4kATMxTyBGnJ43U9DU52GZBfiEwS-250x250.png",
+      "imageUrl": "https://elbadrgroupeg.store/image/cache/catalog/TwinMos/dqXdIbHwMPRA9t4kATMxTyBGnJ43U9DU52GZBfiEwS-250x250.png.webp",
       "specs": {
         "template": "opencart",
         "pageCategory": "ram"
@@ -368,7 +368,7 @@
       "originalPriceEgp": null,
       "stockStatus": "in_stock",
       "productUrl": "https://elbadrgroupeg.store/msi-gt-730-4gb-ddr3-pci-express-2.0-x16?path=24",
-      "imageUrl": "https://elbadrgroupeg.store/image/cache/catalog/MSI/ju2fzPJF2RwMUc1hebyfI2fN5S-250x250.png",
+      "imageUrl": "https://elbadrgroupeg.store/image/cache/catalog/MSI/ju2fzPJF2RwMUc1hebyfI2fN5S-250x250.png.webp",
       "specs": {
         "template": "opencart",
         "pageCategory": "gpu"
@@ -384,7 +384,7 @@
       "originalPriceEgp": null,
       "stockStatus": "in_stock",
       "productUrl": "https://elbadrgroupeg.store/teamgroup-8gb-(1x8gb)-ddr4-3200mhz-t-force-delta-rgb-series-black-gaming-desktop-memory-tf3d48g3200hc16c01?path=18",
-      "imageUrl": "https://elbadrgroupeg.store/image/cache/catalog/Team-Group/ILtlpavJfD06PyWBe2uQvuC2Db-250x250.png",
+      "imageUrl": "https://elbadrgroupeg.store/image/cache/catalog/Team-Group/ILtlpavJfD06PyWBe2uQvuC2Db-250x250.png.webp",
       "specs": {
         "template": "opencart",
         "pageCategory": "ram"
@@ -400,7 +400,7 @@
       "originalPriceEgp": null,
       "stockStatus": "in_stock",
       "productUrl": "https://elbadrgroupeg.store/lexar-ns100-128gb-2-5-sata-iii-internal-ssd?path=108",
-      "imageUrl": "https://elbadrgroupeg.store/image/cache/catalog/Lexar/3D7A76b9FMiKh01s0aCO0OYBb7GDTskR9IgrIApZaT-250x250.png",
+      "imageUrl": "https://elbadrgroupeg.store/image/cache/catalog/Lexar/3D7A76b9FMiKh01s0aCO0OYBb7GDTskR9IgrIApZaT-250x250.png.webp",
       "specs": {
         "template": "opencart",
         "pageCategory": "storage"
@@ -416,7 +416,7 @@
       "originalPriceEgp": 2950,
       "stockStatus": "in_stock",
       "productUrl": "https://elbadrgroupeg.store/apacer-as350x-256gb-sata-ssd?path=108",
-      "imageUrl": "https://elbadrgroupeg.store/image/cache/catalog/Apacer/fRIbCMiYHb4naKU74Lh0NqJ7zhKabWxAhp0xfFDPZBgVzh6p-250x250.jpg",
+      "imageUrl": "https://elbadrgroupeg.store/image/cache/catalog/Apacer/fRIbCMiYHb4naKU74Lh0NqJ7zhKabWxAhp0xfFDPZBgVzh6p-250x250.jpg.webp",
       "specs": {
         "template": "opencart",
         "pageCategory": "storage"
@@ -432,7 +432,7 @@
       "originalPriceEgp": 2900,
       "stockStatus": "in_stock",
       "productUrl": "https://elbadrgroupeg.store/twinmos-hyper-ssd-h2-ultra-256gb-sata-iii?path=108",
-      "imageUrl": "https://elbadrgroupeg.store/image/cache/catalog/TwinMos/nf4JbOJh72BtoBLKkJTJRYJdGs-250x250.png",
+      "imageUrl": "https://elbadrgroupeg.store/image/cache/catalog/TwinMos/nf4JbOJh72BtoBLKkJTJRYJdGs-250x250.png.webp",
       "specs": {
         "template": "opencart",
         "pageCategory": "storage"
@@ -448,7 +448,7 @@
       "originalPriceEgp": null,
       "stockStatus": "in_stock",
       "productUrl": "https://elbadrgroupeg.store/apacer-as2280p4-256gb-nvme-ssd?path=108",
-      "imageUrl": "https://elbadrgroupeg.store/image/cache/catalog/products_2026/U5XUc2fuV03DHsIO8FHtoDSZktDNAo868Nl1uYq9NCEwu0nqL-250x250.jpg",
+      "imageUrl": "https://elbadrgroupeg.store/image/cache/catalog/products_2026/U5XUc2fuV03DHsIO8FHtoDSZktDNAo868Nl1uYq9NCEwu0nqL-250x250.jpg.webp",
       "specs": {
         "template": "opencart",
         "pageCategory": "storage"
@@ -464,7 +464,7 @@
       "originalPriceEgp": 4250,
       "stockStatus": "in_stock",
       "productUrl": "https://elbadrgroupeg.store/hiksemi-wave-p-512gb-nvme-ssd?path=108",
-      "imageUrl": "https://elbadrgroupeg.store/image/cache/catalog/HIKVISION/as6ZEuXi7aPTihugpMuBoC7dirnjXmoWrnqHhEQN9aommeXlqDoEYYn9Spyz-250x250.jpg",
+      "imageUrl": "https://elbadrgroupeg.store/image/cache/catalog/HIKVISION/as6ZEuXi7aPTihugpMuBoC7dirnjXmoWrnqHhEQN9aommeXlqDoEYYn9Spyz-250x250.jpg.webp",
       "specs": {
         "template": "opencart",
         "pageCategory": "storage"
@@ -496,7 +496,7 @@
       "originalPriceEgp": null,
       "stockStatus": "in_stock",
       "productUrl": "https://elbadrgroupeg.store/gamdias-aura-gp750?path=57",
-      "imageUrl": "https://elbadrgroupeg.store/image/cache/catalog/GAMDIAS/QicNxp0q0MB7tWlM6oDUnuQHl9-250x250.png",
+      "imageUrl": "https://elbadrgroupeg.store/image/cache/catalog/GAMDIAS/QicNxp0q0MB7tWlM6oDUnuQHl9-250x250.png.webp",
       "specs": {
         "template": "opencart",
         "pageCategory": "psu"
@@ -512,7 +512,7 @@
       "originalPriceEgp": null,
       "stockStatus": "in_stock",
       "productUrl": "https://elbadrgroupeg.store/darkflash-aigo-at650-650w-80-plus-bronze-non-modular-psu?path=57",
-      "imageUrl": "https://elbadrgroupeg.store/image/cache/catalog/darkFlash/3imEEvm8H0SyoAAbN1NiXRAMBN-250x250.png",
+      "imageUrl": "https://elbadrgroupeg.store/image/cache/catalog/darkFlash/3imEEvm8H0SyoAAbN1NiXRAMBN-250x250.png.webp",
       "specs": {
         "template": "opencart",
         "pageCategory": "psu"
@@ -552,6 +552,22 @@
     },
     {
       "retailerId": "elbadr",
+      "externalId": "7347",
+      "name": "Gamdias HELIOS M2-750B 750W 80 PLUS Silver Non Modular ATX 3.1 Power Supply – DC-to-DC Design, C6/C7 Support, High-Quality Capacitors",
+      "category": "psu",
+      "priceEgp": 2899,
+      "priceIsPlaceholder": false,
+      "originalPriceEgp": null,
+      "stockStatus": "in_stock",
+      "productUrl": "https://elbadrgroupeg.store/gamdias-helios-m2-750b-750w-silver-atx3?path=57",
+      "imageUrl": "https://elbadrgroupeg.store/image/cache/catalog/GAMDIAS/FOEGwshgH1B4qcfUTCvMbYNLZswsGImu22gTn-250x250.png.webp",
+      "specs": {
+        "template": "opencart",
+        "pageCategory": "psu"
+      }
+    },
+    {
+      "retailerId": "elbadr",
       "externalId": "7982",
       "name": "XPG CORE SHIFT II VE 650W 80 PLUS Gold Non-Modular ATX 3.1 Power Supply",
       "category": "psu",
@@ -560,26 +576,10 @@
       "originalPriceEgp": null,
       "stockStatus": "in_stock",
       "productUrl": "https://elbadrgroupeg.store/xpg-core-shift-ii-ve-650w-80-plus-gold-atx-3-1-non-modular-psu?path=57",
-      "imageUrl": "https://elbadrgroupeg.store/image/cache/catalog/XPG/vV35z5QERY3YZtVgKxXXrCdeSp-250x250.png",
+      "imageUrl": "https://elbadrgroupeg.store/image/cache/catalog/XPG/vV35z5QERY3YZtVgKxXXrCdeSp-250x250.png.webp",
       "specs": {
         "template": "opencart",
         "pageCategory": "psu"
-      }
-    },
-    {
-      "retailerId": "elbadr",
-      "externalId": "5411",
-      "name": "XANDER VELOX ARGB + 600W ARGB 80 PLUS WHITE",
-      "category": "psu",
-      "priceEgp": 2999,
-      "priceIsPlaceholder": false,
-      "originalPriceEgp": null,
-      "stockStatus": "in_stock",
-      "productUrl": "https://elbadrgroupeg.store/xander-velox-argb-600w?path=25",
-      "imageUrl": "https://elbadrgroupeg.store/image/cache/catalog/Xander/FeRwLbDvQa0Ble0blfruGhz29H-250x250.png",
-      "specs": {
-        "template": "opencart",
-        "pageCategory": "case"
       }
     },
     {
@@ -592,7 +592,7 @@
       "originalPriceEgp": null,
       "stockStatus": "in_stock",
       "productUrl": "https://elbadrgroupeg.store/cooler-master-mf120-lite-argb-120mm-fan?path=62",
-      "imageUrl": "https://elbadrgroupeg.store/image/cache/catalog/coolermaster/yMIDaVKOA4fBZJB6o4kPW3QP0Y-250x250.png",
+      "imageUrl": "https://elbadrgroupeg.store/image/cache/catalog/coolermaster/yMIDaVKOA4fBZJB6o4kPW3QP0Y-250x250.png.webp",
       "specs": {
         "template": "opencart",
         "pageCategory": "cooling"
@@ -608,7 +608,7 @@
       "originalPriceEgp": null,
       "stockStatus": "in_stock",
       "productUrl": "https://elbadrgroupeg.store/xpg-vento-120-argb?path=62",
-      "imageUrl": "https://elbadrgroupeg.store/image/cache/catalog/XPG/esEqnvpkrsjkwkf7gj2cB0AjG2-250x250.png",
+      "imageUrl": "https://elbadrgroupeg.store/image/cache/catalog/XPG/esEqnvpkrsjkwkf7gj2cB0AjG2-250x250.png.webp",
       "specs": {
         "template": "opencart",
         "pageCategory": "cooling"
@@ -624,7 +624,7 @@
       "originalPriceEgp": null,
       "stockStatus": "in_stock",
       "productUrl": "https://elbadrgroupeg.store/xpg-hurricane-120mm-argb-black?path=62",
-      "imageUrl": "https://elbadrgroupeg.store/image/cache/catalog/XPG/87lJ2PiRNXI3FMd8MxtbOdcVkT-250x250.png",
+      "imageUrl": "https://elbadrgroupeg.store/image/cache/catalog/XPG/87lJ2PiRNXI3FMd8MxtbOdcVkT-250x250.png.webp",
       "specs": {
         "template": "opencart",
         "pageCategory": "cooling"
@@ -640,7 +640,7 @@
       "originalPriceEgp": null,
       "stockStatus": "in_stock",
       "productUrl": "https://elbadrgroupeg.store/xpg-hurricane-120mm-argb-white?path=62",
-      "imageUrl": "https://elbadrgroupeg.store/image/cache/catalog/XPG/rNUUfkoSESXqr786nB3m85L91Z-250x250.png",
+      "imageUrl": "https://elbadrgroupeg.store/image/cache/catalog/XPG/rNUUfkoSESXqr786nB3m85L91Z-250x250.png.webp",
       "specs": {
         "template": "opencart",
         "pageCategory": "cooling"
@@ -656,7 +656,7 @@
       "originalPriceEgp": null,
       "stockStatus": "in_stock",
       "productUrl": "https://elbadrgroupeg.store/cooler-master-mobius-120p-argb-high-performance-interconnecting-ring-blade-fan,-pwm-2400rpm,-loop-dynamic-bearing,-argb-customizable-leds-for-pc-case,-liquid-and-air-cooler?path=62",
-      "imageUrl": "https://elbadrgroupeg.store/image/cache/catalog/coolermaster/Cpnh8J7ochct5KJ8UTgeiFWrTR-250x250.png",
+      "imageUrl": "https://elbadrgroupeg.store/image/cache/catalog/coolermaster/Cpnh8J7ochct5KJ8UTgeiFWrTR-250x250.png.webp",
       "specs": {
         "template": "opencart",
         "pageCategory": "cooling"
@@ -672,7 +672,7 @@
       "originalPriceEgp": null,
       "stockStatus": "in_stock",
       "productUrl": "https://elbadrgroupeg.store/antec-connect-c120r-reverse-argb?path=62",
-      "imageUrl": "https://elbadrgroupeg.store/image/cache/catalog/Antec/0g8Mq9y5ionwUlxaPkS834AbIV-250x250.png",
+      "imageUrl": "https://elbadrgroupeg.store/image/cache/catalog/Antec/0g8Mq9y5ionwUlxaPkS834AbIV-250x250.png.webp",
       "specs": {
         "template": "opencart",
         "pageCategory": "cooling"
@@ -704,7 +704,7 @@
       "originalPriceEgp": null,
       "stockStatus": "in_stock",
       "productUrl": "https://elbadrgroupeg.store/thermal-grizzly-minus-pad-8-120-20-0.5-mm-o?path=62",
-      "imageUrl": "https://elbadrgroupeg.store/image/cache/catalog/Thermal-Grizzly/rQ4D0kwWSGwivAHRZzqpbGhy23-250x250.png",
+      "imageUrl": "https://elbadrgroupeg.store/image/cache/catalog/Thermal-Grizzly/rQ4D0kwWSGwivAHRZzqpbGhy23-250x250.png.webp",
       "specs": {
         "template": "opencart",
         "pageCategory": "cooling"
@@ -720,7 +720,7 @@
       "originalPriceEgp": null,
       "stockStatus": "in_stock",
       "productUrl": "https://elbadrgroupeg.store/aigo-ice200-pro-rgb-air-cpu-cooler-black?path=62",
-      "imageUrl": "https://elbadrgroupeg.store/image/cache/catalog/darkFlash/BjSjtdePsv7jEMsW7BPkUXg78cRfVp1y3Mnx3wausVyOhtYaV8S4-250x250.jpg",
+      "imageUrl": "https://elbadrgroupeg.store/image/cache/catalog/darkFlash/BjSjtdePsv7jEMsW7BPkUXg78cRfVp1y3Mnx3wausVyOhtYaV8S4-250x250.jpg.webp",
       "specs": {
         "template": "opencart",
         "pageCategory": "cooling"
@@ -736,7 +736,7 @@
       "originalPriceEgp": null,
       "stockStatus": "in_stock",
       "productUrl": "https://elbadrgroupeg.store/jungle-leopard-galaxy-120mm-argb-fan-black-standard-blade?path=62",
-      "imageUrl": "https://elbadrgroupeg.store/image/cache/catalog/Jungle-Leopard/B4O5NHxLP0u9OvaD51Sy3QxoweRY2Y70Zq-250x250.jpg",
+      "imageUrl": "https://elbadrgroupeg.store/image/cache/catalog/Jungle-Leopard/B4O5NHxLP0u9OvaD51Sy3QxoweRY2Y70Zq-250x250.jpg.webp",
       "specs": {
         "template": "opencart",
         "pageCategory": "cooling"
@@ -752,7 +752,7 @@
       "originalPriceEgp": null,
       "stockStatus": "in_stock",
       "productUrl": "https://elbadrgroupeg.store/jungle-leopard-prism-4rs-ultra-120mm-argb-fan-black-reverse-blade?path=62",
-      "imageUrl": "https://elbadrgroupeg.store/image/cache/catalog/Jungle-Leopard/KZp2trYpFhoQo8M4LhRJK9b9g72foh6bm6-250x250.jpg",
+      "imageUrl": "https://elbadrgroupeg.store/image/cache/catalog/Jungle-Leopard/KZp2trYpFhoQo8M4LhRJK9b9g72foh6bm6-250x250.jpg.webp",
       "specs": {
         "template": "opencart",
         "pageCategory": "cooling"
@@ -768,7 +768,7 @@
       "originalPriceEgp": null,
       "stockStatus": "in_stock",
       "productUrl": "https://elbadrgroupeg.store/jungle-leopard-usb-hub-v2-4x-usb-ports?path=62",
-      "imageUrl": "https://elbadrgroupeg.store/image/cache/catalog/Jungle-Leopard/s7QhgSpjYIOE24dJvwjwS0JhmVZgerOCDVqFuI8Ndj-250x250.png",
+      "imageUrl": "https://elbadrgroupeg.store/image/cache/catalog/Jungle-Leopard/s7QhgSpjYIOE24dJvwjwS0JhmVZgerOCDVqFuI8Ndj-250x250.png.webp",
       "specs": {
         "template": "opencart",
         "pageCategory": "cooling"

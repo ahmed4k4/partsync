@@ -1,5 +1,5 @@
 {
-  "capturedAt": "2026-12-13T16:59:07.568Z",
+  "capturedAt": "2026-12-15T22:35:53.118Z",
   "products": [
     {
       "retailerId": "alfrensia",
@@ -5320,7 +5320,7 @@
       "originalPriceEgp": null,
       "stockStatus": "unknown",
       "productUrl": "https://alfrensia.com/en/product/ocpc-vs-ddr5-4800mt-s-16gb-1x16gb-cl40-desktop-memory/",
-      "imageUrl": "https://alfrensia.com/wp-content/uploads/2026/11/ocpc-vs-ddr5-4800-16gb-desktop-memory.jpg",
+      "imageUrl": "https://alfrensia.com/wp-content/uploads/2026/11/OCPC-VS-DDR5-4800MT_s-16GB-1x16GB-Cl40-Desktop-Memory.webp",
       "specs": {
         "template": "woocommerce-store-api",
         "categorySource": "url"
@@ -6281,7 +6281,7 @@
       "originalPriceEgp": null,
       "stockStatus": "in_stock",
       "productUrl": "https://elbadrgroupeg.store/acer-memory-ddr4-ud100-16gb?path=18",
-      "imageUrl": "https://elbadrgroupeg.store/image/cache/catalog/Acer/dJ4bHMIkZ1NlGFhL3WuZb4Krfm-250x250.png",
+      "imageUrl": "https://elbadrgroupeg.store/image/cache/catalog/Acer/dJ4bHMIkZ1NlGFhL3WuZb4Krfm-250x250.png.webp",
       "specs": {
         "template": "opencart",
         "pageCategory": "ram"
@@ -6297,7 +6297,7 @@
       "originalPriceEgp": null,
       "stockStatus": "in_stock",
       "productUrl": "https://elbadrgroupeg.store/acer-16gb-ddr4-3200-cl22-sodimm-laptop-ram-bl-9bwwa-213?path=18",
-      "imageUrl": "https://elbadrgroupeg.store/image/cache/catalog/Acer/7NiuP2KuaVKVQRT0cbjLABiShI-250x250.png",
+      "imageUrl": "https://elbadrgroupeg.store/image/cache/catalog/Acer/7NiuP2KuaVKVQRT0cbjLABiShI-250x250.png.webp",
       "specs": {
         "template": "opencart",
         "pageCategory": "ram"
@@ -6313,7 +6313,7 @@
       "originalPriceEgp": null,
       "stockStatus": "in_stock",
       "productUrl": "https://elbadrgroupeg.store/acer-sd200-32gb-ddr5-5600-cl46-sodimm-laptop-ram?path=18",
-      "imageUrl": "https://elbadrgroupeg.store/image/cache/catalog/Acer/IrI8vbUhuhTyF185ijYHFQFI3w-250x250.png",
+      "imageUrl": "https://elbadrgroupeg.store/image/cache/catalog/Acer/IrI8vbUhuhTyF185ijYHFQFI3w-250x250.png.webp",
       "specs": {
         "template": "opencart",
         "pageCategory": "ram"
@@ -6329,7 +6329,7 @@
       "originalPriceEgp": null,
       "stockStatus": "in_stock",
       "productUrl": "https://elbadrgroupeg.store/acer-ud200-ddr5-16gb-4800mhz-udimm-desktop-ram?path=18",
-      "imageUrl": "https://elbadrgroupeg.store/image/cache/catalog/products_2026/ABopeHD82uNZfKwowHUIPWpclM-250x250.png",
+      "imageUrl": "https://elbadrgroupeg.store/image/cache/catalog/products_2026/ABopeHD82uNZfKwowHUIPWpclM-250x250.png.webp",
       "specs": {
         "template": "opencart",
         "pageCategory": "ram"
@@ -6345,7 +6345,7 @@
       "originalPriceEgp": 12500,
       "stockStatus": "in_stock",
       "productUrl": "https://elbadrgroupeg.store/adata-16gb-ddr5-5600-mt-s-cl46-u-dimm-desktop-memory-bare-pcb?path=18",
-      "imageUrl": "https://elbadrgroupeg.store/image/cache/catalog/ADATA/zAHfl9jUklt5GxPNg2UVz49q9nSkU2EUuLLb3IvgYN-250x250.png",
+      "imageUrl": "https://elbadrgroupeg.store/image/cache/catalog/ADATA/zAHfl9jUklt5GxPNg2UVz49q9nSkU2EUuLLb3IvgYN-250x250.png.webp",
       "specs": {
         "template": "opencart",
         "pageCategory": "ram"
@@ -6361,7 +6361,7 @@
       "originalPriceEgp": null,
       "stockStatus": "in_stock",
       "productUrl": "https://elbadrgroupeg.store/adata-ad5u560064g-s-64gb-ddr5-5600mhz-cl46-udimm-desktop-memory?path=18",
-      "imageUrl": "https://elbadrgroupeg.store/image/cache/catalog/ADATA/Yi0sIC6pgbSkM9ySKdEgNXqUuO-250x250.png",
+      "imageUrl": "https://elbadrgroupeg.store/image/cache/catalog/ADATA/Yi0sIC6pgbSkM9ySKdEgNXqUuO-250x250.png.webp",
       "specs": {
         "template": "opencart",
         "pageCategory": "ram"
@@ -6377,7 +6377,7 @@
       "originalPriceEgp": null,
       "stockStatus": "out_of_stock",
       "productUrl": "https://elbadrgroupeg.store/adata-premier-32gb-ddr4-2666mhz-non-ecc-unbuffered-cl19-udimm-1-2-v-memory-module?path=18",
-      "imageUrl": "https://elbadrgroupeg.store/image/cache/catalog/ADATA/Qx6wbTB6dPNrXTbUxBeNJ9WeLMwrFGODKrGRkJpW98icPM4sdhtxQEfkPYEIE-250x250.png",
+      "imageUrl": "https://elbadrgroupeg.store/image/cache/catalog/ADATA/Qx6wbTB6dPNrXTbUxBeNJ9WeLMwrFGODKrGRkJpW98icPM4sdhtxQEfkPYEIE-250x250.png.webp",
       "specs": {
         "template": "opencart",
         "pageCategory": "ram"
@@ -6393,7 +6393,7 @@
       "originalPriceEgp": null,
       "stockStatus": "out_of_stock",
       "productUrl": "https://elbadrgroupeg.store/addlink-16gb-ddr5-5600mhz-cl46-desktop-memory?path=18",
-      "imageUrl": "https://elbadrgroupeg.store/image/cache/catalog/addlink/0483or0sucx0gIr25XX4GlK9GrefrySvF19YCwfa34-250x250.png",
+      "imageUrl": "https://elbadrgroupeg.store/image/cache/catalog/addlink/0483or0sucx0gIr25XX4GlK9GrefrySvF19YCwfa34-250x250.png.webp",
       "specs": {
         "template": "opencart",
         "pageCategory": "ram"
@@ -6409,7 +6409,7 @@
       "originalPriceEgp": null,
       "stockStatus": "out_of_stock",
       "productUrl": "https://elbadrgroupeg.store/aorus-rgb-memory-ddr4-16gb-2x8gb-3333mhz?path=18",
-      "imageUrl": "https://elbadrgroupeg.store/image/cache/catalog/Gigabyte/pO9jbxwZfLfshCRKCTKzj63lO46-250x250.png",
+      "imageUrl": "https://elbadrgroupeg.store/image/cache/catalog/Gigabyte/pO9jbxwZfLfshCRKCTKzj63lO46-250x250.png.webp",
       "specs": {
         "template": "opencart",
         "pageCategory": "ram"
@@ -6425,7 +6425,7 @@
       "originalPriceEgp": null,
       "stockStatus": "in_stock",
       "productUrl": "https://elbadrgroupeg.store/apacer-au-8gb-ddr4-3200-cl22-desktop-memory-au08ggb32csybgh?path=18",
-      "imageUrl": "https://elbadrgroupeg.store/image/cache/catalog/Apacer/apacer-au08ggb32csybgh-ddr4-3200-8gb-udimm-front-250x250.jpg",
+      "imageUrl": "https://elbadrgroupeg.store/image/cache/catalog/Apacer/apacer-au08ggb32csybgh-ddr4-3200-8gb-udimm-front-250x250.jpg.webp",
       "specs": {
         "template": "opencart",
         "pageCategory": "ram"
@@ -6441,7 +6441,7 @@
       "originalPriceEgp": 5000,
       "stockStatus": "out_of_stock",
       "productUrl": "https://elbadrgroupeg.store/corsair-vengeance-16gb-(1x16gb)-ddr5-dram-5200mhz-c40-memory-kit-black?path=18",
-      "imageUrl": "https://elbadrgroupeg.store/image/cache/catalog/Corsair/OFCFWcWn4wmnPa3rHlZbaNjWJR-250x250.png",
+      "imageUrl": "https://elbadrgroupeg.store/image/cache/catalog/Corsair/OFCFWcWn4wmnPa3rHlZbaNjWJR-250x250.png.webp",
       "specs": {
         "template": "opencart",
         "pageCategory": "ram"
@@ -6457,7 +6457,7 @@
       "originalPriceEgp": null,
       "stockStatus": "out_of_stock",
       "productUrl": "https://elbadrgroupeg.store/corsair-16gb-(2x8gb)-vengeance-ddr5-ram-5200mhz-cl40-intel-xmp-icue-compatible-computer-memory-black-(cmk16gx5m2b5200c40)?path=18",
-      "imageUrl": "https://elbadrgroupeg.store/image/cache/catalog/Corsair/EDEWEu6pMVPoF58dtvLXBrsw2xCM5bNz8ZLL7ZwyEjl-250x250.png",
+      "imageUrl": "https://elbadrgroupeg.store/image/cache/catalog/Corsair/EDEWEu6pMVPoF58dtvLXBrsw2xCM5bNz8ZLL7ZwyEjl-250x250.png.webp",
       "specs": {
         "template": "opencart",
         "pageCategory": "ram"
@@ -6473,7 +6473,7 @@
       "originalPriceEgp": null,
       "stockStatus": "in_stock",
       "productUrl": "https://elbadrgroupeg.store/corsair-dominator-platinum-rgb-64gb-(2x32gb)-ddr5-dram-5600mt-s-cl40-memory-kit-black?path=18",
-      "imageUrl": "https://elbadrgroupeg.store/image/cache/catalog/Corsair/uJhZdSF6h4dBu8cDal5IgTOTqK-250x250.png",
+      "imageUrl": "https://elbadrgroupeg.store/image/cache/catalog/Corsair/uJhZdSF6h4dBu8cDal5IgTOTqK-250x250.png.webp",
       "specs": {
         "template": "opencart",
         "pageCategory": "ram"
@@ -6489,7 +6489,7 @@
       "originalPriceEgp": null,
       "stockStatus": "out_of_stock",
       "productUrl": "https://elbadrgroupeg.store/corsair-dominator-platinum-rgb-32gb-2x16gb-ddr5-dram-5200mhz-c40-memory-kit-%E2%80%94-black?path=18",
-      "imageUrl": "https://elbadrgroupeg.store/image/cache/catalog/Corsair/DBxelrGSF0okCqRSJVvGGd336OVOTPtp-250x250.png",
+      "imageUrl": "https://elbadrgroupeg.store/image/cache/catalog/Corsair/DBxelrGSF0okCqRSJVvGGd336OVOTPtp-250x250.png.webp",
       "specs": {
         "template": "opencart",
         "pageCategory": "ram"
@@ -6505,7 +6505,7 @@
       "originalPriceEgp": null,
       "stockStatus": "in_stock",
       "productUrl": "https://elbadrgroupeg.store/corsair-dominator-platinum-rgb-64gb-ddr5-6400mhz-cl32-black?path=18",
-      "imageUrl": "https://elbadrgroupeg.store/image/cache/catalog/Corsair/1zxKfirzFMSLe1DPyJNLpCtICm-250x250.png",
+      "imageUrl": "https://elbadrgroupeg.store/image/cache/catalog/Corsair/1zxKfirzFMSLe1DPyJNLpCtICm-250x250.png.webp",
       "specs": {
         "template": "opencart",
         "pageCategory": "ram"
@@ -6521,7 +6521,7 @@
       "originalPriceEgp": null,
       "stockStatus": "in_stock",
       "productUrl": "https://elbadrgroupeg.store/corsair-dominator-platinum-rgb-64gb-ddr5-6600mhz-cl32-black?path=18",
-      "imageUrl": "https://elbadrgroupeg.store/image/cache/catalog/Corsair/9NivbcPYp8vioErJ2wHf43RP92-250x250.png",
+      "imageUrl": "https://elbadrgroupeg.store/image/cache/catalog/Corsair/9NivbcPYp8vioErJ2wHf43RP92-250x250.png.webp",
       "specs": {
         "template": "opencart",
         "pageCategory": "ram"
@@ -6537,7 +6537,7 @@
       "originalPriceEgp": null,
       "stockStatus": "in_stock",
       "productUrl": "https://elbadrgroupeg.store/corsair-dominator-platinum-rgb-64gb-2x32gb-ddr5-dram-5200mhz-c40-memory-kit-%E2%80%94-black?path=18",
-      "imageUrl": "https://elbadrgroupeg.store/image/cache/catalog/Corsair/VbMNKCsXIYVgHTWWjMMZFxXtZcePh9PyC2DQ-250x250.jpg",
+      "imageUrl": "https://elbadrgroupeg.store/image/cache/catalog/Corsair/VbMNKCsXIYVgHTWWjMMZFxXtZcePh9PyC2DQ-250x250.jpg.webp",
       "specs": {
         "template": "opencart",
         "pageCategory": "ram"
@@ -6553,7 +6553,7 @@
       "originalPriceEgp": null,
       "stockStatus": "in_stock",
       "productUrl": "https://elbadrgroupeg.store/corsair-dominator-titanium-rgb-64gb-ddr5-6400mhz-cl32-white?path=18",
-      "imageUrl": "https://elbadrgroupeg.store/image/cache/catalog/Corsair/1CV8WrMRRyHCFfKWdlslkKbUJ6-250x250.png",
+      "imageUrl": "https://elbadrgroupeg.store/image/cache/catalog/Corsair/1CV8WrMRRyHCFfKWdlslkKbUJ6-250x250.png.webp",
       "specs": {
         "template": "opencart",
         "pageCategory": "ram"
@@ -6569,7 +6569,7 @@
       "originalPriceEgp": null,
       "stockStatus": "in_stock",
       "productUrl": "https://elbadrgroupeg.store/corsair-dominator-titanium-rgb-96gb-ddr5-7000mhz-cl40-black?path=18",
-      "imageUrl": "https://elbadrgroupeg.store/image/cache/catalog/Corsair/rl5WtJZfBe1bWmayn7Mtdvlfaa-250x250.png",
+      "imageUrl": "https://elbadrgroupeg.store/image/cache/catalog/Corsair/rl5WtJZfBe1bWmayn7Mtdvlfaa-250x250.png.webp",
       "specs": {
         "template": "opencart",
         "pageCategory": "ram"
@@ -6585,7 +6585,7 @@
       "originalPriceEgp": null,
       "stockStatus": "in_stock",
       "productUrl": "https://elbadrgroupeg.store/cmp96gx5m2b6600c32?path=18",
-      "imageUrl": "https://elbadrgroupeg.store/image/cache/catalog/Corsair/2ZCwJLbwS5BTGugPOReISSphW2-250x250.png",
+      "imageUrl": "https://elbadrgroupeg.store/image/cache/catalog/Corsair/2ZCwJLbwS5BTGugPOReISSphW2-250x250.png.webp",
       "specs": {
         "template": "opencart",
         "pageCategory": "ram"
@@ -6601,7 +6601,7 @@
       "originalPriceEgp": null,
       "stockStatus": "in_stock",
       "productUrl": "https://elbadrgroupeg.store/cmp96gx5m2b6600c32w?path=18",
-      "imageUrl": "https://elbadrgroupeg.store/image/cache/catalog/Corsair/YuGaOcSv0O2Xivea5GDNKQl1hT-250x250.png",
+      "imageUrl": "https://elbadrgroupeg.store/image/cache/catalog/Corsair/YuGaOcSv0O2Xivea5GDNKQl1hT-250x250.png.webp",
       "specs": {
         "template": "opencart",
         "pageCategory": "ram"
@@ -6617,7 +6617,7 @@
       "originalPriceEgp": null,
       "stockStatus": "in_stock",
       "productUrl": "https://elbadrgroupeg.store/corsair-vengeance-32gb-ddr5-6000mhz-cl36-low-profile-non-rgb?path=18",
-      "imageUrl": "https://elbadrgroupeg.store/image/cache/catalog/Corsair/WAtJxH1JvltgDLPad4bRhcncNB-250x250.png",
+      "imageUrl": "https://elbadrgroupeg.store/image/cache/catalog/Corsair/WAtJxH1JvltgDLPad4bRhcncNB-250x250.png.webp",
       "specs": {
         "template": "opencart",
         "pageCategory": "ram"
@@ -6633,7 +6633,7 @@
       "originalPriceEgp": null,
       "stockStatus": "in_stock",
       "productUrl": "https://elbadrgroupeg.store/corsair-vengeance-64gb-ddr5-6400mhz-cl32-low-profile-kit?path=18",
-      "imageUrl": "https://elbadrgroupeg.store/image/cache/catalog/Corsair/2cJS5ZDFs96YrHq6ypualSrqFD-250x250.png",
+      "imageUrl": "https://elbadrgroupeg.store/image/cache/catalog/Corsair/2cJS5ZDFs96YrHq6ypualSrqFD-250x250.png.webp",
       "specs": {
         "template": "opencart",
         "pageCategory": "ram"
@@ -6649,7 +6649,7 @@
       "originalPriceEgp": null,
       "stockStatus": "in_stock",
       "productUrl": "https://elbadrgroupeg.store/corsair-vengeance-96gb-ddr5-5600mhz-cl40-non-rgb-kit?path=18",
-      "imageUrl": "https://elbadrgroupeg.store/image/cache/catalog/Corsair/xrM2oyJWXKblFVjERCVlQzY1w0-250x250.png",
+      "imageUrl": "https://elbadrgroupeg.store/image/cache/catalog/Corsair/xrM2oyJWXKblFVjERCVlQzY1w0-250x250.png.webp",
       "specs": {
         "template": "opencart",
         "pageCategory": "ram"
@@ -6665,7 +6665,7 @@
       "originalPriceEgp": null,
       "stockStatus": "in_stock",
       "productUrl": "https://elbadrgroupeg.store/cmk96gx5m2b5600c40?path=18",
-      "imageUrl": "https://elbadrgroupeg.store/image/cache/catalog/Corsair/49nLDT3SAf6EG4zPS4HBO89CLj-250x250.png",
+      "imageUrl": "https://elbadrgroupeg.store/image/cache/catalog/Corsair/49nLDT3SAf6EG4zPS4HBO89CLj-250x250.png.webp",
       "specs": {
         "template": "opencart",
         "pageCategory": "ram"
@@ -6679,9 +6679,9 @@
       "priceEgp": 36000,
       "priceIsPlaceholder": false,
       "originalPriceEgp": null,
-      "stockStatus": "in_stock",
+      "stockStatus": "out_of_stock",
       "productUrl": "https://elbadrgroupeg.store/corsair-vengeance-ddr5-6000-48gb-cl36?path=18",
-      "imageUrl": "https://elbadrgroupeg.store/image/cache/catalog/G.Skill/Kdf4kfsrj0XIHisRR9jvsx7YUg-250x250.png",
+      "imageUrl": "https://elbadrgroupeg.store/image/cache/catalog/G.Skill/Kdf4kfsrj0XIHisRR9jvsx7YUg-250x250.png.webp",
       "specs": {
         "template": "opencart",
         "pageCategory": "ram"
@@ -6697,7 +6697,7 @@
       "originalPriceEgp": null,
       "stockStatus": "in_stock",
       "productUrl": "https://elbadrgroupeg.store/corsair-vengeance-lpx-16gb-1-x-16gb-ddr4-dram-3200mhz-c16-memory-kit-black?path=18",
-      "imageUrl": "https://elbadrgroupeg.store/image/cache/catalog/Corsair/lnsJW53iQTUOoj5uAPrtVDZukwNo4oSMI0r80-250x250.png",
+      "imageUrl": "https://elbadrgroupeg.store/image/cache/catalog/Corsair/lnsJW53iQTUOoj5uAPrtVDZukwNo4oSMI0r80-250x250.png.webp",
       "specs": {
         "template": "opencart",
         "pageCategory": "ram"
@@ -6713,7 +6713,7 @@
       "originalPriceEgp": null,
       "stockStatus": "in_stock",
       "productUrl": "https://elbadrgroupeg.store/corsair-vengeance-lpx-32gb-2-x-16gb-ddr4-3200mhz-c16-memory-kit-black?path=18",
-      "imageUrl": "https://elbadrgroupeg.store/image/cache/catalog/Corsair/r9zkQMRvrozS7hDVxyzLxU4dD9c5R3-250x250.png",
+      "imageUrl": "https://elbadrgroupeg.store/image/cache/catalog/Corsair/r9zkQMRvrozS7hDVxyzLxU4dD9c5R3-250x250.png.webp",
       "specs": {
         "template": "opencart",
         "pageCategory": "ram"
@@ -6729,7 +6729,7 @@
       "originalPriceEgp": null,
       "stockStatus": "out_of_stock",
       "productUrl": "https://elbadrgroupeg.store/corsair-vengeance-pro-sl-16gb-rgb-2x8gb-ddr4-dram-3600mhz-c18-memory-kit-%E2%80%94-black?path=18",
-      "imageUrl": "https://elbadrgroupeg.store/image/cache/catalog/Corsair/VGXE78POA3UxdyMvm7Ly81MXPyg7moDupixSK1oLjZFJLX8rsAQDYzTAraPaAeDRUwgUWSxnSlaXrIUZOR-250x250.png",
+      "imageUrl": "https://elbadrgroupeg.store/image/cache/catalog/Corsair/VGXE78POA3UxdyMvm7Ly81MXPyg7moDupixSK1oLjZFJLX8rsAQDYzTAraPaAeDRUwgUWSxnSlaXrIUZOR-250x250.png.webp",
       "specs": {
         "template": "opencart",
         "pageCategory": "ram"
@@ -6745,7 +6745,7 @@
       "originalPriceEgp": null,
       "stockStatus": "in_stock",
       "productUrl": "https://elbadrgroupeg.store/corsair-vengeance-rgb-128gb-ddr5-5600mhz-cl40-kit-4x32gb?path=18",
-      "imageUrl": "https://elbadrgroupeg.store/image/cache/catalog/Corsair/MbT3Wj7gLIAR6M9rD2ofHGw1qH-250x250.png",
+      "imageUrl": "https://elbadrgroupeg.store/image/cache/catalog/Corsair/MbT3Wj7gLIAR6M9rD2ofHGw1qH-250x250.png.webp",
       "specs": {
         "template": "opencart",
         "pageCategory": "ram"
@@ -6761,7 +6761,7 @@
       "originalPriceEgp": null,
       "stockStatus": "in_stock",
       "productUrl": "https://elbadrgroupeg.store/corsair-vengeance-rgb-32gb-ddr5-5600mhz-cl36-gray-kit?path=18",
-      "imageUrl": "https://elbadrgroupeg.store/image/cache/catalog/Corsair/iKd1XtAl0n64gPJQJ4mncCdIif-250x250.png",
+      "imageUrl": "https://elbadrgroupeg.store/image/cache/catalog/Corsair/iKd1XtAl0n64gPJQJ4mncCdIif-250x250.png.webp",
       "specs": {
         "template": "opencart",
         "pageCategory": "ram"
@@ -6777,7 +6777,7 @@
       "originalPriceEgp": null,
       "stockStatus": "in_stock",
       "productUrl": "https://elbadrgroupeg.store/corsair-vengeance-rgb-32gb-ddr5-6000mhz-cl36-black-kit?path=18",
-      "imageUrl": "https://elbadrgroupeg.store/image/cache/catalog/Corsair/H7NmT44sZ1D7IiNAGWiRxv7UKt-250x250.png",
+      "imageUrl": "https://elbadrgroupeg.store/image/cache/catalog/Corsair/H7NmT44sZ1D7IiNAGWiRxv7UKt-250x250.png.webp",
       "specs": {
         "template": "opencart",
         "pageCategory": "ram"
@@ -6793,7 +6793,7 @@
       "originalPriceEgp": null,
       "stockStatus": "in_stock",
       "productUrl": "https://elbadrgroupeg.store/corsair-vengeance-rgb-32gb-ddr5-6000mhz-cl36-white-kit?path=18",
-      "imageUrl": "https://elbadrgroupeg.store/image/cache/catalog/Corsair/mb38FXDFyqlwaCpG2ih9YZy3Bj-250x250.png",
+      "imageUrl": "https://elbadrgroupeg.store/image/cache/catalog/Corsair/mb38FXDFyqlwaCpG2ih9YZy3Bj-250x250.png.webp",
       "specs": {
         "template": "opencart",
         "pageCategory": "ram"
@@ -6809,7 +6809,7 @@
       "originalPriceEgp": null,
       "stockStatus": "in_stock",
       "productUrl": "https://elbadrgroupeg.store/corsair-vengeance-rgb-32gb-ddr5-6400mhz-cl38-black-kit?path=18",
-      "imageUrl": "https://elbadrgroupeg.store/image/cache/catalog/Corsair/7HrWIYbNCcFWyAl8veoJHmuUbr-250x250.png",
+      "imageUrl": "https://elbadrgroupeg.store/image/cache/catalog/Corsair/7HrWIYbNCcFWyAl8veoJHmuUbr-250x250.png.webp",
       "specs": {
         "template": "opencart",
         "pageCategory": "ram"
@@ -6825,7 +6825,7 @@
       "originalPriceEgp": null,
       "stockStatus": "in_stock",
       "productUrl": "https://elbadrgroupeg.store/corsair-vengeance-rgb-96gb-ddr5-5600mhz-cl40-black-kit?path=18",
-      "imageUrl": "https://elbadrgroupeg.store/image/cache/catalog/Corsair/9ceqqMtABB1lpjKG0X2gkAq2Qr-250x250.png",
+      "imageUrl": "https://elbadrgroupeg.store/image/cache/catalog/Corsair/9ceqqMtABB1lpjKG0X2gkAq2Qr-250x250.png.webp",
       "specs": {
         "template": "opencart",
         "pageCategory": "ram"
@@ -6841,7 +6841,7 @@
       "originalPriceEgp": null,
       "stockStatus": "in_stock",
       "productUrl": "https://elbadrgroupeg.store/corsair-vengeance-rgb-ddr5-6000-48gb-cl36?path=18",
-      "imageUrl": "https://elbadrgroupeg.store/image/cache/catalog/Corsair/pChXh5g7S4vgdWhRoEFCQrQLPy-250x250.png",
+      "imageUrl": "https://elbadrgroupeg.store/image/cache/catalog/Corsair/pChXh5g7S4vgdWhRoEFCQrQLPy-250x250.png.webp",
       "specs": {
         "template": "opencart",
         "pageCategory": "ram"
@@ -6854,10 +6854,10 @@
       "category": "ram",
       "priceEgp": 2750,
       "priceIsPlaceholder": false,
-      "originalPriceEgp": 1750,
+      "originalPriceEgp": 3650,
       "stockStatus": "out_of_stock",
       "productUrl": "https://elbadrgroupeg.store/corsair-vengeance-rgb-pro-16gb-2-x-8gb-ddr4-3600-desktop-memory?path=18",
-      "imageUrl": "https://elbadrgroupeg.store/image/cache/catalog/20-236-415-Z01-250x250w.jpg",
+      "imageUrl": "https://elbadrgroupeg.store/image/cache/catalog/20-236-415-Z01-250x250w.jpg.webp",
       "specs": {
         "template": "opencart",
         "pageCategory": "ram"
@@ -6873,7 +6873,7 @@
       "originalPriceEgp": null,
       "stockStatus": "out_of_stock",
       "productUrl": "https://elbadrgroupeg.store/corsair-vengeance-rgb-pro-8gb-1x8gb-ddr4-3600mhz-c18-led-desktop-memory-black?path=18",
-      "imageUrl": "https://elbadrgroupeg.store/image/cache/catalog/Corsair/8QtiYafyLDlD0UPCcbAjNDFLJXWIpXlkIC7nxIInEEOTYbRjQXtf7cFAHrzdYBC8ZdWSfqSm-250x250.png",
+      "imageUrl": "https://elbadrgroupeg.store/image/cache/catalog/Corsair/8QtiYafyLDlD0UPCcbAjNDFLJXWIpXlkIC7nxIInEEOTYbRjQXtf7cFAHrzdYBC8ZdWSfqSm-250x250.png.webp",
       "specs": {
         "template": "opencart",
         "pageCategory": "ram"
@@ -6889,7 +6889,7 @@
       "originalPriceEgp": null,
       "stockStatus": "out_of_stock",
       "productUrl": "https://elbadrgroupeg.store/crucial-ballistix-16gb-2-x-8gb-288-pin-ddr4-sdram-ddr4-3600-pc4-28800-intel-xmp-2-0-desktop-memory-model-bl2k8g36c16u4w?path=18",
-      "imageUrl": "https://elbadrgroupeg.store/image/cache/catalog/Crucial/u2MbmXqnhzbVm2xMirwpTfgl0YXnO2roCay7Opw-250x250w.jpg",
+      "imageUrl": "https://elbadrgroupeg.store/image/cache/catalog/Crucial/u2MbmXqnhzbVm2xMirwpTfgl0YXnO2roCay7Opw-250x250w.jpg.webp",
       "specs": {
         "template": "opencart",
         "pageCategory": "ram"
@@ -6905,7 +6905,7 @@
       "originalPriceEgp": null,
       "stockStatus": "out_of_stock",
       "productUrl": "https://elbadrgroupeg.store/crucial-ballistix-16gb-kit-2-x-8gb-ddr4-3600-desktop-gaming-memory-red-bl2k8g36c16u4r?path=18",
-      "imageUrl": "https://elbadrgroupeg.store/image/cache/catalog/Crucial/IMxITIXaU0KmxA5uv9El5xx0f2MJvOglYkb0Jv-250x250w.jpg",
+      "imageUrl": "https://elbadrgroupeg.store/image/cache/catalog/Crucial/IMxITIXaU0KmxA5uv9El5xx0f2MJvOglYkb0Jv-250x250w.jpg.webp",
       "specs": {
         "template": "opencart",
         "pageCategory": "ram"
@@ -6921,7 +6921,7 @@
       "originalPriceEgp": null,
       "stockStatus": "in_stock",
       "productUrl": "https://elbadrgroupeg.store/crucial-pro-overclocking-32gb-ddr5-6400mhz-cl32-ram-kit?path=18",
-      "imageUrl": "https://elbadrgroupeg.store/image/cache/catalog/Crucial/6NrYDGwmIbP57fCmzAUkeCIurP-250x250.png",
+      "imageUrl": "https://elbadrgroupeg.store/image/cache/catalog/Crucial/6NrYDGwmIbP57fCmzAUkeCIurP-250x250.png.webp",
       "specs": {
         "template": "opencart",
         "pageCategory": "ram"
@@ -6937,7 +6937,7 @@
       "originalPriceEgp": null,
       "stockStatus": "out_of_stock",
       "productUrl": "https://elbadrgroupeg.store/gskill-aegis-ddr4-3200-8gb-cl16-gaming-memory?path=18",
-      "imageUrl": "https://elbadrgroupeg.store/image/cache/catalog/20-232-888-V01-250x250w.jpg",
+      "imageUrl": "https://elbadrgroupeg.store/image/cache/catalog/20-232-888-V01-250x250w.jpg.webp",
       "specs": {
         "template": "opencart",
         "pageCategory": "ram"
@@ -6953,7 +6953,7 @@
       "originalPriceEgp": null,
       "stockStatus": "in_stock",
       "productUrl": "https://elbadrgroupeg.store/gskill-ripjaws-s5-32gb-ddr5-6000-cl36-1x32gb-ram?path=18",
-      "imageUrl": "https://elbadrgroupeg.store/image/cache/catalog/G.Skill/joLX3eytjtMo0fhNEEFm5EjhwNP3I2l1wc4nBfIiQG-250x250.png",
+      "imageUrl": "https://elbadrgroupeg.store/image/cache/catalog/G.Skill/joLX3eytjtMo0fhNEEFm5EjhwNP3I2l1wc4nBfIiQG-250x250.png.webp",
       "specs": {
         "template": "opencart",
         "pageCategory": "ram"
@@ -6969,7 +6969,7 @@
       "originalPriceEgp": null,
       "stockStatus": "in_stock",
       "productUrl": "https://elbadrgroupeg.store/gskill-ripjaws-s5-64gb-2x32gb-ddr5-6000-cl36-desktop-ram?path=18",
-      "imageUrl": "https://elbadrgroupeg.store/image/cache/catalog/G.Skill/PeaQGuOyBz69rtv9uABsUlRfGt-250x250.png",
+      "imageUrl": "https://elbadrgroupeg.store/image/cache/catalog/G.Skill/PeaQGuOyBz69rtv9uABsUlRfGt-250x250.png.webp",
       "specs": {
         "template": "opencart",
         "pageCategory": "ram"
@@ -6985,7 +6985,7 @@
       "originalPriceEgp": null,
       "stockStatus": "in_stock",
       "productUrl": "https://elbadrgroupeg.store/gskill-ripjaws-v-ddr4-3200-16gb-cl16?path=18",
-      "imageUrl": "https://elbadrgroupeg.store/image/cache/catalog/G.Skill/QW1gOfB1C0Y3LnicFj4fX5Jx0U-250x250.png",
+      "imageUrl": "https://elbadrgroupeg.store/image/cache/catalog/G.Skill/QW1gOfB1C0Y3LnicFj4fX5Jx0U-250x250.png.webp",
       "specs": {
         "template": "opencart",
         "pageCategory": "ram"
@@ -7001,7 +7001,7 @@
       "originalPriceEgp": null,
       "stockStatus": "out_of_stock",
       "productUrl": "https://elbadrgroupeg.store/g-skill-trident-z-neo-for-amd-ryzen-series-32gb-2-x-16gb-288-pin-rgb-ddr4-sdram-ddr4-3600-pc4-28800-desktop-memory-model-f4-3600c16d-32gtznc?path=18",
-      "imageUrl": "https://elbadrgroupeg.store/image/cache/catalog/G.Skill/Jp34I2L9tHUqLlCH1isCE5u6lB5F20GX3eqETsk-250x250w.jpg",
+      "imageUrl": "https://elbadrgroupeg.store/image/cache/catalog/G.Skill/Jp34I2L9tHUqLlCH1isCE5u6lB5F20GX3eqETsk-250x250w.jpg.webp",
       "specs": {
         "template": "opencart",
         "pageCategory": "ram"
@@ -7017,7 +7017,7 @@
       "originalPriceEgp": null,
       "stockStatus": "out_of_stock",
       "productUrl": "https://elbadrgroupeg.store/g-skill-trident-z-neo-series-16gb-2-x-8gb-rgb-ddr4-3600-desktop-memory-model-f4-3600c16d-16gtzn?path=18",
-      "imageUrl": "https://elbadrgroupeg.store/image/cache/catalog/20-232-848-V01-250x250w.jpg",
+      "imageUrl": "https://elbadrgroupeg.store/image/cache/catalog/20-232-848-V01-250x250w.jpg.webp",
       "specs": {
         "template": "opencart",
         "pageCategory": "ram"
@@ -7033,7 +7033,7 @@
       "originalPriceEgp": null,
       "stockStatus": "out_of_stock",
       "productUrl": "https://elbadrgroupeg.store/g.skill-trident-z5-neo-rgb-96gb-(2x48gb)-ddr5-6000-cl30?path=18",
-      "imageUrl": "https://elbadrgroupeg.store/image/cache/catalog/G.Skill/x1XVhpxZbnqm6yWrxVUEqzHC5Y-250x250.png",
+      "imageUrl": "https://elbadrgroupeg.store/image/cache/catalog/G.Skill/x1XVhpxZbnqm6yWrxVUEqzHC5Y-250x250.png.webp",
       "specs": {
         "template": "opencart",
         "pageCategory": "ram"
@@ -7049,7 +7049,7 @@
       "originalPriceEgp": null,
       "stockStatus": "in_stock",
       "productUrl": "https://elbadrgroupeg.store/g.skill-trident-z5-royal-48gb-(2x24gb)-ddr5-8000-cl40?path=18",
-      "imageUrl": "https://elbadrgroupeg.store/image/cache/catalog/G.Skill/ZyfEIN8Rxva4NNPk6gN691anS1-250x250.png",
+      "imageUrl": "https://elbadrgroupeg.store/image/cache/catalog/G.Skill/ZyfEIN8Rxva4NNPk6gN691anS1-250x250.png.webp",
       "specs": {
         "template": "opencart",
         "pageCategory": "ram"
@@ -7065,7 +7065,7 @@
       "originalPriceEgp": null,
       "stockStatus": "in_stock",
       "productUrl": "https://elbadrgroupeg.store/g.skill-trident-z5-royal-48gb-(2x24gb)-ddr5-8400-cl40?path=18",
-      "imageUrl": "https://elbadrgroupeg.store/image/cache/catalog/G.Skill/vZxQa0oZmnXfbVRtX1euku0Mh2-250x250.png",
+      "imageUrl": "https://elbadrgroupeg.store/image/cache/catalog/G.Skill/vZxQa0oZmnXfbVRtX1euku0Mh2-250x250.png.webp",
       "specs": {
         "template": "opencart",
         "pageCategory": "ram"
@@ -7081,7 +7081,7 @@
       "originalPriceEgp": null,
       "stockStatus": "in_stock",
       "productUrl": "https://elbadrgroupeg.store/g.skill-trident-z5-royal-rgb-48gb-(2x24gb)-ddr5-7200-cl36?path=18",
-      "imageUrl": "https://elbadrgroupeg.store/image/cache/catalog/G.Skill/hHHeDS3LqQz3ailJIOhwisfxGa-250x250.png",
+      "imageUrl": "https://elbadrgroupeg.store/image/cache/catalog/G.Skill/hHHeDS3LqQz3ailJIOhwisfxGa-250x250.png.webp",
       "specs": {
         "template": "opencart",
         "pageCategory": "ram"
@@ -7094,10 +7094,10 @@
       "category": "ram",
       "priceEgp": 1800,
       "priceIsPlaceholder": false,
-      "originalPriceEgp": 1750,
+      "originalPriceEgp": 3650,
       "stockStatus": "out_of_stock",
       "productUrl": "https://elbadrgroupeg.store/gigabyte-16gb-2-x-8gb-288-pin-ddr4-sdram-ddr4-2666-pc4-21300-desktop-memory-model-gp-gr26c16s8k2hu416?path=18",
-      "imageUrl": "https://elbadrgroupeg.store/image/cache/catalog/2018091815022986_big-250x250w.png",
+      "imageUrl": "https://elbadrgroupeg.store/image/cache/catalog/2018091815022986_big-250x250w.png.webp",
       "specs": {
         "template": "opencart",
         "pageCategory": "ram"
@@ -7113,7 +7113,7 @@
       "originalPriceEgp": null,
       "stockStatus": "out_of_stock",
       "productUrl": "https://elbadrgroupeg.store/gigabyte-aorus-rgb-memory-16gb-2x8gb-3600mhz-supports-aorus-memory-boost-and-rgb-fusion-2-0-selected-high-quality-memory-ics-newly-designed-light-pattern-100-sorted-and-tested?path=18",
-      "imageUrl": "https://elbadrgroupeg.store/image/cache/catalog/Gigabyte/THPuUwYfRjj5La6dvnoT34OXBqDhZ-250x250.png",
+      "imageUrl": "https://elbadrgroupeg.store/image/cache/catalog/Gigabyte/THPuUwYfRjj5La6dvnoT34OXBqDhZ-250x250.png.webp",
       "specs": {
         "template": "opencart",
         "pageCategory": "ram"
@@ -7129,7 +7129,7 @@
       "originalPriceEgp": 4000,
       "stockStatus": "out_of_stock",
       "productUrl": "https://elbadrgroupeg.store/gigabyte-aorus-rgb-memory-ddr4-16gb-2x8gb-3733mhz?path=18",
-      "imageUrl": "https://elbadrgroupeg.store/image/cache/catalog/Gigabyte/wjT2oS4zaAYRD7R3a60NScLbE5i-250x250.png",
+      "imageUrl": "https://elbadrgroupeg.store/image/cache/catalog/Gigabyte/wjT2oS4zaAYRD7R3a60NScLbE5i-250x250.png.webp",
       "specs": {
         "template": "opencart",
         "pageCategory": "ram"
@@ -7145,7 +7145,7 @@
       "originalPriceEgp": null,
       "stockStatus": "out_of_stock",
       "productUrl": "https://elbadrgroupeg.store/gigabyte-aorus-rgb-memory-ddr4-16gb-2x8gb-4400mhz-gp-ars16g44?path=18",
-      "imageUrl": "https://elbadrgroupeg.store/image/cache/catalog/Gigabyte/jaL9NWnzKmraib2RJgSMDTdDoXupflo6VHpAmeANqzrvA9m7-250x250w.jpg",
+      "imageUrl": "https://elbadrgroupeg.store/image/cache/catalog/Gigabyte/jaL9NWnzKmraib2RJgSMDTdDoXupflo6VHpAmeANqzrvA9m7-250x250w.jpg.webp",
       "specs": {
         "template": "opencart",
         "pageCategory": "ram"
@@ -7161,7 +7161,7 @@
       "originalPriceEgp": null,
       "stockStatus": "out_of_stock",
       "productUrl": "https://elbadrgroupeg.store/gigabyte-z790-s-ddr4?path=33",
-      "imageUrl": "https://elbadrgroupeg.store/image/cache/catalog/Gigabyte/ICRp9uWAIXv4AkBqFIkSvR3YHC-250x250.png",
+      "imageUrl": "https://elbadrgroupeg.store/image/cache/catalog/Gigabyte/ICRp9uWAIXv4AkBqFIkSvR3YHC-250x250.png.webp",
       "specs": {
         "template": "opencart",
         "pageCategory": "motherboard"
@@ -7177,7 +7177,7 @@
       "originalPriceEgp": null,
       "stockStatus": "in_stock",
       "productUrl": "https://elbadrgroupeg.store/hiksemi-hiker-16gb-ddr4-3200mhz-cl17-udimm-desktop-memory?path=18",
-      "imageUrl": "https://elbadrgroupeg.store/image/cache/catalog/HIKVISION/a3NJj6ArjtPv2J910dfGup9ZHv-250x250.png",
+      "imageUrl": "https://elbadrgroupeg.store/image/cache/catalog/HIKVISION/a3NJj6ArjtPv2J910dfGup9ZHv-250x250.png.webp",
       "specs": {
         "template": "opencart",
         "pageCategory": "ram"
@@ -7193,7 +7193,7 @@
       "originalPriceEgp": null,
       "stockStatus": "out_of_stock",
       "productUrl": "https://elbadrgroupeg.store/hyperx-fury-hx436c17fb3a-16-memory-16gb-3600mhz-ddr4-cl17-dimm-rgb?path=18",
-      "imageUrl": "https://elbadrgroupeg.store/image/cache/catalog/61nSjmpWArL._AC_SL1428_-250x250w.jpg",
+      "imageUrl": "https://elbadrgroupeg.store/image/cache/catalog/61nSjmpWArL._AC_SL1428_-250x250w.jpg.webp",
       "specs": {
         "template": "opencart",
         "pageCategory": "ram"
@@ -7209,7 +7209,7 @@
       "originalPriceEgp": null,
       "stockStatus": "in_stock",
       "productUrl": "https://elbadrgroupeg.store/kingston-96gb-ddr5-5600?path=18",
-      "imageUrl": "https://elbadrgroupeg.store/image/cache/catalog/Kingston/dV7IsTjrjIhaF56rQAqkhG3bEe7LFyQeqcQht8DhNl-250x250.png",
+      "imageUrl": "https://elbadrgroupeg.store/image/cache/catalog/Kingston/dV7IsTjrjIhaF56rQAqkhG3bEe7LFyQeqcQht8DhNl-250x250.png.webp",
       "specs": {
         "template": "opencart",
         "pageCategory": "ram"
@@ -7225,7 +7225,7 @@
       "originalPriceEgp": null,
       "stockStatus": "out_of_stock",
       "productUrl": "https://elbadrgroupeg.store/kingston-fury-beast-16gb-ddr5-5200-mhz-cl40?path=18",
-      "imageUrl": "https://elbadrgroupeg.store/image/cache/catalog/Kingston/8jtHvhxlmBGQ4VTpjpjhH02v1sNhl5UJT1fzKO8ydGbXd2jmNWB78oCQrcw2kx05YxUpj-250x250.jpg",
+      "imageUrl": "https://elbadrgroupeg.store/image/cache/catalog/Kingston/8jtHvhxlmBGQ4VTpjpjhH02v1sNhl5UJT1fzKO8ydGbXd2jmNWB78oCQrcw2kx05YxUpj-250x250.jpg.webp",
       "specs": {
         "template": "opencart",
         "pageCategory": "ram"
@@ -7241,7 +7241,7 @@
       "originalPriceEgp": null,
       "stockStatus": "out_of_stock",
       "productUrl": "https://elbadrgroupeg.store/kingston-fury-beast-16gb-ddr5-6000-cl30?path=18",
-      "imageUrl": "https://elbadrgroupeg.store/image/cache/catalog/Kingston/KYYHhUtfrDg0Pksvi8vzOcuCOc-250x250.png",
+      "imageUrl": "https://elbadrgroupeg.store/image/cache/catalog/Kingston/KYYHhUtfrDg0Pksvi8vzOcuCOc-250x250.png.webp",
       "specs": {
         "template": "opencart",
         "pageCategory": "ram"
@@ -7257,7 +7257,7 @@
       "originalPriceEgp": null,
       "stockStatus": "in_stock",
       "productUrl": "https://elbadrgroupeg.store/kingston-fury-beast-32gb-ddr4-3200mhz-cl16-rgb?path=18",
-      "imageUrl": "https://elbadrgroupeg.store/image/cache/catalog/Kingston/ISoP7jTUEULK6OMq09QJbUQpVFUUKh9w8J5FIjGBus-250x250.png",
+      "imageUrl": "https://elbadrgroupeg.store/image/cache/catalog/Kingston/ISoP7jTUEULK6OMq09QJbUQpVFUUKh9w8J5FIjGBus-250x250.png.webp",
       "specs": {
         "template": "opencart",
         "pageCategory": "ram"
@@ -7273,7 +7273,7 @@
       "originalPriceEgp": null,
       "stockStatus": "in_stock",
       "productUrl": "https://elbadrgroupeg.store/kingston-fury-beast-32gb-ddr5-6000-cl30?path=18",
-      "imageUrl": "https://elbadrgroupeg.store/image/cache/catalog/Kingston/2xA8vo5qlXHXeYarWUusDUXnXx-250x250.png",
+      "imageUrl": "https://elbadrgroupeg.store/image/cache/catalog/Kingston/2xA8vo5qlXHXeYarWUusDUXnXx-250x250.png.webp",
       "specs": {
         "template": "opencart",
         "pageCategory": "ram"
@@ -7289,7 +7289,7 @@
       "originalPriceEgp": null,
       "stockStatus": "out_of_stock",
       "productUrl": "https://elbadrgroupeg.store/kingston-fury-beast-64gb-(2x32gb)-ddr5-6000-cl30?path=18",
-      "imageUrl": "https://elbadrgroupeg.store/image/cache/catalog/Kingston/yWeQ1oXFBUbBKv4PvyBdOId2yM-250x250.png",
+      "imageUrl": "https://elbadrgroupeg.store/image/cache/catalog/Kingston/yWeQ1oXFBUbBKv4PvyBdOId2yM-250x250.png.webp",
       "specs": {
         "template": "opencart",
         "pageCategory": "ram"
@@ -7305,7 +7305,7 @@
       "originalPriceEgp": null,
       "stockStatus": "in_stock",
       "productUrl": "https://elbadrgroupeg.store/kingston-fury-beast-ddr5-6000mhz-16gb-cl30-kf560c30bba-16?path=18",
-      "imageUrl": "https://elbadrgroupeg.store/image/cache/catalog/Kingston/txhXrOm16ZSRS5yxvfd9CUEkdY-250x250.png",
+      "imageUrl": "https://elbadrgroupeg.store/image/cache/catalog/Kingston/txhXrOm16ZSRS5yxvfd9CUEkdY-250x250.png.webp",
       "specs": {
         "template": "opencart",
         "pageCategory": "ram"
@@ -7321,7 +7321,7 @@
       "originalPriceEgp": null,
       "stockStatus": "in_stock",
       "productUrl": "https://elbadrgroupeg.store/kingston-fury-beast-rgb-64gb-(2x32gb)-ddr5-6000?path=18",
-      "imageUrl": "https://elbadrgroupeg.store/image/cache/catalog/Kingston/Wtkk0HQGA4GGtb1jloyBNpikxa-250x250.png",
+      "imageUrl": "https://elbadrgroupeg.store/image/cache/catalog/Kingston/Wtkk0HQGA4GGtb1jloyBNpikxa-250x250.png.webp",
       "specs": {
         "template": "opencart",
         "pageCategory": "ram"
@@ -7337,7 +7337,7 @@
       "originalPriceEgp": null,
       "stockStatus": "in_stock",
       "productUrl": "https://elbadrgroupeg.store/kingston-fury-beast-rgb-ddr5-6000mhz-32gb-cl30-kf560c30bbeak2-32?path=18",
-      "imageUrl": "https://elbadrgroupeg.store/image/cache/catalog/Kingston/spRnPct3m0Z9Na5lb0Bpuou1Sm-250x250.png",
+      "imageUrl": "https://elbadrgroupeg.store/image/cache/catalog/Kingston/spRnPct3m0Z9Na5lb0Bpuou1Sm-250x250.png.webp",
       "specs": {
         "template": "opencart",
         "pageCategory": "ram"
@@ -7353,7 +7353,7 @@
       "originalPriceEgp": null,
       "stockStatus": "in_stock",
       "productUrl": "https://elbadrgroupeg.store/kingston-fury-impact-ddr5-5600mhz-16gb-cl40-sodimm-laptop-memory?path=18",
-      "imageUrl": "https://elbadrgroupeg.store/image/cache/catalog/Kingston/7VzPEFXCmi6CsuK6VynX8dXmU3-250x250.png",
+      "imageUrl": "https://elbadrgroupeg.store/image/cache/catalog/Kingston/7VzPEFXCmi6CsuK6VynX8dXmU3-250x250.png.webp",
       "specs": {
         "template": "opencart",
         "pageCategory": "ram"
@@ -7369,7 +7369,7 @@
       "originalPriceEgp": null,
       "stockStatus": "in_stock",
       "productUrl": "https://elbadrgroupeg.store/kingston-fury-impact-ddr5-5600mhz-32gb-sodimm-kf556s40ibk2-32?path=18",
-      "imageUrl": "https://elbadrgroupeg.store/image/cache/catalog/Kingston/yW3oXaymCmVPnDIMHv9InsS4IT-250x250.png",
+      "imageUrl": "https://elbadrgroupeg.store/image/cache/catalog/Kingston/yW3oXaymCmVPnDIMHv9InsS4IT-250x250.png.webp",
       "specs": {
         "template": "opencart",
         "pageCategory": "ram"
@@ -7385,7 +7385,7 @@
       "originalPriceEgp": null,
       "stockStatus": "in_stock",
       "productUrl": "https://elbadrgroupeg.store/kingston-fury-renegade-rgb-ddr5-48gb-1x48gb-6000mt-s-cl32-kf560c32rsa-48?path=18",
-      "imageUrl": "https://elbadrgroupeg.store/image/cache/catalog/Kingston/txMD9YLZMqjzOoD77hX0TFwHVc-250x250.png",
+      "imageUrl": "https://elbadrgroupeg.store/image/cache/catalog/Kingston/txMD9YLZMqjzOoD77hX0TFwHVc-250x250.png.webp",
       "specs": {
         "template": "opencart",
         "pageCategory": "ram"
@@ -7401,7 +7401,7 @@
       "originalPriceEgp": null,
       "stockStatus": "in_stock",
       "productUrl": "https://elbadrgroupeg.store/kingston-fury-renegade-rgb-ddr5-96gb-2x48gb-6000mt-s-cl32-1.35v-kf560c32rsak2-96?path=18",
-      "imageUrl": "https://elbadrgroupeg.store/image/cache/catalog/Kingston/MdQtdambCDleTFIsItZOOKVZfO-250x250.png",
+      "imageUrl": "https://elbadrgroupeg.store/image/cache/catalog/Kingston/MdQtdambCDleTFIsItZOOKVZfO-250x250.png.webp",
       "specs": {
         "template": "opencart",
         "pageCategory": "ram"
@@ -7417,7 +7417,7 @@
       "originalPriceEgp": 7000,
       "stockStatus": "in_stock",
       "productUrl": "https://elbadrgroupeg.store/lexar-16gb-dram-ddr4-3200-mhz-udimm-desktop-memory-ld4au016g-b3200gsst?path=18",
-      "imageUrl": "https://elbadrgroupeg.store/image/cache/catalog/Lexar/EnV4QLsDBUZlVE9K4BX8pXSqG6-250x250.png",
+      "imageUrl": "https://elbadrgroupeg.store/image/cache/catalog/Lexar/EnV4QLsDBUZlVE9K4BX8pXSqG6-250x250.png.webp",
       "specs": {
         "template": "opencart",
         "pageCategory": "ram"
@@ -7433,7 +7433,7 @@
       "originalPriceEgp": null,
       "stockStatus": "in_stock",
       "productUrl": "https://elbadrgroupeg.store/lexar-3200-mhz-udimm-dram-ddr4-8gb-desktop-memory?path=18",
-      "imageUrl": "https://elbadrgroupeg.store/image/cache/catalog/Lexar/iVXvcupwAzOs1BalaNNnBIqnODbMJPi5TzxxlZTB-250x250.png",
+      "imageUrl": "https://elbadrgroupeg.store/image/cache/catalog/Lexar/iVXvcupwAzOs1BalaNNnBIqnODbMJPi5TzxxlZTB-250x250.png.webp",
       "specs": {
         "template": "opencart",
         "pageCategory": "ram"
@@ -7449,7 +7449,7 @@
       "originalPriceEgp": null,
       "stockStatus": "out_of_stock",
       "productUrl": "https://elbadrgroupeg.store/lexar-32gb-(2x16gb)-ares-rgb-ddr5-ram-6400mt-s-cl32?path=18",
-      "imageUrl": "https://elbadrgroupeg.store/image/cache/catalog/Lexar/GWctzVpufRXsU8zb37lLxIc4XJ-250x250.png",
+      "imageUrl": "https://elbadrgroupeg.store/image/cache/catalog/Lexar/GWctzVpufRXsU8zb37lLxIc4XJ-250x250.png.webp",
       "specs": {
         "template": "opencart",
         "pageCategory": "ram"
@@ -7465,7 +7465,7 @@
       "originalPriceEgp": null,
       "stockStatus": "out_of_stock",
       "productUrl": "https://elbadrgroupeg.store/lexar-32gb-ddr4-(1x-32gb)-udimm-desktop-memory,-3200mhz-speed,-1.2v-voltage,-288-pin,-cl22-cas-latency,-lexar,-32gb-ddr4,-udimm,-desktop-memory,-3200mhz-speed,-1.2v-voltage,-288-pin,-cl22-cas-latency?path=18",
-      "imageUrl": "https://elbadrgroupeg.store/image/cache/catalog/Lexar/PYFYX0K3307H4Uc6uvPRhgLDtr-250x250.png",
+      "imageUrl": "https://elbadrgroupeg.store/image/cache/catalog/Lexar/PYFYX0K3307H4Uc6uvPRhgLDtr-250x250.png.webp",
       "specs": {
         "template": "opencart",
         "pageCategory": "ram"
@@ -7481,7 +7481,7 @@
       "originalPriceEgp": null,
       "stockStatus": "in_stock",
       "productUrl": "https://elbadrgroupeg.store/lexar-ares-gen2-rgb-ddr5-32gb-6000mhz-cl28-kit?path=18",
-      "imageUrl": "https://elbadrgroupeg.store/image/cache/catalog/Lexar/FdZmtFnpJRFQnXQuMdZAAuFpD3-250x250.png",
+      "imageUrl": "https://elbadrgroupeg.store/image/cache/catalog/Lexar/FdZmtFnpJRFQnXQuMdZAAuFpD3-250x250.png.webp",
       "specs": {
         "template": "opencart",
         "pageCategory": "ram"
@@ -7497,7 +7497,7 @@
       "originalPriceEgp": null,
       "stockStatus": "in_stock",
       "productUrl": "https://elbadrgroupeg.store/lexar-ares-rgb-32gb-2x16gb-ddr5-ram-6000mt-s-cl34-w?path=18",
-      "imageUrl": "https://elbadrgroupeg.store/image/cache/catalog/Lexar/0K3Yng8m9zcIenKY2eHLgOkrfa0FIjk2JaDXDIDNb4E-250x250.png",
+      "imageUrl": "https://elbadrgroupeg.store/image/cache/catalog/Lexar/0K3Yng8m9zcIenKY2eHLgOkrfa0FIjk2JaDXDIDNb4E-250x250.png.webp",
       "specs": {
         "template": "opencart",
         "pageCategory": "ram"
@@ -7513,7 +7513,7 @@
       "originalPriceEgp": null,
       "stockStatus": "in_stock",
       "productUrl": "https://elbadrgroupeg.store/lexar-ares-rgb-32gb-ddr5-6800mhz-cl34-white-memory-kit?path=18",
-      "imageUrl": "https://elbadrgroupeg.store/image/cache/catalog/products_2026/gcZB7ZVnACDNFcRifc16rrhToEt4BXMQvTfdnfVvs8-250x250.png",
+      "imageUrl": "https://elbadrgroupeg.store/image/cache/catalog/products_2026/gcZB7ZVnACDNFcRifc16rrhToEt4BXMQvTfdnfVvs8-250x250.png.webp",
       "specs": {
         "template": "opencart",
         "pageCategory": "ram"
@@ -7529,7 +7529,7 @@
       "originalPriceEgp": null,
       "stockStatus": "out_of_stock",
       "productUrl": "https://elbadrgroupeg.store/lexar-16gb-ddr5-5600mhz-udimm-ram-ld5u16g56c46st-bgs?path=18",
-      "imageUrl": "https://elbadrgroupeg.store/image/cache/catalog/Lexar/kf5X6RYjqWOE4dKvLvlQc7ccWX-250x250.png",
+      "imageUrl": "https://elbadrgroupeg.store/image/cache/catalog/Lexar/kf5X6RYjqWOE4dKvLvlQc7ccWX-250x250.png.webp",
       "specs": {
         "template": "opencart",
         "pageCategory": "ram"
@@ -7545,7 +7545,7 @@
       "originalPriceEgp": null,
       "stockStatus": "in_stock",
       "productUrl": "https://elbadrgroupeg.store/lexar-thor-oc-rgb-32gb-ddr5-7200mhz-cl38-memory-kit?path=18",
-      "imageUrl": "https://elbadrgroupeg.store/image/cache/catalog/Lexar/tP9tWpbSKChlBIChYI4IvjrGQE-250x250.png",
+      "imageUrl": "https://elbadrgroupeg.store/image/cache/catalog/Lexar/tP9tWpbSKChlBIChYI4IvjrGQE-250x250.png.webp",
       "specs": {
         "template": "opencart",
         "pageCategory": "ram"
@@ -7561,7 +7561,7 @@
       "originalPriceEgp": null,
       "stockStatus": "in_stock",
       "productUrl": "https://elbadrgroupeg.store/msi-gt-730-4gb-ddr3-pci-express-2.0-x16?path=24",
-      "imageUrl": "https://elbadrgroupeg.store/image/cache/catalog/MSI/ju2fzPJF2RwMUc1hebyfI2fN5S-250x250.png",
+      "imageUrl": "https://elbadrgroupeg.store/image/cache/catalog/MSI/ju2fzPJF2RwMUc1hebyfI2fN5S-250x250.png.webp",
       "specs": {
         "template": "opencart",
         "pageCategory": "gpu"
@@ -7577,7 +7577,7 @@
       "originalPriceEgp": null,
       "stockStatus": "out_of_stock",
       "productUrl": "https://elbadrgroupeg.store/patriot-signature-line-ddr4-8gb-2666mhz-udimm-memory-module-1-2-volt?path=18",
-      "imageUrl": "https://elbadrgroupeg.store/image/cache/catalog/Patriot/cpJ28i3j7Pq1Qrl9Xaoz2trYKDMjppoes5Lo06Ddwj174NY7-250x250w.jpg",
+      "imageUrl": "https://elbadrgroupeg.store/image/cache/catalog/Patriot/cpJ28i3j7Pq1Qrl9Xaoz2trYKDMjppoes5Lo06Ddwj174NY7-250x250w.jpg.webp",
       "specs": {
         "template": "opencart",
         "pageCategory": "ram"
@@ -7593,7 +7593,7 @@
       "originalPriceEgp": null,
       "stockStatus": "out_of_stock",
       "productUrl": "https://elbadrgroupeg.store/patriot-viper-4-blackout-ddr4-16gb-2-x-8gb-3600mhz-kit?path=18",
-      "imageUrl": "https://elbadrgroupeg.store/image/cache/catalog/Patriot/xw32fMR42MUlV1VIXUOVE3BxS1RFJeptq5qZl38qOsLN4HIS-250x250w.jpg",
+      "imageUrl": "https://elbadrgroupeg.store/image/cache/catalog/Patriot/xw32fMR42MUlV1VIXUOVE3BxS1RFJeptq5qZl38qOsLN4HIS-250x250w.jpg.webp",
       "specs": {
         "template": "opencart",
         "pageCategory": "ram"
@@ -7609,7 +7609,7 @@
       "originalPriceEgp": null,
       "stockStatus": "out_of_stock",
       "productUrl": "https://elbadrgroupeg.store/patriot-viper-ddr4-8gb-3000mhz-performance-memory-module-pvs48g300c6?path=18",
-      "imageUrl": "https://elbadrgroupeg.store/image/cache/catalog/71CUgkn+EiL._AC_SL1500_-250x250w.jpg",
+      "imageUrl": "https://elbadrgroupeg.store/image/cache/catalog/71CUgkn+EiL._AC_SL1500_-250x250w.jpg.webp",
       "specs": {
         "template": "opencart",
         "pageCategory": "ram"
@@ -7625,7 +7625,7 @@
       "originalPriceEgp": null,
       "stockStatus": "out_of_stock",
       "productUrl": "https://elbadrgroupeg.store/patriot-viper-elite-16gb-1-x-16gb-ddr4-2666-desktop-memory?path=18",
-      "imageUrl": "https://elbadrgroupeg.store/image/cache/catalog/20-225-098-Z01-250x250w.jpg",
+      "imageUrl": "https://elbadrgroupeg.store/image/cache/catalog/20-225-098-Z01-250x250w.jpg.webp",
       "specs": {
         "template": "opencart",
         "pageCategory": "ram"
@@ -7641,7 +7641,7 @@
       "originalPriceEgp": null,
       "stockStatus": "out_of_stock",
       "productUrl": "https://elbadrgroupeg.store/patriot-viper-rgb-8gb-1-x-8gb-3600mhz-single-w-black-heatshield?path=18",
-      "imageUrl": "https://elbadrgroupeg.store/image/cache/catalog/Patriot/Y6iok5lo4aD6uAO8o99EkFNFW5yccjUr7Lki6eQCimj-250x250.jpg",
+      "imageUrl": "https://elbadrgroupeg.store/image/cache/catalog/Patriot/Y6iok5lo4aD6uAO8o99EkFNFW5yccjUr7Lki6eQCimj-250x250.jpg.webp",
       "specs": {
         "template": "opencart",
         "pageCategory": "ram"
@@ -7657,7 +7657,7 @@
       "originalPriceEgp": null,
       "stockStatus": "out_of_stock",
       "productUrl": "https://elbadrgroupeg.store/patriot-viper-venom-ddr5-ram-16gb-2x8gb-5200mhz-kit-pvv516g520c36k?path=18",
-      "imageUrl": "https://elbadrgroupeg.store/image/cache/catalog/Patriot/jbRTWmGs1Cd164z4Xay5mHbWvGn9G95RriIDgrnrxeQyIzpo-250x250w.jpg",
+      "imageUrl": "https://elbadrgroupeg.store/image/cache/catalog/Patriot/jbRTWmGs1Cd164z4Xay5mHbWvGn9G95RriIDgrnrxeQyIzpo-250x250w.jpg.webp",
       "specs": {
         "template": "opencart",
         "pageCategory": "ram"
@@ -7673,7 +7673,7 @@
       "originalPriceEgp": null,
       "stockStatus": "out_of_stock",
       "productUrl": "https://elbadrgroupeg.store/pny-xlr8-rgb-16gb-2x-8gb-ddr4-3600mhz-memory-md16gk2d4360016xrgb?path=18",
-      "imageUrl": "https://elbadrgroupeg.store/image/cache/catalog/PNY/E1aGPg0w5175R6JWmO1CN4khN2-250x250.png",
+      "imageUrl": "https://elbadrgroupeg.store/image/cache/catalog/PNY/E1aGPg0w5175R6JWmO1CN4khN2-250x250.png.webp",
       "specs": {
         "template": "opencart",
         "pageCategory": "ram"
@@ -7689,7 +7689,7 @@
       "originalPriceEgp": null,
       "stockStatus": "in_stock",
       "productUrl": "https://elbadrgroupeg.store/t-force-delta-rgb-ddr5-16gb-6000mhz-cl38-single-module?path=18",
-      "imageUrl": "https://elbadrgroupeg.store/image/cache/catalog/Team-Group/OMD7l3a3Dxmc9wpwcFCnTWtmEz-250x250.png",
+      "imageUrl": "https://elbadrgroupeg.store/image/cache/catalog/Team-Group/OMD7l3a3Dxmc9wpwcFCnTWtmEz-250x250.png.webp",
       "specs": {
         "template": "opencart",
         "pageCategory": "ram"
@@ -7705,7 +7705,7 @@
       "originalPriceEgp": null,
       "stockStatus": "out_of_stock",
       "productUrl": "https://elbadrgroupeg.store/team-group-t-force-delta-rgb-16gb?path=18",
-      "imageUrl": "https://elbadrgroupeg.store/image/cache/catalog/Team-Group/2DnoN7Pf02peW9JshIQ2qVUrL6-250x250.png",
+      "imageUrl": "https://elbadrgroupeg.store/image/cache/catalog/Team-Group/2DnoN7Pf02peW9JshIQ2qVUrL6-250x250.png.webp",
       "specs": {
         "template": "opencart",
         "pageCategory": "ram"
@@ -7721,7 +7721,7 @@
       "originalPriceEgp": null,
       "stockStatus": "in_stock",
       "productUrl": "https://elbadrgroupeg.store/t-force-delta-rgb-ddr5-32gb-6000mhz-cl38-dual-kit?path=18",
-      "imageUrl": "https://elbadrgroupeg.store/image/cache/catalog/Team-Group/qE3RifdQfkOJ8cgKhm35hNaFQr-250x250.png",
+      "imageUrl": "https://elbadrgroupeg.store/image/cache/catalog/Team-Group/qE3RifdQfkOJ8cgKhm35hNaFQr-250x250.png.webp",
       "specs": {
         "template": "opencart",
         "pageCategory": "ram"
@@ -7737,7 +7737,7 @@
       "originalPriceEgp": null,
       "stockStatus": "in_stock",
       "productUrl": "https://elbadrgroupeg.store/t-force-delta-rgb-ddr5-32gb-6000mhz-cl38-single-module?path=18",
-      "imageUrl": "https://elbadrgroupeg.store/image/cache/catalog/Team-Group/oUamSZ3MpoEl0GtuvmTuymZO53-250x250.png",
+      "imageUrl": "https://elbadrgroupeg.store/image/cache/catalog/Team-Group/oUamSZ3MpoEl0GtuvmTuymZO53-250x250.png.webp",
       "specs": {
         "template": "opencart",
         "pageCategory": "ram"
@@ -7753,7 +7753,7 @@
       "originalPriceEgp": null,
       "stockStatus": "in_stock",
       "productUrl": "https://elbadrgroupeg.store/team-t-force-delta-rgb-ddr5-64gb-2x32gb-dual-channel-kit-6000mhz-cl38?path=18",
-      "imageUrl": "https://elbadrgroupeg.store/image/cache/catalog/Team-Group/YbcrICVfR2XbGAuxFm4rsRAklX-250x250.png",
+      "imageUrl": "https://elbadrgroupeg.store/image/cache/catalog/Team-Group/YbcrICVfR2XbGAuxFm4rsRAklX-250x250.png.webp",
       "specs": {
         "template": "opencart",
         "pageCategory": "ram"
@@ -7769,7 +7769,7 @@
       "originalPriceEgp": null,
       "stockStatus": "in_stock",
       "productUrl": "https://elbadrgroupeg.store/teamgroup-16gb-(1x16gb)-ddr4-3200mhz-t-force-delta-rgb-series-black-gaming-desktop-memory-tf3d48g3200hc16c01?path=18",
-      "imageUrl": "https://elbadrgroupeg.store/image/cache/catalog/Team-Group/ILtlpavJfD06PyWBe2uQvuC2Db-250x250.png",
+      "imageUrl": "https://elbadrgroupeg.store/image/cache/catalog/Team-Group/ILtlpavJfD06PyWBe2uQvuC2Db-250x250.png.webp",
       "specs": {
         "template": "opencart",
         "pageCategory": "ram"
@@ -7785,7 +7785,7 @@
       "originalPriceEgp": null,
       "stockStatus": "in_stock",
       "productUrl": "https://elbadrgroupeg.store/teamgroup-8gb-(1x8gb)-ddr4-3200mhz-t-force-delta-rgb-series-black-gaming-desktop-memory-tf3d48g3200hc16c01?path=18",
-      "imageUrl": "https://elbadrgroupeg.store/image/cache/catalog/Team-Group/ILtlpavJfD06PyWBe2uQvuC2Db-250x250.png",
+      "imageUrl": "https://elbadrgroupeg.store/image/cache/catalog/Team-Group/ILtlpavJfD06PyWBe2uQvuC2Db-250x250.png.webp",
       "specs": {
         "template": "opencart",
         "pageCategory": "ram"
@@ -7801,7 +7801,7 @@
       "originalPriceEgp": null,
       "stockStatus": "in_stock",
       "productUrl": "https://elbadrgroupeg.store/teamgroup-t-force-vulcan-ddr5-32gb-6000mhz-cl30-kit?path=18",
-      "imageUrl": "https://elbadrgroupeg.store/image/cache/catalog/Team-Group/dPK4DyId2yMAnxstLH8ZLjgdx7-250x250.png",
+      "imageUrl": "https://elbadrgroupeg.store/image/cache/catalog/Team-Group/dPK4DyId2yMAnxstLH8ZLjgdx7-250x250.png.webp",
       "specs": {
         "template": "opencart",
         "pageCategory": "ram"
@@ -7817,7 +7817,7 @@
       "originalPriceEgp": null,
       "stockStatus": "in_stock",
       "productUrl": "https://elbadrgroupeg.store/twinmos-16gb-3200mhz-ddr4?path=18",
-      "imageUrl": "https://elbadrgroupeg.store/image/cache/catalog/TwinMos/n0g6vqqWPei6j0tcbLqdubqimGiinqjNA6VBfgCtBo-250x250.png",
+      "imageUrl": "https://elbadrgroupeg.store/image/cache/catalog/TwinMos/n0g6vqqWPei6j0tcbLqdubqimGiinqjNA6VBfgCtBo-250x250.png.webp",
       "specs": {
         "template": "opencart",
         "pageCategory": "ram"
@@ -7833,7 +7833,7 @@
       "originalPriceEgp": null,
       "stockStatus": "in_stock",
       "productUrl": "https://elbadrgroupeg.store/twinmos-8gb-3200mhz-ddr4?path=18",
-      "imageUrl": "https://elbadrgroupeg.store/image/cache/catalog/TwinMos/dqXdIbHwMPRA9t4kATMxTyBGnJ43U9DU52GZBfiEwS-250x250.png",
+      "imageUrl": "https://elbadrgroupeg.store/image/cache/catalog/TwinMos/dqXdIbHwMPRA9t4kATMxTyBGnJ43U9DU52GZBfiEwS-250x250.png.webp",
       "specs": {
         "template": "opencart",
         "pageCategory": "ram"
@@ -7849,7 +7849,7 @@
       "originalPriceEgp": null,
       "stockStatus": "out_of_stock",
       "productUrl": "https://elbadrgroupeg.store/twinmos-voltx-16gb-ddr5-5600mhz-cl46-udimm-desktop-memory?path=18",
-      "imageUrl": "https://elbadrgroupeg.store/image/cache/catalog/TwinMos/3Rpj1TewOLDWd9BlDHRkFmGbX8-250x250.png",
+      "imageUrl": "https://elbadrgroupeg.store/image/cache/catalog/TwinMos/3Rpj1TewOLDWd9BlDHRkFmGbX8-250x250.png.webp",
       "specs": {
         "template": "opencart",
         "pageCategory": "ram"
@@ -7865,7 +7865,7 @@
       "originalPriceEgp": null,
       "stockStatus": "in_stock",
       "productUrl": "https://elbadrgroupeg.store/twinmos-voltx-16gb-ddr5-6000mhz-cl36-dark-maroon-udimm-memory?path=18",
-      "imageUrl": "https://elbadrgroupeg.store/image/cache/catalog/TwinMos/tLk3KKdvQmZ2IO8I3gRR7DebN5-250x250.png",
+      "imageUrl": "https://elbadrgroupeg.store/image/cache/catalog/TwinMos/tLk3KKdvQmZ2IO8I3gRR7DebN5-250x250.png.webp",
       "specs": {
         "template": "opencart",
         "pageCategory": "ram"
@@ -7881,7 +7881,7 @@
       "originalPriceEgp": null,
       "stockStatus": "out_of_stock",
       "productUrl": "https://elbadrgroupeg.store/xpg-lancer-ddr5-rgb-5200mhz-16gb-1x16gb-cl38-38-38-desktop-memory-kit?path=18",
-      "imageUrl": "https://elbadrgroupeg.store/image/cache/catalog/XPG/q6owsVMgTYVMgBg1DBPpPPjaN2xXcw9inEpmOKTrL5Dxy9J4CC3XIKYTtpUkn-250x250.jpg",
+      "imageUrl": "https://elbadrgroupeg.store/image/cache/catalog/XPG/q6owsVMgTYVMgBg1DBPpPPjaN2xXcw9inEpmOKTrL5Dxy9J4CC3XIKYTtpUkn-250x250.jpg.webp",
       "specs": {
         "template": "opencart",
         "pageCategory": "ram"
@@ -7897,7 +7897,7 @@
       "originalPriceEgp": null,
       "stockStatus": "out_of_stock",
       "productUrl": "https://elbadrgroupeg.store/xpg-lancer-ddr5-rgb-5200mhz-32gb-2x16gb-cl38-38-38-desktop-memory-kit-ax5u5200c3816g-dclabk?path=18",
-      "imageUrl": "https://elbadrgroupeg.store/image/cache/catalog/XPG/utCqVCK2d1SDCPPAzvkRhBoB3zb37fZKNKwUz872dnFp5pN7jjOA0e99k0FnJ-250x250.jpg",
+      "imageUrl": "https://elbadrgroupeg.store/image/cache/catalog/XPG/utCqVCK2d1SDCPPAzvkRhBoB3zb37fZKNKwUz872dnFp5pN7jjOA0e99k0FnJ-250x250.jpg.webp",
       "specs": {
         "template": "opencart",
         "pageCategory": "ram"
@@ -7913,7 +7913,7 @@
       "originalPriceEgp": null,
       "stockStatus": "out_of_stock",
       "productUrl": "https://elbadrgroupeg.store/xpg-spectrix-d41-ddr4-rgb-3000mhz-16gb-2x8gb-288-pin-pc4-24000-desktop-u-dimm-memory-retail-kit-grey?path=18",
-      "imageUrl": "https://elbadrgroupeg.store/image/cache/catalog/81wozxJAYbL._SL1500_-250x250.jpg",
+      "imageUrl": "https://elbadrgroupeg.store/image/cache/catalog/81wozxJAYbL._SL1500_-250x250.jpg.webp",
       "specs": {
         "template": "opencart",
         "pageCategory": "ram"
@@ -7929,7 +7929,7 @@
       "originalPriceEgp": null,
       "stockStatus": "out_of_stock",
       "productUrl": "https://elbadrgroupeg.store/xpg-spectrix-d41-ddr4-rgb-3000mhz-16gb-2x8gb-288-pin-pc4-24000-desktop-u-dimm-memory-retail-kit-red?path=18",
-      "imageUrl": "https://elbadrgroupeg.store/image/cache/catalog/AG7R_132065310631832290xeMKljtvUm-250x250w.jpg",
+      "imageUrl": "https://elbadrgroupeg.store/image/cache/catalog/AG7R_132065310631832290xeMKljtvUm-250x250w.jpg.webp",
       "specs": {
         "template": "opencart",
         "pageCategory": "ram"
@@ -7945,7 +7945,7 @@
       "originalPriceEgp": null,
       "stockStatus": "out_of_stock",
       "productUrl": "https://elbadrgroupeg.store/xpg-spectrix-d45g-16gb-3600mhz-ddr4-rgb-memory-module-high-performance-desktop-memory?path=18",
-      "imageUrl": "https://elbadrgroupeg.store/image/cache/catalog/XPG/zGx1QdAGI2sSOqOeF4RxfOqP5k-250x250.png",
+      "imageUrl": "https://elbadrgroupeg.store/image/cache/catalog/XPG/zGx1QdAGI2sSOqOeF4RxfOqP5k-250x250.png.webp",
       "specs": {
         "template": "opencart",
         "pageCategory": "ram"
@@ -7961,7 +7961,7 @@
       "originalPriceEgp": null,
       "stockStatus": "out_of_stock",
       "productUrl": "https://elbadrgroupeg.store/xpg-spectrix-d45g-8gb-3600mhz-ddr4-rgb-memory-module-high-performance-desktop-memory?path=18",
-      "imageUrl": "https://elbadrgroupeg.store/image/cache/catalog/XPG/zGx1QdAGI2sSOqOeF4RxfOqP5k-250x250.png",
+      "imageUrl": "https://elbadrgroupeg.store/image/cache/catalog/XPG/zGx1QdAGI2sSOqOeF4RxfOqP5k-250x250.png.webp",
       "specs": {
         "template": "opencart",
         "pageCategory": "ram"
@@ -7977,7 +7977,7 @@
       "originalPriceEgp": null,
       "stockStatus": "out_of_stock",
       "productUrl": "https://elbadrgroupeg.store/xpg-spectrix-d50-16gb-2x8gb-ddr4-3600mhz-cl18-22-22-rgb-desktop-memory-custom-rgb-w-white-heatsink-module-2pk?path=18",
-      "imageUrl": "https://elbadrgroupeg.store/image/cache/catalog/XPG/bydcd3b3U4nqYu4FkLd9whOM6yeyxDhKoUHsdi2Qq-250x250.jpg",
+      "imageUrl": "https://elbadrgroupeg.store/image/cache/catalog/XPG/bydcd3b3U4nqYu4FkLd9whOM6yeyxDhKoUHsdi2Qq-250x250.jpg.webp",
       "specs": {
         "template": "opencart",
         "pageCategory": "ram"
@@ -7993,7 +7993,7 @@
       "originalPriceEgp": null,
       "stockStatus": "out_of_stock",
       "productUrl": "https://elbadrgroupeg.store/ax4u36008g18i-dt50?path=18",
-      "imageUrl": "https://elbadrgroupeg.store/image/cache/catalog/XPG/nndgaj9ggQ1L0xw0JpMSYRxu5S6VOUVF-250x250.png",
+      "imageUrl": "https://elbadrgroupeg.store/image/cache/catalog/XPG/nndgaj9ggQ1L0xw0JpMSYRxu5S6VOUVF-250x250.png.webp",
       "specs": {
         "template": "opencart",
         "pageCategory": "ram"
@@ -8009,7 +8009,7 @@
       "originalPriceEgp": null,
       "stockStatus": "out_of_stock",
       "productUrl": "https://elbadrgroupeg.store/ax4u360016g18i-dt50-1?path=18",
-      "imageUrl": "https://elbadrgroupeg.store/image/cache/catalog/XPG/nndgaj9ggQ1L0xw0JpMSYRxu5S6VOUVF-250x250.png",
+      "imageUrl": "https://elbadrgroupeg.store/image/cache/catalog/XPG/nndgaj9ggQ1L0xw0JpMSYRxu5S6VOUVF-250x250.png.webp",
       "specs": {
         "template": "opencart",
         "pageCategory": "ram"
@@ -8025,7 +8025,7 @@
       "originalPriceEgp": null,
       "stockStatus": "out_of_stock",
       "productUrl": "https://elbadrgroupeg.store/xpg-spectrix-d50-rgb-gaming-memory-16gb-2x8gb-ddr4-3200mhz-cl16-grey-1?path=18",
-      "imageUrl": "https://elbadrgroupeg.store/image/cache/catalog/XPG/Uc0jQpslVdZOaQhM3SWyCZySa48opzm3SLEsryoqDS-250x250.png",
+      "imageUrl": "https://elbadrgroupeg.store/image/cache/catalog/XPG/Uc0jQpslVdZOaQhM3SWyCZySa48opzm3SLEsryoqDS-250x250.png.webp",
       "specs": {
         "template": "opencart",
         "pageCategory": "ram"
@@ -8041,7 +8041,7 @@
       "originalPriceEgp": null,
       "stockStatus": "out_of_stock",
       "productUrl": "https://elbadrgroupeg.store/xpg-spectrix-d50-rgb-gaming-memory-16gb-2x8gb-ddr4-3200mhz-cl16-grey-1-1?path=18",
-      "imageUrl": "https://elbadrgroupeg.store/image/cache/catalog/XPG/fVymuZNBxacIgWkg2BpVS4YfuOlfmR4j-250x250.png",
+      "imageUrl": "https://elbadrgroupeg.store/image/cache/catalog/XPG/fVymuZNBxacIgWkg2BpVS4YfuOlfmR4j-250x250.png.webp",
       "specs": {
         "template": "opencart",
         "pageCategory": "ram"
