@@ -1,5 +1,5 @@
 {
-  "capturedAt": "2026-12-15T22:35:53.118Z",
+  "capturedAt": "2026-12-17T09:13:29.286Z",
   "products": [
     {
       "retailerId": "alfrensia",
@@ -9709,7 +9709,7 @@
       "category": "motherboard",
       "priceEgp": 9799,
       "priceIsPlaceholder": false,
-      "originalPriceEgp": 3650,
+      "originalPriceEgp": 6900,
       "stockStatus": "in_stock",
       "productUrl": "https://elbadrgroupeg.store/asus-b650m-plus-tuf-gaming-wifi-amd-am5-lga-1718-matx-motherboard-ddr5?path=33",
       "imageUrl": "https://elbadrgroupeg.store/image/cache/catalog/Asus/qtTH6Bt0kjr8v0AaVadH87ePl67kvRvDP8T7LvRxyt1-250x250.png.webp",
@@ -11149,7 +11149,7 @@
       "category": "motherboard",
       "priceEgp": 16500,
       "priceIsPlaceholder": false,
-      "originalPriceEgp": 3650,
+      "originalPriceEgp": 6900,
       "stockStatus": "out_of_stock",
       "productUrl": "https://elbadrgroupeg.store/asus-rog-strix-z790-h-gaming-wifi-6e-lga-1700-atx?path=33",
       "imageUrl": "https://elbadrgroupeg.store/image/cache/catalog/Asus/BSAkXtEQbikp2379YpyaaDUkxu-250x250.png.webp",
@@ -11197,7 +11197,7 @@
       "category": "motherboard",
       "priceEgp": 19200,
       "priceIsPlaceholder": false,
-      "originalPriceEgp": 3650,
+      "originalPriceEgp": 6900,
       "stockStatus": "out_of_stock",
       "productUrl": "https://elbadrgroupeg.store/asus-rog-strix-z890-h-gaming-wifi?path=33",
       "imageUrl": "https://elbadrgroupeg.store/image/cache/catalog/Asus/9Ln6yF2r28psnLNpeEKt8MXVN5-250x250.png.webp",
@@ -13981,7 +13981,7 @@
       "category": "motherboard",
       "priceEgp": 1800,
       "priceIsPlaceholder": false,
-      "originalPriceEgp": 3650,
+      "originalPriceEgp": null,
       "stockStatus": "out_of_stock",
       "productUrl": "https://elbadrgroupeg.store/lian-li-st120-rgb-black-3-pack-pwm-fans?path=62",
       "imageUrl": "https://elbadrgroupeg.store/image/cache/catalog/Lian-Li/YTqdad89PDyjPcSk3SUhuiWdWY-250x250.png.webp",
@@ -14045,7 +14045,7 @@
       "category": "motherboard",
       "priceEgp": 3850,
       "priceIsPlaceholder": false,
-      "originalPriceEgp": 3650,
+      "originalPriceEgp": 6900,
       "stockStatus": "out_of_stock",
       "productUrl": "https://elbadrgroupeg.store/msi-b450m-pro-vdh-am4-amd-max?path=33",
       "imageUrl": "https://elbadrgroupeg.store/image/cache/catalog/13-144-197-V10-250x250w.jpg.webp",
@@ -14590,7 +14590,7 @@
       "priceEgp": 56399,
       "priceIsPlaceholder": false,
       "originalPriceEgp": null,
-      "stockStatus": "in_stock",
+      "stockStatus": "out_of_stock",
       "productUrl": "https://elbadrgroupeg.store/msi-meg-x870e-godlike-am5-ddr5-e-atx-motherboard?path=33",
       "imageUrl": "https://elbadrgroupeg.store/image/cache/catalog/MSI/8aa5WyqTMJk9oJnqT8ZIvbGH83-250x250.png.webp",
       "specs": {
@@ -15041,6 +15041,22 @@
       "stockStatus": "in_stock",
       "productUrl": "https://elbadrgroupeg.store/msi-pro-h610m-e-motherboard?path=33",
       "imageUrl": "https://elbadrgroupeg.store/image/cache/catalog/MSI/IizoBpOhZ0EqhbRcFm3BuVz8Be-250x250.png.webp",
+      "specs": {
+        "template": "opencart",
+        "pageCategory": "motherboard"
+      }
+    },
+    {
+      "retailerId": "elbadr",
+      "externalId": "8140",
+      "name": "MSI PRO H610M-S DDR4 Micro-ATX Motherboard – Intel H610, LGA 1700, Supports 12th/13th/14th Gen, DDR4 up to 3200 MHz, PCIe 4.0 x16, M.2, Gigabit LAN",
+      "category": "motherboard",
+      "priceEgp": 3999,
+      "priceIsPlaceholder": false,
+      "originalPriceEgp": null,
+      "stockStatus": "in_stock",
+      "productUrl": "https://elbadrgroupeg.store/msi-pro-h610m-s-ddr4-micro-atx-motherboard-lga1700?path=33",
+      "imageUrl": "https://elbadrgroupeg.store/image/cache/catalog/MSI/msi-pro-h610m-s-ddr4-1-250x250w.jpg.webp",
       "specs": {
         "template": "opencart",
         "pageCategory": "motherboard"

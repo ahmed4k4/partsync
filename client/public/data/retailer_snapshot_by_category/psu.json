@@ -1,5 +1,5 @@
 {
-  "capturedAt": "2026-12-15T22:35:53.118Z",
+  "capturedAt": "2026-12-17T09:13:29.286Z",
   "products": [
     {
       "retailerId": "alfrensia",
@@ -206,21 +206,6 @@
       "stockStatus": "unknown",
       "productUrl": "https://alfrensia.com/en/product/antec-csk-pro-850w-80-plus-bronze-atx3-1-semi-modular-power-supply/",
       "imageUrl": "https://alfrensia.com/wp-content/uploads/2025/11/Antec-CSK-Pro-850W-80-Plus-Bronze-Atx3.1-Semi-Modular-Power-Supply-6.webp",
-      "specs": {
-        "template": "woocommerce-store-api",
-        "categorySource": "url"
-      }
-    },
-    {
-      "retailerId": "alfrensia",
-      "externalId": "antec-df800-flux-argb-mid-tower-case-atom-b650-650w-80-plus-bronze-psu",
-      "name": "Antec DF800 FLUX ARGB Mid-Tower Case with Atom B650 650W 80 PLUS Bronze PSU",
-      "category": "psu",
-      "priceEgp": 3899,
-      "originalPriceEgp": null,
-      "stockStatus": "unknown",
-      "productUrl": "https://alfrensia.com/en/product/antec-df800-flux-argb-mid-tower-case-atom-b650-650w-80-plus-bronze-psu/",
-      "imageUrl": "https://alfrensia.com/wp-content/uploads/2025/03/antec-df800-flux-official-main.jpg",
       "specs": {
         "template": "woocommerce-store-api",
         "categorySource": "url"
@@ -701,6 +686,21 @@
       "stockStatus": "unknown",
       "productUrl": "https://alfrensia.com/en/product/cooler-master-550w-v2-80-plus-bronze-power-supply/",
       "imageUrl": "https://alfrensia.com/wp-content/uploads/2022/10/COOLER-MASTER-550W-V2-550W-80-PLUS-BRONZE-POWER-Supply-2.jpg",
+      "specs": {
+        "template": "woocommerce-store-api",
+        "categorySource": "url"
+      }
+    },
+    {
+      "retailerId": "alfrensia",
+      "externalId": "cooler-master-elite-461-black-mid-tower-case-with-850w-gold-psu",
+      "name": "Cooler Master Elite 461 Black Mid Tower Case With 850W Gold PSU",
+      "category": "psu",
+      "priceEgp": 5700,
+      "originalPriceEgp": null,
+      "stockStatus": "unknown",
+      "productUrl": "https://alfrensia.com/en/product/cooler-master-elite-461-black-mid-tower-case-with-850w-gold-psu/",
+      "imageUrl": "https://alfrensia.com/wp-content/uploads/2026/11/Cooler-Master-Elite-461-Black-Mid-Tower-Case-With-850W-Gold-PSU.webp",
       "specs": {
         "template": "woocommerce-store-api",
         "categorySource": "url"
@@ -4128,6 +4128,21 @@
     },
     {
       "retailerId": "alfrensia",
+      "externalId": "xigmatek-hero-ii-air-4-fan-argb-mid-tower-case-with-valkyrie-750w-atx-3-1-80-plus-bronze-power-supply-combo",
+      "name": "Xigmatek Hero II Air 4 Fan ARGB Mid Tower Case With Valkyrie 750W ATX 3.1 80 Plus Bronze Power Supply Combo",
+      "category": "psu",
+      "priceEgp": 3699,
+      "originalPriceEgp": null,
+      "stockStatus": "unknown",
+      "productUrl": "https://alfrensia.com/en/product/xigmatek-hero-ii-air-4-fan-argb-mid-tower-case-with-valkyrie-750w-atx-3-1-80-plus-bronze-power-supply-combo/",
+      "imageUrl": "https://alfrensia.com/wp-content/uploads/2026/10/Xigmatek-Hero-II-Air-4-Fan-ARGB-Mid-Tower-Case-With-Valkyrie-750W-ATX-3.1-80-Plus-Bronze-Power-Supply-Combo-6.webp",
+      "specs": {
+        "template": "woocommerce-store-api",
+        "categorySource": "url"
+      }
+    },
+    {
+      "retailerId": "alfrensia",
       "externalId": "xigmatek-hydra-m650-650w-80-bronze-power-supply",
       "name": "Xigmatek Hydra M650 650W 80+ Bronze Power Supply",
       "category": "psu",
@@ -4248,6 +4263,36 @@
     },
     {
       "retailerId": "alfrensia",
+      "externalId": "xigmatek-osiris-ii-super-tower-case-with-4x-140mm-argb-btf-fans-and-valkyrie-750w-80-plus-bronze-atx-3-1-power-supply-combo",
+      "name": "Xigmatek Osiris II Super Tower Case With 4x 140mm ARGB BTF Fans And Valkyrie 750W 80 Plus Bronze ATX 3.1 Power Supply Combo",
+      "category": "psu",
+      "priceEgp": 4500,
+      "originalPriceEgp": null,
+      "stockStatus": "unknown",
+      "productUrl": "https://alfrensia.com/en/product/xigmatek-osiris-ii-super-tower-case-with-4x-140mm-argb-btf-fans-and-valkyrie-750w-80-plus-bronze-atx-3-1-power-supply-combo/",
+      "imageUrl": "https://alfrensia.com/wp-content/uploads/2026/11/Xigmatek-Osiris-II-Super-Tower-Case-With-4x-140mm-ARGB-BTF-Fans-And-Valkyrie-750W-80-Plus-Bronze-ATX-3.1-Power-Supply-Combo.webp",
+      "specs": {
+        "template": "woocommerce-store-api",
+        "categorySource": "url"
+      }
+    },
+    {
+      "retailerId": "alfrensia",
+      "externalId": "xigmatek-osiris-ii-super-tower-case-with-4x-140mm-argb-btf-fans-and-valkyrie-850w-80-plus-bronze-atx-3-1-power-supply-combo",
+      "name": "Xigmatek Osiris II Super Tower Case With 4x 140mm ARGB BTF Fans And Valkyrie 850W 80 Plus Bronze ATX 3.1 Power Supply Combo",
+      "category": "psu",
+      "priceEgp": 5250,
+      "originalPriceEgp": null,
+      "stockStatus": "unknown",
+      "productUrl": "https://alfrensia.com/en/product/xigmatek-osiris-ii-super-tower-case-with-4x-140mm-argb-btf-fans-and-valkyrie-850w-80-plus-bronze-atx-3-1-power-supply-combo/",
+      "imageUrl": "https://alfrensia.com/wp-content/uploads/2026/11/Osiris_Main-13-1-1.png",
+      "specs": {
+        "template": "woocommerce-store-api",
+        "categorySource": "url"
+      }
+    },
+    {
+      "retailerId": "alfrensia",
       "externalId": "xigmatek-prime-m-1000w-80-plus-gold-atx-3-1-full-modular-power-supply",
       "name": "Xigmatek Prime M 1000W 80 Plus Gold ATX 3.1 Full Modular Power Supply",
       "category": "psu",
@@ -4271,21 +4316,6 @@
       "stockStatus": "unknown",
       "productUrl": "https://alfrensia.com/en/product/xigmatek-prime-m-850w-80-plus-gold-atx-3-1-full-modular-power-supply/",
       "imageUrl": "https://alfrensia.com/wp-content/uploads/2026/02/Xigmatek-Prime-M-850W-80-Plus-Gold-ATX-3.1-Full-Modular-Power-Supply.webp",
-      "specs": {
-        "template": "woocommerce-store-api",
-        "categorySource": "url"
-      }
-    },
-    {
-      "retailerId": "alfrensia",
-      "externalId": "xigmatek-sky-m-ii-4-fan-frgb-micro-tower-case-with-x-power-600w-80-plus-white-power-supply-combo",
-      "name": "Xigmatek Sky M II 4 Fan FRGB Micro Tower Case With X-Power 600W 80 Plus White Power Supply Combo",
-      "category": "psu",
-      "priceEgp": 2199,
-      "originalPriceEgp": null,
-      "stockStatus": "unknown",
-      "productUrl": "https://alfrensia.com/en/product/xigmatek-sky-m-ii-4-fan-frgb-micro-tower-case-with-x-power-600w-80-plus-white-power-supply-combo/",
-      "imageUrl": "https://alfrensia.com/wp-content/uploads/2026/10/Xigmatek-Sky-M-II-4-Fan-FRGB-Micro-Tower-Case-With-X-Power-600W-80-Plus-White-Power-Supply-Combo.webp",
       "specs": {
         "template": "woocommerce-store-api",
         "categorySource": "url"
@@ -5434,7 +5464,7 @@
       "category": "psu",
       "priceEgp": 14500,
       "priceIsPlaceholder": false,
-      "originalPriceEgp": 3650,
+      "originalPriceEgp": 6900,
       "stockStatus": "out_of_stock",
       "productUrl": "https://elbadrgroupeg.store/corsair-ax1500i-digital-atx-psu?path=57",
       "imageUrl": "https://elbadrgroupeg.store/image/cache/catalog/17-139-079-Z98-250x250w.jpg.webp",
@@ -6042,7 +6072,7 @@
       "category": "psu",
       "priceEgp": 3999,
       "priceIsPlaceholder": false,
-      "originalPriceEgp": 3650,
+      "originalPriceEgp": 6900,
       "stockStatus": "out_of_stock",
       "productUrl": "https://elbadrgroupeg.store/evga-700-gd-100-gd-0700-v2?path=57",
       "imageUrl": "https://elbadrgroupeg.store/image/cache/catalog/EVGA/gMh5zP0VKjfXCTGPEHycD3N7oj-250x250.png.webp",
@@ -7162,7 +7192,7 @@
       "category": "psu",
       "priceEgp": 1550,
       "priceIsPlaceholder": false,
-      "originalPriceEgp": 3650,
+      "originalPriceEgp": 6900,
       "stockStatus": "out_of_stock",
       "productUrl": "https://elbadrgroupeg.store/thermaltake-power-supply-atx-650w-12cm-lite-power-black?path=57",
       "imageUrl": "https://elbadrgroupeg.store/image/cache/catalog/51M-OPjzNhL-250x250.jpg.webp",

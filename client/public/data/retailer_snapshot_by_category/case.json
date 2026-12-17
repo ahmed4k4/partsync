@@ -1,5 +1,5 @@
 {
-  "capturedAt": "2026-12-15T22:35:53.118Z",
+  "capturedAt": "2026-12-17T09:13:29.286Z",
   "products": [
     {
       "retailerId": "alfrensia",
@@ -866,6 +866,21 @@
       "stockStatus": "unknown",
       "productUrl": "https://alfrensia.com/en/product/antec-df600-flux-argb-atom-b650-650w-80-plus-bronze-mid-tower-case/",
       "imageUrl": "https://alfrensia.com/wp-content/uploads/2025/03/Antec-DF600-FLUX-ARGB-Atom-B650-650W-80-Plus-Bronze-Mid-Tower-Case.webp",
+      "specs": {
+        "template": "woocommerce-store-api",
+        "categorySource": "url"
+      }
+    },
+    {
+      "retailerId": "alfrensia",
+      "externalId": "antec-df800-flux-argb-mid-tower-case-atom-b650-650w-80-plus-bronze-psu",
+      "name": "Antec DF800 FLUX ARGB Mid-Tower Case with Atom B650 650W 80 PLUS Bronze PSU",
+      "category": "case",
+      "priceEgp": 3899,
+      "originalPriceEgp": null,
+      "stockStatus": "unknown",
+      "productUrl": "https://alfrensia.com/en/product/antec-df800-flux-argb-mid-tower-case-atom-b650-650w-80-plus-bronze-psu/",
+      "imageUrl": "https://alfrensia.com/wp-content/uploads/2025/03/antec-df800-flux-official-main.jpg",
       "specs": {
         "template": "woocommerce-store-api",
         "categorySource": "url"
@@ -2111,21 +2126,6 @@
       "stockStatus": "unknown",
       "productUrl": "https://alfrensia.com/en/product/cooler-master-elite-301-white-argb-micro-tower-case/",
       "imageUrl": "https://alfrensia.com/wp-content/uploads/2024/12/Cooler-Master-Elite-301-White-ARGB-Micro-Tower-Case-5.webp.jpg",
-      "specs": {
-        "template": "woocommerce-store-api",
-        "categorySource": "url"
-      }
-    },
-    {
-      "retailerId": "alfrensia",
-      "externalId": "cooler-master-elite-461-black-mid-tower-case-with-850w-gold-psu",
-      "name": "Cooler Master Elite 461 Black Mid Tower Case With 850W Gold PSU",
-      "category": "case",
-      "priceEgp": 5700,
-      "originalPriceEgp": null,
-      "stockStatus": "unknown",
-      "productUrl": "https://alfrensia.com/en/product/cooler-master-elite-461-black-mid-tower-case-with-850w-gold-psu/",
-      "imageUrl": "https://alfrensia.com/wp-content/uploads/2026/11/Cooler-Master-Elite-461-Black-Mid-Tower-Case-With-850W-Gold-PSU.webp",
       "specs": {
         "template": "woocommerce-store-api",
         "categorySource": "url"
@@ -9025,7 +9025,7 @@
       "originalPriceEgp": null,
       "stockStatus": "unknown",
       "productUrl": "https://alfrensia.com/en/product/xigmatek-amun-3-fan-argb-pwm-fan-controller-x-power-650w-80-plus-micro-tower-case/",
-      "imageUrl": "https://alfrensia.com/wp-content/uploads/2026/07/Xigmatek-Amun-3-Fan-ARGB-PWM-Fan-Controller-X-Power-650W-80-Plus-Micro-Tower-Case.webp",
+      "imageUrl": "https://alfrensia.com/wp-content/uploads/2026/07/Xigmatek-Amun-3-Fan-ARGB-PWM-Fan-Controller-X-Power-650W-80-Plus-Micro-Tower-Case-7.webp",
       "specs": {
         "template": "woocommerce-store-api",
         "categorySource": "url"
@@ -10203,21 +10203,6 @@
     },
     {
       "retailerId": "alfrensia",
-      "externalId": "xigmatek-hero-ii-air-4-fan-argb-mid-tower-case-with-valkyrie-750w-atx-3-1-80-plus-bronze-power-supply-combo",
-      "name": "Xigmatek Hero II Air 4 Fan ARGB Mid Tower Case With Valkyrie 750W ATX 3.1 80 Plus Bronze Power Supply Combo",
-      "category": "case",
-      "priceEgp": 3699,
-      "originalPriceEgp": null,
-      "stockStatus": "unknown",
-      "productUrl": "https://alfrensia.com/en/product/xigmatek-hero-ii-air-4-fan-argb-mid-tower-case-with-valkyrie-750w-atx-3-1-80-plus-bronze-power-supply-combo/",
-      "imageUrl": "https://alfrensia.com/wp-content/uploads/2026/10/Xigmatek-Hero-II-Air-4-Fan-ARGB-Mid-Tower-Case-With-Valkyrie-750W-ATX-3.1-80-Plus-Bronze-Power-Supply-Combo-6.webp",
-      "specs": {
-        "template": "woocommerce-store-api",
-        "categorySource": "url"
-      }
-    },
-    {
-      "retailerId": "alfrensia",
       "externalId": "xigmatek-hero-ii-air-argb-asgard-750w-80-bronze-mid-tower-case",
       "name": "Xigmatek Hero II Air ARGB + Asgard 750W 80+ Bronze Mid Tower Case",
       "category": "case",
@@ -10683,36 +10668,6 @@
     },
     {
       "retailerId": "alfrensia",
-      "externalId": "xigmatek-osiris-ii-super-tower-case-with-4x-140mm-argb-btf-fans-and-valkyrie-750w-80-plus-bronze-atx-3-1-power-supply-combo",
-      "name": "Xigmatek Osiris II Super Tower Case With 4x 140mm ARGB BTF Fans And Valkyrie 750W 80 Plus Bronze ATX 3.1 Power Supply Combo",
-      "category": "case",
-      "priceEgp": 4500,
-      "originalPriceEgp": null,
-      "stockStatus": "unknown",
-      "productUrl": "https://alfrensia.com/en/product/xigmatek-osiris-ii-super-tower-case-with-4x-140mm-argb-btf-fans-and-valkyrie-750w-80-plus-bronze-atx-3-1-power-supply-combo/",
-      "imageUrl": "https://alfrensia.com/wp-content/uploads/2026/11/Xigmatek-Osiris-II-Super-Tower-Case-With-4x-140mm-ARGB-BTF-Fans-And-Valkyrie-750W-80-Plus-Bronze-ATX-3.1-Power-Supply-Combo.webp",
-      "specs": {
-        "template": "woocommerce-store-api",
-        "categorySource": "url"
-      }
-    },
-    {
-      "retailerId": "alfrensia",
-      "externalId": "xigmatek-osiris-ii-super-tower-case-with-4x-140mm-argb-btf-fans-and-valkyrie-850w-80-plus-bronze-atx-3-1-power-supply-combo",
-      "name": "Xigmatek Osiris II Super Tower Case With 4x 140mm ARGB BTF Fans And Valkyrie 850W 80 Plus Bronze ATX 3.1 Power Supply Combo",
-      "category": "case",
-      "priceEgp": 5250,
-      "originalPriceEgp": null,
-      "stockStatus": "unknown",
-      "productUrl": "https://alfrensia.com/en/product/xigmatek-osiris-ii-super-tower-case-with-4x-140mm-argb-btf-fans-and-valkyrie-850w-80-plus-bronze-atx-3-1-power-supply-combo/",
-      "imageUrl": "https://alfrensia.com/wp-content/uploads/2026/11/Osiris_Main-13-1-1.png",
-      "specs": {
-        "template": "woocommerce-store-api",
-        "categorySource": "url"
-      }
-    },
-    {
-      "retailerId": "alfrensia",
       "externalId": "xigmatek-overtake-super-tower-case",
       "name": "Xigmatek Overtake Super Tower Case",
       "category": "case",
@@ -10991,6 +10946,21 @@
       "stockStatus": "unknown",
       "productUrl": "https://alfrensia.com/en/product/xigmatek-sky-m-frgb-3-fan-x-power-600w-80-white-micro-tower-case/",
       "imageUrl": "https://alfrensia.com/wp-content/uploads/2026/06/Xigmatek-Sky-M-FRGB-3-Fan-X-Power-600W-80-White-Micro-Tower-Case-2.webp",
+      "specs": {
+        "template": "woocommerce-store-api",
+        "categorySource": "url"
+      }
+    },
+    {
+      "retailerId": "alfrensia",
+      "externalId": "xigmatek-sky-m-ii-4-fan-frgb-micro-tower-case-with-x-power-600w-80-plus-white-power-supply-combo",
+      "name": "Xigmatek Sky M II 4 Fan FRGB Micro Tower Case With X-Power 600W 80 Plus White Power Supply Combo",
+      "category": "case",
+      "priceEgp": 2199,
+      "originalPriceEgp": null,
+      "stockStatus": "unknown",
+      "productUrl": "https://alfrensia.com/en/product/xigmatek-sky-m-ii-4-fan-frgb-micro-tower-case-with-x-power-600w-80-plus-white-power-supply-combo/",
+      "imageUrl": "https://alfrensia.com/wp-content/uploads/2026/10/Xigmatek-Sky-M-II-4-Fan-FRGB-Micro-Tower-Case-With-X-Power-600W-80-Plus-White-Power-Supply-Combo.webp",
       "specs": {
         "template": "woocommerce-store-api",
         "categorySource": "url"
@@ -13128,7 +13098,7 @@
       "category": "case",
       "priceEgp": 5200,
       "priceIsPlaceholder": false,
-      "originalPriceEgp": 3650,
+      "originalPriceEgp": null,
       "stockStatus": "in_stock",
       "productUrl": "https://elbadrgroupeg.store/asus-a31-plus-mid-tower-atx-case-white?path=25",
       "imageUrl": "https://elbadrgroupeg.store/image/cache/catalog/Asus/6fDuUcmXzYKzfNJvG809F3bgv6-250x250.png.webp",
@@ -14936,7 +14906,7 @@
       "category": "case",
       "priceEgp": 4100,
       "priceIsPlaceholder": false,
-      "originalPriceEgp": 3650,
+      "originalPriceEgp": 6900,
       "stockStatus": "out_of_stock",
       "productUrl": "https://elbadrgroupeg.store/corsair-graphite-series-760t-full-tower-windowed-case-black?path=25",
       "imageUrl": "https://elbadrgroupeg.store/image/cache/catalog/760T_three_quarter_hero_up_blk-250x250h.png.webp",
@@ -15672,7 +15642,7 @@
       "category": "case",
       "priceEgp": 5000,
       "priceIsPlaceholder": false,
-      "originalPriceEgp": 3650,
+      "originalPriceEgp": 6900,
       "stockStatus": "out_of_stock",
       "productUrl": "https://elbadrgroupeg.store/darkflash-dy460-atx-pc-case-black?path=25",
       "imageUrl": "https://elbadrgroupeg.store/image/cache/catalog/darkFlash/tOMjpy5ynuXQAyvotQaWpZ0MKs-250x250.png.webp",
@@ -16056,7 +16026,7 @@
       "category": "case",
       "priceEgp": 3500,
       "priceIsPlaceholder": false,
-      "originalPriceEgp": 3650,
+      "originalPriceEgp": 6900,
       "stockStatus": "out_of_stock",
       "productUrl": "https://elbadrgroupeg.store/gamdias-aura-gc2-elite-mid-tower?path=25",
       "imageUrl": "https://elbadrgroupeg.store/image/cache/catalog/GAMDIAS/m0n7GQcx2pEgnUVhZpKrOqYLVm-250x250.png.webp",
@@ -16700,6 +16670,54 @@
       "stockStatus": "in_stock",
       "productUrl": "https://elbadrgroupeg.store/jonsbo-bo400cg-v2-gray-pc-case?path=25",
       "imageUrl": "https://elbadrgroupeg.store/image/cache/catalog/JONSBO/Dacq0D9343rYNbPqkrdIG2iZTwfPFx0D2QLhPW-250x250.jpg.webp",
+      "specs": {
+        "template": "opencart",
+        "pageCategory": "case"
+      }
+    },
+    {
+      "retailerId": "elbadr",
+      "externalId": "8044",
+      "name": "JONSBO D33 White Micro-ATX PC Case, Supports Mini-ITX/M-ATX, ATX/SFX PSU, 360mm Top Radiator, 435mm GPU, 172mm CPU Cooler, USB 3.2 Gen2 Type-C, 4 Expansion Slots",
+      "category": "case",
+      "priceEgp": 8499,
+      "priceIsPlaceholder": false,
+      "originalPriceEgp": null,
+      "stockStatus": "in_stock",
+      "productUrl": "https://elbadrgroupeg.store/jonsbo-d33-white-micro-atx-pc-case?path=25",
+      "imageUrl": "https://elbadrgroupeg.store/image/cache/catalog/JONSBO/bm0hBxUIu3FXAuHfxEmUFkyPQQ7pImM88CNNrg-250x250.jpg.webp",
+      "specs": {
+        "template": "opencart",
+        "pageCategory": "case"
+      }
+    },
+    {
+      "retailerId": "elbadr",
+      "externalId": "8045",
+      "name": "JONSBO D33 WOOD Black Micro-ATX PC Case, Wood-Grain Front, Supports Mini-ITX/M-ATX, ATX/SFX PSU, 360mm Top Radiator, 435mm GPU, 172mm CPU Cooler, USB 3.2 Gen2 Type-C, 4 Expansion Slots",
+      "category": "case",
+      "priceEgp": 8499,
+      "priceIsPlaceholder": false,
+      "originalPriceEgp": null,
+      "stockStatus": "in_stock",
+      "productUrl": "https://elbadrgroupeg.store/jonsbo-d33-wood-black-micro-atx-pc-case?path=25",
+      "imageUrl": "https://elbadrgroupeg.store/image/cache/catalog/JONSBO/zd0IFgnZM3QEnnROUXpUsJyxSPMbkWgHz2n2ic-250x250.jpg.webp",
+      "specs": {
+        "template": "opencart",
+        "pageCategory": "case"
+      }
+    },
+    {
+      "retailerId": "elbadr",
+      "externalId": "8046",
+      "name": "JONSBO D33 WOOD White Micro-ATX PC Case, Wood-Grain Front, Supports Mini-ITX/M-ATX, ATX/SFX PSU, 360mm Top Radiator, 435mm GPU, 172mm CPU Cooler, USB 3.2 Gen2 Type-C, 4 Expansion Slots",
+      "category": "case",
+      "priceEgp": 8499,
+      "priceIsPlaceholder": false,
+      "originalPriceEgp": null,
+      "stockStatus": "in_stock",
+      "productUrl": "https://elbadrgroupeg.store/jonsbo-d33-wood-white-micro-atx-pc-case?path=25",
+      "imageUrl": "https://elbadrgroupeg.store/image/cache/catalog/JONSBO/tFmTIux1vGpemsbzmdGHPbHLyWtm6cIMotwGQg-250x250.jpg.webp",
       "specs": {
         "template": "opencart",
         "pageCategory": "case"
@@ -17688,7 +17706,7 @@
       "category": "case",
       "priceEgp": 1950,
       "priceIsPlaceholder": false,
-      "originalPriceEgp": 3650,
+      "originalPriceEgp": 6900,
       "stockStatus": "out_of_stock",
       "productUrl": "https://elbadrgroupeg.store/nzxt-h200-mini-itx-pc-gaming-case-tempered-glass-panel-all-steel-construction-enhanced-cable-management-system-water-cooling-ready-white-black?path=25",
       "imageUrl": "https://elbadrgroupeg.store/image/cache/catalog/large_5c2fffc8e8cc5bf9-250x250.jpg.webp",

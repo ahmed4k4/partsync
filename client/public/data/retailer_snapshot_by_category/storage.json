@@ -1,5 +1,5 @@
 {
-  "capturedAt": "2026-12-15T22:35:53.118Z",
+  "capturedAt": "2026-12-17T09:13:29.286Z",
   "products": [
     {
       "retailerId": "alfrensia",
@@ -13839,7 +13839,7 @@
       "category": "storage",
       "priceEgp": 1800,
       "priceIsPlaceholder": false,
-      "originalPriceEgp": 3650,
+      "originalPriceEgp": null,
       "stockStatus": "out_of_stock",
       "productUrl": "https://elbadrgroupeg.store/msi-spatium-s270-480gb-sata-1?path=108",
       "imageUrl": "https://elbadrgroupeg.store/image/cache/catalog/MSI/tQMkgtVrPxiduDvKSo1fXeY39nbtozWAslNJl9xOKl-250x250.png.webp",
@@ -13855,7 +13855,7 @@
       "category": "storage",
       "priceEgp": 3000,
       "priceIsPlaceholder": false,
-      "originalPriceEgp": null,
+      "originalPriceEgp": 6900,
       "stockStatus": "out_of_stock",
       "productUrl": "https://elbadrgroupeg.store/msi-spatium-s270-960gb-sata-1?path=108",
       "imageUrl": "https://elbadrgroupeg.store/image/cache/catalog/MSI/0ywuKiVTzh0CdNP7t04aclenYnTFEMgKvoRmRZglI1-250x250.png.webp",
@@ -14515,6 +14515,22 @@
       "stockStatus": "in_stock",
       "productUrl": "https://elbadrgroupeg.store/sandisk-optimus-5100-nvme-ssd-1tb-m2-2280?path=108",
       "imageUrl": "https://elbadrgroupeg.store/image/cache/catalog/SanDisk/HF7r2vb4Cse2LRwgSAFcqLnpjX-250x250.png.webp",
+      "specs": {
+        "template": "opencart",
+        "pageCategory": "storage"
+      }
+    },
+    {
+      "retailerId": "elbadr",
+      "externalId": "8141",
+      "name": "SanDisk Optimus 5100 1TB NVMe SSD Tray – PCIe Gen 4.0 x4 M.2 2280, Up to 7,100 MB/s Read and 6,700 MB/s Write, nCache 4.0 (SDSP52100TCN-00160)",
+      "category": "storage",
+      "priceEgp": 7999,
+      "priceIsPlaceholder": false,
+      "originalPriceEgp": null,
+      "stockStatus": "in_stock",
+      "productUrl": "https://elbadrgroupeg.store/sandisk-optimus-5100-1tb-nvme-ssd-tray-m2-2280?path=108",
+      "imageUrl": "https://elbadrgroupeg.store/image/cache/catalog/SanDisk/sandisk-optimus-5100-1tb-tray-1-250x250.jpg.webp",
       "specs": {
         "template": "opencart",
         "pageCategory": "storage"
@@ -15295,7 +15311,7 @@
       "category": "storage",
       "priceEgp": 1499,
       "priceIsPlaceholder": false,
-      "originalPriceEgp": 3650,
+      "originalPriceEgp": 6900,
       "stockStatus": "out_of_stock",
       "productUrl": "https://elbadrgroupeg.store/xpg-gammix-s11-480gb-3d-nand-nvme-gen3x4-m-2-2280-solid-state-drive?path=108",
       "imageUrl": "https://elbadrgroupeg.store/image/cache/catalog/71PIWB+-PKL._SL1500_-250x250.jpg.webp",

@@ -1,5 +1,5 @@
 {
-  "capturedAt": "2026-12-15T22:35:53.118Z",
+  "capturedAt": "2026-12-17T09:13:29.286Z",
   "products": [
     {
       "retailerId": "alfrensia",
@@ -11598,6 +11598,22 @@
     },
     {
       "retailerId": "elbadr",
+      "externalId": "8137",
+      "name": "ASUS TUF Gaming LC III 360 ARGB LCD White Edition All-in-One Liquid CPU Cooler – 360 mm Radiator, 2.8-inch IPS LCD, Triple 120 mm ARGB Fans, AM5 / LGA 1851 / LGA 1700",
+      "category": "cooling",
+      "priceEgp": 7899,
+      "priceIsPlaceholder": false,
+      "originalPriceEgp": null,
+      "stockStatus": "in_stock",
+      "productUrl": "https://elbadrgroupeg.store/asus-tuf-gaming-lc-iii-360-argb-lcd-white-edition-aio?path=62",
+      "imageUrl": "https://elbadrgroupeg.store/image/cache/catalog/Asus/asus-tuf-gaming-lc-iii-360-argb-lcd-white-1-250x250.jpg.webp",
+      "specs": {
+        "template": "opencart",
+        "pageCategory": "cooling"
+      }
+    },
+    {
+      "retailerId": "elbadr",
       "externalId": "7059",
       "name": "ASUS TUF Gaming LC III 360 ARGB White Edition All-in-One Liquid CPU Cooler - 360mm Radiator, Triple 120mm ARGB Fans, High Airflow & Static Pressure Design, Efficient Pump for Optimal CPU Cooling Performance",
       "category": "cooling",
@@ -12131,7 +12147,7 @@
       "category": "cooling",
       "priceEgp": 1250,
       "priceIsPlaceholder": false,
-      "originalPriceEgp": null,
+      "originalPriceEgp": 6900,
       "stockStatus": "out_of_stock",
       "productUrl": "https://elbadrgroupeg.store/cooler-master-hyper-t200-cpu-air-cooler?path=62",
       "imageUrl": "https://elbadrgroupeg.store/image/cache/catalog/coolermaster/TQB4WmLzy7te1NFSawuEBUJeOfyMKCkDJJmrZkX9RYdhw2srpgR-250x250.jpg.webp",
@@ -13443,7 +13459,7 @@
       "category": "cooling",
       "priceEgp": 3250,
       "priceIsPlaceholder": false,
-      "originalPriceEgp": 3650,
+      "originalPriceEgp": 6900,
       "stockStatus": "in_stock",
       "productUrl": "https://elbadrgroupeg.store/corsair-ll120-rgb,-120mm-dual-light-loop-rgb-led-pwm-fan,-3-fan-pack-with-lighting-node-pro?path=62",
       "imageUrl": "https://elbadrgroupeg.store/image/cache/catalog/Corsair/X1rQ4vdLHD0sP0Qa6AdFLczW2m7eorYeLpv8jTlBZRn-250x250.png.webp",
@@ -14963,7 +14979,7 @@
       "category": "cooling",
       "priceEgp": 3000,
       "priceIsPlaceholder": false,
-      "originalPriceEgp": 3650,
+      "originalPriceEgp": 6900,
       "stockStatus": "out_of_stock",
       "productUrl": "https://elbadrgroupeg.store/lian-li-lancool-205-white-mid-tower-chassis-atx-tempered-glass-side-panel-magnetic-dust-filter-water-cooling-ready-side-ventilation-and-2x120mm-fan-pre-installed?path=25",
       "imageUrl": "https://elbadrgroupeg.store/image/cache/catalog/Lian-Li/pNfhUsB8ZXuHNikxQR2eVpjNAaRbOVdgdeREkby2wUABLOW5LRN5-250x250.jpg.webp",
@@ -15027,7 +15043,7 @@
       "category": "cooling",
       "priceEgp": 4500,
       "priceIsPlaceholder": false,
-      "originalPriceEgp": null,
+      "originalPriceEgp": 6900,
       "stockStatus": "out_of_stock",
       "productUrl": "https://elbadrgroupeg.store/lian-li-uni-fan-sl-infinity-120mm-rgb-1?path=62",
       "imageUrl": "https://elbadrgroupeg.store/image/cache/catalog/Lian-Li/arNmdWyWufbcvwBrlhNkEhog2a-250x250.png.webp",
@@ -16083,7 +16099,7 @@
       "category": "cooling",
       "priceEgp": 2299,
       "priceIsPlaceholder": false,
-      "originalPriceEgp": null,
+      "originalPriceEgp": 6900,
       "stockStatus": "in_stock",
       "productUrl": "https://elbadrgroupeg.store/thermalright-peerless-assassin-120-se-argb-dual-tower?path=62",
       "imageUrl": "https://elbadrgroupeg.store/image/cache/catalog/THERMALRIGHT/Zh4OeG1xiYFJyO5AtF4t2PYqMx-250x250.png.webp",
@@ -16179,7 +16195,7 @@
       "category": "cooling",
       "priceEgp": 2699,
       "priceIsPlaceholder": false,
-      "originalPriceEgp": 3650,
+      "originalPriceEgp": null,
       "stockStatus": "in_stock",
       "productUrl": "https://elbadrgroupeg.store/thermalright-phantom-spirit-120-se-argb-dual-tower?path=62",
       "imageUrl": "https://elbadrgroupeg.store/image/cache/catalog/thermaltake/NgrP4z447XbKwbKg9ISSiTx3JC-250x250.png.webp",
