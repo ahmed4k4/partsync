@@ -1,5 +1,5 @@
 {
-  "capturedAt": "2026-12-17T09:13:29.286Z",
+  "capturedAt": "2026-12-19T08:52:23.242Z",
   "products": [
     {
       "retailerId": "alfrensia",
@@ -3390,7 +3390,7 @@
       "category": "cpu",
       "priceEgp": 3500,
       "priceIsPlaceholder": false,
-      "originalPriceEgp": 6900,
+      "originalPriceEgp": 8200,
       "stockStatus": "out_of_stock",
       "productUrl": "https://elbadrgroupeg.store/cpu/amd-ryzen-5-3600",
       "imageUrl": "https://elbadrgroupeg.store/image/cache/catalog/19-113-569-Z08-250x250w.jpg.webp",
@@ -3484,7 +3484,7 @@
       "externalId": "8008",
       "name": "AMD Ryzen 5 5500F Tray – 6-Core 12-Thread Desktop CPU, 3.0 GHz Base / 4.4 GHz Boost, AM4 Socket, 65W TDP, PCIe 4.0 (Tray Version)",
       "category": "cpu",
-      "priceEgp": 5599,
+      "priceEgp": 5299,
       "priceIsPlaceholder": false,
       "originalPriceEgp": null,
       "stockStatus": "in_stock",
@@ -3598,7 +3598,7 @@
       "category": "cpu",
       "priceEgp": 6600,
       "priceIsPlaceholder": false,
-      "originalPriceEgp": 6900,
+      "originalPriceEgp": 8200,
       "stockStatus": "out_of_stock",
       "productUrl": "https://elbadrgroupeg.store/cpu/amd-ryzen-5-5600gt",
       "imageUrl": "https://elbadrgroupeg.store/image/cache/catalog/amd/VG2ZCGFARq4YDBl2QrPu6XnGat-250x250.png.webp",
@@ -3705,22 +3705,6 @@
     },
     {
       "retailerId": "elbadr",
-      "externalId": "6657",
-      "name": "AMD Ryzen 5 7600 MPK 6-Core 12-Thread Desktop Processor — Zen 4 (Raphael), 3.8GHz Base, Up to 5.1GHz Boost, 32MB L3 Cache, 65W TDP, AM5 Socket, DDR5-5200 Support, PCIe 5.0, Radeon Graphics, Unlocked",
-      "category": "cpu",
-      "priceEgp": 7999,
-      "priceIsPlaceholder": false,
-      "originalPriceEgp": null,
-      "stockStatus": "in_stock",
-      "productUrl": "https://elbadrgroupeg.store/cpu/amd-ryzen-5-7600-mpk",
-      "imageUrl": "https://elbadrgroupeg.store/image/cache/catalog/amd/wD9VTiRMj7cmHEq8tYUxOfVlm7-250x250.png.webp",
-      "specs": {
-        "template": "opencart",
-        "pageCategory": "cpu"
-      }
-    },
-    {
-      "retailerId": "elbadr",
       "externalId": "5086",
       "name": "AMD Ryzen 5 7600 Processor — AM5, Zen 4, 6 Core, 12 Thread, 3.8GHz, 5.1GHz Turbo, 32MB Cache, PCIe 5.0, 65W, CPU",
       "category": "cpu",
@@ -3729,6 +3713,22 @@
       "originalPriceEgp": 10650,
       "stockStatus": "out_of_stock",
       "productUrl": "https://elbadrgroupeg.store/cpu/amd-ryzen-5-7600-processor-am5,-zen-4,-6-core,-12-thread,-3.8ghz,-5.1ghz-turbo,-32mb-cache,-pcie-5.0,-65w,-cpu",
+      "imageUrl": "https://elbadrgroupeg.store/image/cache/catalog/amd/wD9VTiRMj7cmHEq8tYUxOfVlm7-250x250.png.webp",
+      "specs": {
+        "template": "opencart",
+        "pageCategory": "cpu"
+      }
+    },
+    {
+      "retailerId": "elbadr",
+      "externalId": "6657",
+      "name": "AMD Ryzen 5 7600 TRAY 6-Core 12-Thread Desktop Processor — Zen 4 (Raphael), 3.8GHz Base, Up to 5.1GHz Boost, 32MB L3 Cache, 65W TDP, AM5 Socket, DDR5-5200 Support, PCIe 5.0, Radeon Graphics, Unlocked",
+      "category": "cpu",
+      "priceEgp": 7999,
+      "priceIsPlaceholder": false,
+      "originalPriceEgp": null,
+      "stockStatus": "in_stock",
+      "productUrl": "https://elbadrgroupeg.store/cpu/amd-ryzen-5-7600-tray",
       "imageUrl": "https://elbadrgroupeg.store/image/cache/catalog/amd/wD9VTiRMj7cmHEq8tYUxOfVlm7-250x250.png.webp",
       "specs": {
         "template": "opencart",
@@ -3788,7 +3788,7 @@
       "externalId": "6536",
       "name": "AMD Ryzen 5 8400F (4.2 GHz) — Ryzen 5 8000 Series 6-Core, 12-Threads, Socket AM5, 65W Processor | Tray",
       "category": "cpu",
-      "priceEgp": 5650,
+      "priceEgp": 5350,
       "priceIsPlaceholder": false,
       "originalPriceEgp": null,
       "stockStatus": "in_stock",
@@ -5212,7 +5212,7 @@
       "externalId": "6169",
       "name": "Intel Core Ultra 5 225 CPU – 10 Cores, Up to 4.2GHz, 20MB Cache, LGA 1851 Socket",
       "category": "cpu",
-      "priceEgp": 9200,
+      "priceEgp": 11099,
       "priceIsPlaceholder": false,
       "originalPriceEgp": null,
       "stockStatus": "in_stock",
@@ -5257,15 +5257,47 @@
     },
     {
       "retailerId": "elbadr",
+      "externalId": "5987",
+      "name": "Intel Core Ultra 5 245K - Core Ultra 5 (Series 2) Arrow Lake 14-Core (6P+8E), LGA 1851, 125W Desktop Processor - BX80768245K",
+      "category": "cpu",
+      "priceEgp": 12299,
+      "priceIsPlaceholder": false,
+      "originalPriceEgp": null,
+      "stockStatus": "in_stock",
+      "productUrl": "https://elbadrgroupeg.store/cpu/intel-core-ultra-5-245k",
+      "imageUrl": "https://elbadrgroupeg.store/image/cache/catalog/Intel/MZ9sd2LiPoEUE4RLPmuHPiJiPIgsTz32rKJ2b1yjvo-250x250.png.webp",
+      "specs": {
+        "template": "opencart",
+        "pageCategory": "cpu"
+      }
+    },
+    {
+      "retailerId": "elbadr",
       "externalId": "7801",
       "name": "Intel Core Ultra 5 245K Desktop Processor Tray – 14 Cores, Up to 5.2 GHz, DDR5-6400",
       "category": "cpu",
-      "priceEgp": 11099,
+      "priceEgp": 9499,
       "priceIsPlaceholder": false,
       "originalPriceEgp": null,
       "stockStatus": "in_stock",
       "productUrl": "https://elbadrgroupeg.store/cpu/intel-core-ultra-5-245k-arrow-lake-cpu",
       "imageUrl": "https://elbadrgroupeg.store/image/cache/catalog/Intel/fMKClLnhuWvRuNyZLjkT8vdFEQD9pHczK9RjYSP5Xt-250x250.png.webp",
+      "specs": {
+        "template": "opencart",
+        "pageCategory": "cpu"
+      }
+    },
+    {
+      "retailerId": "elbadr",
+      "externalId": "5986",
+      "name": "Intel Core Ultra 5 245KF - Core Ultra 5 (Series 2) Arrow Lake 14-Core (6P+8E), LGA 1851, 125W Desktop Processor - BX80768245KF",
+      "category": "cpu",
+      "priceEgp": 11299,
+      "priceIsPlaceholder": false,
+      "originalPriceEgp": null,
+      "stockStatus": "in_stock",
+      "productUrl": "https://elbadrgroupeg.store/cpu/intel-core-ultra-5-245kf",
+      "imageUrl": "https://elbadrgroupeg.store/image/cache/catalog/Intel/8OG194Y8Gp6GgN7Fqtzu0rfQ0hrO4TkwxhgiYnt3oR-250x250.png.webp",
       "specs": {
         "template": "opencart",
         "pageCategory": "cpu"
@@ -5471,7 +5503,7 @@
       "priceEgp": 15000,
       "priceIsPlaceholder": false,
       "originalPriceEgp": null,
-      "stockStatus": "in_stock",
+      "stockStatus": "out_of_stock",
       "productUrl": "https://elbadrgroupeg.store/kingston-fury-beast-32gb-kf436c18bb2a-32?path=18",
       "imageUrl": "https://elbadrgroupeg.store/image/cache/catalog/Kingston/YklIUpbCbItWpJ6FEpdxdxg85X-250x250.png.webp",
       "specs": {
@@ -5487,7 +5519,7 @@
       "priceEgp": 28500,
       "priceIsPlaceholder": false,
       "originalPriceEgp": null,
-      "stockStatus": "in_stock",
+      "stockStatus": "out_of_stock",
       "productUrl": "https://elbadrgroupeg.store/kingston-fury-beast-64gb-2x32gb-kf436c18bb2ak2-64?path=18",
       "imageUrl": "https://elbadrgroupeg.store/image/cache/catalog/Kingston/JQjqlywDIU3UBv5LFfkwSFfLhA-250x250.png.webp",
       "specs": {

@@ -1,5 +1,5 @@
 {
-  "capturedAt": "2026-12-17T09:13:29.286Z",
+  "capturedAt": "2026-12-19T08:52:23.242Z",
   "products": [
     {
       "retailerId": "alfrensia",
@@ -14906,7 +14906,7 @@
       "category": "case",
       "priceEgp": 4100,
       "priceIsPlaceholder": false,
-      "originalPriceEgp": 6900,
+      "originalPriceEgp": 8200,
       "stockStatus": "out_of_stock",
       "productUrl": "https://elbadrgroupeg.store/corsair-graphite-series-760t-full-tower-windowed-case-black?path=25",
       "imageUrl": "https://elbadrgroupeg.store/image/cache/catalog/760T_three_quarter_hero_up_blk-250x250h.png.webp",
@@ -15642,7 +15642,7 @@
       "category": "case",
       "priceEgp": 5000,
       "priceIsPlaceholder": false,
-      "originalPriceEgp": 6900,
+      "originalPriceEgp": null,
       "stockStatus": "out_of_stock",
       "productUrl": "https://elbadrgroupeg.store/darkflash-dy460-atx-pc-case-black?path=25",
       "imageUrl": "https://elbadrgroupeg.store/image/cache/catalog/darkFlash/tOMjpy5ynuXQAyvotQaWpZ0MKs-250x250.png.webp",
@@ -15658,7 +15658,7 @@
       "category": "case",
       "priceEgp": 5300,
       "priceIsPlaceholder": false,
-      "originalPriceEgp": null,
+      "originalPriceEgp": 8200,
       "stockStatus": "out_of_stock",
       "productUrl": "https://elbadrgroupeg.store/darkflash-dy460-atx-pc-case-white?path=25",
       "imageUrl": "https://elbadrgroupeg.store/image/cache/catalog/darkFlash/TWTqmx5quBgLr5q1rKn33UD7Zf-250x250.png.webp",
@@ -16026,7 +16026,7 @@
       "category": "case",
       "priceEgp": 3500,
       "priceIsPlaceholder": false,
-      "originalPriceEgp": 6900,
+      "originalPriceEgp": null,
       "stockStatus": "out_of_stock",
       "productUrl": "https://elbadrgroupeg.store/gamdias-aura-gc2-elite-mid-tower?path=25",
       "imageUrl": "https://elbadrgroupeg.store/image/cache/catalog/GAMDIAS/m0n7GQcx2pEgnUVhZpKrOqYLVm-250x250.png.webp",
@@ -16789,6 +16789,38 @@
     },
     {
       "retailerId": "elbadr",
+      "externalId": "8049",
+      "name": "JONSBO ZA-120B Black 120mm 5V ARGB PWM Case Fan — 700-2400 RPM, 62.40 CFM, 37.3 dB(A), PWM 4-pin + ARGB 3-pin",
+      "category": "case",
+      "priceEgp": 650,
+      "priceIsPlaceholder": false,
+      "originalPriceEgp": null,
+      "stockStatus": "in_stock",
+      "productUrl": "https://elbadrgroupeg.store/jonsbo-za-120b-black-120mm-argb-pwm-case-fan?path=62",
+      "imageUrl": "https://elbadrgroupeg.store/image/cache/catalog/JONSBO/PzCtKlUBxoP1SZiFOJHqZTxq66I2RK4usMFr4X-250x250.jpg.webp",
+      "specs": {
+        "template": "opencart",
+        "pageCategory": "cooling"
+      }
+    },
+    {
+      "retailerId": "elbadr",
+      "externalId": "8050",
+      "name": "JONSBO ZA-120W White 120mm 5V ARGB PWM Case Fan — 700-2400 RPM, 62.40 CFM, 37.3 dB(A), PWM 4-pin + ARGB 3-pin",
+      "category": "case",
+      "priceEgp": 650,
+      "priceIsPlaceholder": false,
+      "originalPriceEgp": null,
+      "stockStatus": "in_stock",
+      "productUrl": "https://elbadrgroupeg.store/jonsbo-za-120w-white-120mm-argb-pwm-case-fan?path=62",
+      "imageUrl": "https://elbadrgroupeg.store/image/cache/catalog/JONSBO/edwX1ZLkZ2ndypFYPNIWhjVjkuMg15vYIRSpeO-250x250.jpg.webp",
+      "specs": {
+        "template": "opencart",
+        "pageCategory": "cooling"
+      }
+    },
+    {
+      "retailerId": "elbadr",
       "externalId": "8041",
       "name": "JONSBO ZA-360BR Black 360mm Triple-Fan 5V ARGB PWM Case Fan — 700-1800 RPM, 44.58 CFM, 31.6 dB(A), PWM 4-pin + ARGB 3-pin",
       "category": "case",
@@ -16798,6 +16830,22 @@
       "stockStatus": "in_stock",
       "productUrl": "https://elbadrgroupeg.store/jonsbo-za-360br-black-360mm-triple-fan-argb-pwm-case-fan?path=62",
       "imageUrl": "https://elbadrgroupeg.store/image/cache/catalog/JONSBO/uPepCvWeTyFdEFVIW4Qrf610WGQYXlaA3EZ3G4-250x250.jpg.webp",
+      "specs": {
+        "template": "opencart",
+        "pageCategory": "cooling"
+      }
+    },
+    {
+      "retailerId": "elbadr",
+      "externalId": "8051",
+      "name": "JONSBO ZA-360WR White 360mm Triple-Fan 5V ARGB PWM Case Fan — 700-1800 RPM, 44.58 CFM, 31.6 dB(A), PWM 4-pin + ARGB 3-pin",
+      "category": "case",
+      "priceEgp": 2199,
+      "priceIsPlaceholder": false,
+      "originalPriceEgp": null,
+      "stockStatus": "in_stock",
+      "productUrl": "https://elbadrgroupeg.store/jonsbo-za-360wr-white-360mm-triple-fan-argb-pwm-case-fan?path=62",
+      "imageUrl": "https://elbadrgroupeg.store/image/cache/catalog/JONSBO/HRu43HBjLIY2VMkYeqTPbLbd7vuBCu3XgdO8Yp-250x250.jpg.webp",
       "specs": {
         "template": "opencart",
         "pageCategory": "cooling"
@@ -17706,7 +17754,7 @@
       "category": "case",
       "priceEgp": 1950,
       "priceIsPlaceholder": false,
-      "originalPriceEgp": 6900,
+      "originalPriceEgp": 8200,
       "stockStatus": "out_of_stock",
       "productUrl": "https://elbadrgroupeg.store/nzxt-h200-mini-itx-pc-gaming-case-tempered-glass-panel-all-steel-construction-enhanced-cable-management-system-water-cooling-ready-white-black?path=25",
       "imageUrl": "https://elbadrgroupeg.store/image/cache/catalog/large_5c2fffc8e8cc5bf9-250x250.jpg.webp",
@@ -19131,7 +19179,7 @@
       "priceEgp": 4500,
       "priceIsPlaceholder": false,
       "originalPriceEgp": null,
-      "stockStatus": "out_of_stock",
+      "stockStatus": "in_stock",
       "productUrl": "https://elbadrgroupeg.store/xpg-invader-x-btf?path=25",
       "imageUrl": "https://elbadrgroupeg.store/image/cache/catalog/XPG/f0BfvXC012dVrgIZ0ngnnktsHZ-250x250.png.webp",
       "specs": {

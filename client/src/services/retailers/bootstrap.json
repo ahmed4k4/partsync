@@ -1,5 +1,5 @@
 {
-  "capturedAt": "2026-12-17T09:13:29.286Z",
+  "capturedAt": "2026-12-19T08:52:23.242Z",
   "source": "bootstrap subset of retailer_snapshot.json (6 cheapest in-stock listings per category)",
   "retailers": [
     "elbadr",
@@ -379,7 +379,7 @@
       "externalId": "5156",
       "name": "TEAMGROUP 8GB (1X8GB) DDR4 3200MHZ —T-Force Delta RGB Series Black Gaming Desktop Memory - TF3D48G3200HC16C01",
       "category": "ram",
-      "priceEgp": 4000,
+      "priceEgp": 4250,
       "priceIsPlaceholder": false,
       "originalPriceEgp": null,
       "stockStatus": "in_stock",
@@ -600,6 +600,38 @@
     },
     {
       "retailerId": "elbadr",
+      "externalId": "8049",
+      "name": "JONSBO ZA-120B Black 120mm 5V ARGB PWM Case Fan — 700-2400 RPM, 62.40 CFM, 37.3 dB(A), PWM 4-pin + ARGB 3-pin",
+      "category": "case",
+      "priceEgp": 650,
+      "priceIsPlaceholder": false,
+      "originalPriceEgp": null,
+      "stockStatus": "in_stock",
+      "productUrl": "https://elbadrgroupeg.store/jonsbo-za-120b-black-120mm-argb-pwm-case-fan?path=62",
+      "imageUrl": "https://elbadrgroupeg.store/image/cache/catalog/JONSBO/PzCtKlUBxoP1SZiFOJHqZTxq66I2RK4usMFr4X-250x250.jpg.webp",
+      "specs": {
+        "template": "opencart",
+        "pageCategory": "cooling"
+      }
+    },
+    {
+      "retailerId": "elbadr",
+      "externalId": "8050",
+      "name": "JONSBO ZA-120W White 120mm 5V ARGB PWM Case Fan — 700-2400 RPM, 62.40 CFM, 37.3 dB(A), PWM 4-pin + ARGB 3-pin",
+      "category": "case",
+      "priceEgp": 650,
+      "priceIsPlaceholder": false,
+      "originalPriceEgp": null,
+      "stockStatus": "in_stock",
+      "productUrl": "https://elbadrgroupeg.store/jonsbo-za-120w-white-120mm-argb-pwm-case-fan?path=62",
+      "imageUrl": "https://elbadrgroupeg.store/image/cache/catalog/JONSBO/edwX1ZLkZ2ndypFYPNIWhjVjkuMg15vYIRSpeO-250x250.jpg.webp",
+      "specs": {
+        "template": "opencart",
+        "pageCategory": "cooling"
+      }
+    },
+    {
+      "retailerId": "elbadr",
       "externalId": "5687",
       "name": "XPG Vento 120 ARGB Case Fan/Cooler for PC — 9 LEDs, 1200 RPM, 45.3 CFM Fan Airflow - Black",
       "category": "case",
@@ -641,38 +673,6 @@
       "stockStatus": "in_stock",
       "productUrl": "https://elbadrgroupeg.store/xpg-hurricane-120mm-argb-white?path=62",
       "imageUrl": "https://elbadrgroupeg.store/image/cache/catalog/XPG/rNUUfkoSESXqr786nB3m85L91Z-250x250.png.webp",
-      "specs": {
-        "template": "opencart",
-        "pageCategory": "cooling"
-      }
-    },
-    {
-      "retailerId": "elbadr",
-      "externalId": "4954",
-      "name": "Cooler Master Mobius 120P ARGB High Performance Interconnecting Ring Blade Fan, PWM 2400rpm, Loop Dynamic Bearing, ARGB Customizable LEDs for PC Case, Liquid and Air Cooler",
-      "category": "case",
-      "priceEgp": 1199,
-      "priceIsPlaceholder": false,
-      "originalPriceEgp": null,
-      "stockStatus": "in_stock",
-      "productUrl": "https://elbadrgroupeg.store/cooler-master-mobius-120p-argb-high-performance-interconnecting-ring-blade-fan,-pwm-2400rpm,-loop-dynamic-bearing,-argb-customizable-leds-for-pc-case,-liquid-and-air-cooler?path=62",
-      "imageUrl": "https://elbadrgroupeg.store/image/cache/catalog/coolermaster/Cpnh8J7ochct5KJ8UTgeiFWrTR-250x250.png.webp",
-      "specs": {
-        "template": "opencart",
-        "pageCategory": "cooling"
-      }
-    },
-    {
-      "retailerId": "elbadr",
-      "externalId": "6071",
-      "name": "Antec Connect C120R Reverse ARGB PWM Case Fan Black 3PK — Black, 5 Blade, 1800rpm, 43.2CFM, 27.2dBA, Hydraulic Bearing, 4-Pin",
-      "category": "case",
-      "priceEgp": 1250,
-      "priceIsPlaceholder": false,
-      "originalPriceEgp": null,
-      "stockStatus": "in_stock",
-      "productUrl": "https://elbadrgroupeg.store/antec-connect-c120r-reverse-argb?path=62",
-      "imageUrl": "https://elbadrgroupeg.store/image/cache/catalog/Antec/0g8Mq9y5ionwUlxaPkS834AbIV-250x250.png.webp",
       "specs": {
         "template": "opencart",
         "pageCategory": "cooling"
