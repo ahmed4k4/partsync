@@ -1,5 +1,5 @@
 {
-  "capturedAt": "2026-12-19T08:52:23.242Z",
+  "capturedAt": "2026-12-21T10:01:59.552Z",
   "products": [
     {
       "retailerId": "alfrensia",
@@ -81,7 +81,7 @@
       "externalId": "aerocool-lux-550w-80-plus-broze-power-supply",
       "name": "AeroCool LUX 550W 80 Plus Broze Power Supply",
       "category": "psu",
-      "priceEgp": 1908,
+      "priceEgp": 1699,
       "originalPriceEgp": null,
       "stockStatus": "unknown",
       "productUrl": "https://alfrensia.com/en/product/aerocool-lux-550w-80-plus-broze-power-supply/",
@@ -2133,6 +2133,21 @@
     },
     {
       "retailerId": "alfrensia",
+      "externalId": "gamdias-aura-gc1-elite-fixed-rgb-tempered-glass-white-mid-tower-case-combo-with-650w-80-plus-bronze-power-supply",
+      "name": "Gamdias Aura GC1 Elite Fixed RGB Tempered Glass White Mid Tower Case Combo with 650W 80 Plus Bronze Power Supply",
+      "category": "psu",
+      "priceEgp": 3338,
+      "originalPriceEgp": null,
+      "stockStatus": "unknown",
+      "productUrl": "https://alfrensia.com/en/product/gamdias-aura-gc1-elite-fixed-rgb-tempered-glass-white-mid-tower-case-combo-with-650w-80-plus-bronze-power-supply/",
+      "imageUrl": "https://alfrensia.com/wp-content/uploads/2026/09/Gamdias-Aura-GC1-Elite-Fixed-RGB-Tempered-Glass-White-Mid-Tower-Case-Combo-with-650W-80-Plus-Bronze-Power-Supply.webp",
+      "specs": {
+        "template": "woocommerce-store-api",
+        "categorySource": "url"
+      }
+    },
+    {
+      "retailerId": "alfrensia",
       "externalId": "gamdias-aura-gp750-power-supply",
       "name": "Gamdias Aura GP750 Power Supply",
       "category": "psu",
@@ -4083,6 +4098,51 @@
     },
     {
       "retailerId": "alfrensia",
+      "externalId": "xigmatek-blast-ii-mid-tower-case-with-4x-argb-pwm-fans-and-valkyrie-750w-80-plus-bronze-atx-3-1-power-supply-combo",
+      "name": "Xigmatek Blast II Mid Tower Case With 4x ARGB PWM Fans And Valkyrie 750W 80 Plus Bronze ATX 3.1 Power Supply Combo",
+      "category": "psu",
+      "priceEgp": 4500,
+      "originalPriceEgp": null,
+      "stockStatus": "unknown",
+      "productUrl": "https://alfrensia.com/en/product/xigmatek-blast-ii-mid-tower-case-with-4x-argb-pwm-fans-and-valkyrie-750w-80-plus-bronze-atx-3-1-power-supply-combo/",
+      "imageUrl": "https://alfrensia.com/wp-content/uploads/2026/11/Xigmatek-Blast-II-Mid-Tower-Case-With-4x-ARGB-PWM-Fans-And-Valkyrie-750W-80-Plus-Bronze-ATX-3.1-Power-Supply-Combo.webp",
+      "specs": {
+        "template": "woocommerce-store-api",
+        "categorySource": "url"
+      }
+    },
+    {
+      "retailerId": "alfrensia",
+      "externalId": "xigmatek-crystal-storm-arctic-v2-e-atx-420mm-gpu-360mm-radiator-mid-tower-case-with-750w-80-plus-power-supply-combo",
+      "name": "Xigmatek Crystal Storm Arctic V2 E-ATX 420mm GPU 360mm Radiator Mid Tower Case With Valkyrie 750W 80 Plus Bronze ATX 3.1 Power Supply Combo",
+      "category": "psu",
+      "priceEgp": 5250,
+      "originalPriceEgp": null,
+      "stockStatus": "unknown",
+      "productUrl": "https://alfrensia.com/en/product/xigmatek-crystal-storm-arctic-v2-e-atx-420mm-gpu-360mm-radiator-mid-tower-case-with-750w-80-plus-power-supply-combo/",
+      "imageUrl": "https://alfrensia.com/wp-content/uploads/2026/10/Xigmatek-Crystal-Storm-Arctic-V2-E-ATX-420mm-GPU-360mm-Radiator-Mid-Tower-Case-With-750W-80-Plus-Power-Supply-Combo.webp",
+      "specs": {
+        "template": "woocommerce-store-api",
+        "categorySource": "url"
+      }
+    },
+    {
+      "retailerId": "alfrensia",
+      "externalId": "xigmatek-crystal-storm-v2-e-atx-420mm-gpu-360mm-radiator-mid-tower-case-with-850w-80-plus-bronze-power-supply-combo",
+      "name": "Xigmatek Crystal Storm V2 E-ATX 420mm GPU 360mm Radiator Mid Tower Case With Valkyrie 850W 80 Plus Bronze ATX 3.1 Power Supply Combo",
+      "category": "psu",
+      "priceEgp": 5699,
+      "originalPriceEgp": null,
+      "stockStatus": "unknown",
+      "productUrl": "https://alfrensia.com/en/product/xigmatek-crystal-storm-v2-e-atx-420mm-gpu-360mm-radiator-mid-tower-case-with-850w-80-plus-bronze-power-supply-combo/",
+      "imageUrl": "https://alfrensia.com/wp-content/uploads/2026/10/Xigmatek-Crystal-Storm-V2-E-ATX-420mm-GPU-360mm-Radiator-Mid-Tower-Case-With-850W-80-Plus-Bronze-Power-Supply-Combo.webp",
+      "specs": {
+        "template": "woocommerce-store-api",
+        "categorySource": "url"
+      }
+    },
+    {
+      "retailerId": "alfrensia",
       "externalId": "xigmatek-fury-1100w-80-gold-full-modular-power-supply",
       "name": "Xigmatek Fury 1100W 80+ Gold Full Modular Power Supply",
       "category": "psu",
@@ -4581,8 +4641,8 @@
       "externalId": "xpg-core-reactor-ii-ve-750w-80-plus-gold-fully-modular-power-supply",
       "name": "Xpg Core Reactor II VE 750W 80 Plus Gold ATX3.1 Fully Modular Power Supply",
       "category": "psu",
-      "priceEgp": 4499,
-      "originalPriceEgp": 5100,
+      "priceEgp": 5100,
+      "originalPriceEgp": null,
       "stockStatus": "unknown",
       "productUrl": "https://alfrensia.com/en/product/xpg-core-reactor-ii-ve-750w-80-plus-gold-fully-modular-power-supply/",
       "imageUrl": "https://alfrensia.com/wp-content/uploads/2024/09/Xpg-Core-Reactor-II-VE-850W-80-Plus-Gold-Fully-Modular-Power-Supply3.jpg",
@@ -4716,8 +4776,8 @@
       "externalId": "xpg-probe-700w-80-plus-bronze-power-supply",
       "name": "Xpg Probe 700w 80 Plus Bronze Power Supply",
       "category": "psu",
-      "priceEgp": 2349,
-      "originalPriceEgp": 2800,
+      "priceEgp": 2800,
+      "originalPriceEgp": null,
       "stockStatus": "unknown",
       "productUrl": "https://alfrensia.com/en/product/xpg-probe-700w-80-plus-bronze-power-supply/",
       "imageUrl": "https://alfrensia.com/wp-content/uploads/2025/05/Xpg-Probe-700w-80-Plus-Bronze-Power-Supply-5.webp",
@@ -4791,8 +4851,8 @@
       "externalId": "xpg-pylon-ii-750w-80-plus-bronze-atx-3-1-power-supply",
       "name": "Xpg Pylon II 750W 80 Plus Bronze Atx 3.1 Power Supply",
       "category": "psu",
-      "priceEgp": 3199,
-      "originalPriceEgp": 3700,
+      "priceEgp": 3700,
+      "originalPriceEgp": null,
       "stockStatus": "unknown",
       "productUrl": "https://alfrensia.com/en/product/xpg-pylon-ii-750w-80-plus-bronze-atx-3-1-power-supply/",
       "imageUrl": "https://alfrensia.com/wp-content/uploads/2025/08/Xpg-Pylon-II-750W-80-Plus-Bronze-Atx-3.1-Power-Supply-1.webp",
@@ -5464,7 +5524,7 @@
       "category": "psu",
       "priceEgp": 14500,
       "priceIsPlaceholder": false,
-      "originalPriceEgp": 8200,
+      "originalPriceEgp": 2500,
       "stockStatus": "out_of_stock",
       "productUrl": "https://elbadrgroupeg.store/corsair-ax1500i-digital-atx-psu?path=57",
       "imageUrl": "https://elbadrgroupeg.store/image/cache/catalog/17-139-079-Z98-250x250w.jpg.webp",
@@ -6072,7 +6132,7 @@
       "category": "psu",
       "priceEgp": 3999,
       "priceIsPlaceholder": false,
-      "originalPriceEgp": 8200,
+      "originalPriceEgp": 2500,
       "stockStatus": "out_of_stock",
       "productUrl": "https://elbadrgroupeg.store/evga-700-gd-100-gd-0700-v2?path=57",
       "imageUrl": "https://elbadrgroupeg.store/image/cache/catalog/EVGA/gMh5zP0VKjfXCTGPEHycD3N7oj-250x250.png.webp",
@@ -7192,7 +7252,7 @@
       "category": "psu",
       "priceEgp": 1550,
       "priceIsPlaceholder": false,
-      "originalPriceEgp": 8200,
+      "originalPriceEgp": 2500,
       "stockStatus": "out_of_stock",
       "productUrl": "https://elbadrgroupeg.store/thermaltake-power-supply-atx-650w-12cm-lite-power-black?path=57",
       "imageUrl": "https://elbadrgroupeg.store/image/cache/catalog/51M-OPjzNhL-250x250.jpg.webp",

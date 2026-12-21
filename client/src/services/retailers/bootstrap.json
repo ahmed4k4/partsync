@@ -1,5 +1,5 @@
 {
-  "capturedAt": "2026-12-19T08:52:23.242Z",
+  "capturedAt": "2026-12-21T10:01:59.552Z",
   "source": "bootstrap subset of retailer_snapshot.json (6 cheapest in-stock listings per category)",
   "retailers": [
     "elbadr",
@@ -215,22 +215,6 @@
       }
     },
     {
-      "retailerId": "elbadr",
-      "externalId": "5951",
-      "name": "GAMDIAS CHIONE M4-240 ELITE COOLING POWER — Rotatable 2.1 LCD Display, Patented in-line PWM Pump, Optimized Copper Base, ARGB Motherboard Sync, Support LGA 1700 / AM5",
-      "category": "motherboard",
-      "priceEgp": 3250,
-      "priceIsPlaceholder": false,
-      "originalPriceEgp": null,
-      "stockStatus": "in_stock",
-      "productUrl": "https://elbadrgroupeg.store/gamdias-chione-m4-240?path=62",
-      "imageUrl": "https://elbadrgroupeg.store/image/cache/catalog/GAMDIAS/pdiQ4c3CkoYCMGM8UUxU9tKIFk-250x250.png.webp",
-      "specs": {
-        "template": "opencart",
-        "pageCategory": "cooling"
-      }
-    },
-    {
       "retailerId": "elnekhely",
       "externalId": "3464",
       "name": "MSI A520M-A PRO AMD AM4 Micro-ATX Motherboard",
@@ -280,18 +264,34 @@
     },
     {
       "retailerId": "elbadr",
-      "externalId": "5952",
-      "name": "GAMDIAS AURA GL360 V2 PERFORMANCE ARGB LIQUID COOLER — Hidden Cable Routing, 30 Built-in Lighting Effects, Motherboard Sync ARGB, Hydraulic PWM Fans, Fully Rotatable Pump Housing, Support LGA 1700 / AM5",
+      "externalId": "4921",
+      "name": "GIGABYTE H610M K DDR5 LGA1700 MOTHERBOARD PCIe 4.0 Design, Gen3 x4 M.2 ,GbE LAN ,Anti-Sulfur Resistor, Smart Fan 6",
       "category": "motherboard",
-      "priceEgp": 3800,
+      "priceEgp": 3850,
       "priceIsPlaceholder": false,
       "originalPriceEgp": null,
       "stockStatus": "in_stock",
-      "productUrl": "https://elbadrgroupeg.store/gamdias-aura-gl360-v2?path=62",
-      "imageUrl": "https://elbadrgroupeg.store/image/cache/catalog/GAMDIAS/2h5WHjfzsOK7Yl9jL3gf7lbseg-250x250.png.webp",
+      "productUrl": "https://elbadrgroupeg.store/gigabyte-h610m-k-ddr5-lga1700-motherboard-pcie-4-0-design-gen3-x4-m-2-gbe-lan-anti-sulfur-resistor-smart-fan-6?path=33",
+      "imageUrl": "https://elbadrgroupeg.store/image/cache/catalog/Gigabyte/LvPUqGyHD343RZ2Yy0wVhBjxNj3sKK-250x250.png.webp",
       "specs": {
         "template": "opencart",
-        "pageCategory": "cooling"
+        "pageCategory": "motherboard"
+      }
+    },
+    {
+      "retailerId": "elbadr",
+      "externalId": "5633",
+      "name": "MSI B450M-A PRO MAX II Motherboard — mATX, Supports AMD 5000/4000/3000/2000/1000 Series AM4 Processors, M.2, SATA 6G, USB 3.2 Gen 1, DDR4, HDMI/DVI, 2.5Gbps LAN",
+      "category": "motherboard",
+      "priceEgp": 3899,
+      "priceIsPlaceholder": false,
+      "originalPriceEgp": null,
+      "stockStatus": "in_stock",
+      "productUrl": "https://elbadrgroupeg.store/msi-b450m-a-pro-max-ii-motherboard?path=33",
+      "imageUrl": "https://elbadrgroupeg.store/image/cache/catalog/MSI/olOEHMZXjTnepe6NZrZUi2qY8i-250x250.png.webp",
+      "specs": {
+        "template": "opencart",
+        "pageCategory": "motherboard"
       }
     },
     {

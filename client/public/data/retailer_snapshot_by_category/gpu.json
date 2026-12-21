@@ -1,5 +1,5 @@
 {
-  "capturedAt": "2026-12-19T08:52:23.242Z",
+  "capturedAt": "2026-12-21T10:01:59.552Z",
   "products": [
     {
       "retailerId": "alfrensia",
@@ -9311,7 +9311,7 @@
       "category": "gpu",
       "priceEgp": 16000,
       "priceIsPlaceholder": false,
-      "originalPriceEgp": 8200,
+      "originalPriceEgp": 2500,
       "stockStatus": "out_of_stock",
       "productUrl": "https://elbadrgroupeg.store/gigabyte-rtx-3060-gaming-oc-12g-graphics-card-3-x-windforce-fans-12gb-192-bit-gddr6?path=24",
       "imageUrl": "https://elbadrgroupeg.store/image/cache/catalog/Gigabyte/j1rM6SL67648uzSYqNyYjIDEqMoSf4CSyNGEVar-250x250w.jpg.webp",
@@ -10239,7 +10239,7 @@
       "category": "gpu",
       "priceEgp": 84500,
       "priceIsPlaceholder": false,
-      "originalPriceEgp": 8200,
+      "originalPriceEgp": 2500,
       "stockStatus": "out_of_stock",
       "productUrl": "https://elbadrgroupeg.store/pny-nvidia-rtx-a4000?path=24",
       "imageUrl": "https://elbadrgroupeg.store/image/cache/catalog/PNY/rQYFvi8hyA7WpcP7IHGE0CEEaD-250x250.png.webp",

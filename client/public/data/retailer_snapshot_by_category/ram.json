@@ -1,5 +1,5 @@
 {
-  "capturedAt": "2026-12-19T08:52:23.242Z",
+  "capturedAt": "2026-12-21T10:01:59.552Z",
   "products": [
     {
       "retailerId": "alfrensia",
@@ -5170,7 +5170,7 @@
       "originalPriceEgp": null,
       "stockStatus": "unknown",
       "productUrl": "https://alfrensia.com/en/product/lexar-8gb-ddr4-3200mhz-desktop-memory/",
-      "imageUrl": "https://alfrensia.com/wp-content/uploads/2024/04/1-7.jpg",
+      "imageUrl": "https://alfrensia.com/wp-content/uploads/2025/01/Lexar-8Gb-DDR4-3200Mhz-Desktop-Memory.webp",
       "specs": {
         "template": "woocommerce-store-api",
         "categorySource": "url"
@@ -6854,7 +6854,7 @@
       "category": "ram",
       "priceEgp": 2750,
       "priceIsPlaceholder": false,
-      "originalPriceEgp": 8200,
+      "originalPriceEgp": 2500,
       "stockStatus": "out_of_stock",
       "productUrl": "https://elbadrgroupeg.store/corsair-vengeance-rgb-pro-16gb-2-x-8gb-ddr4-3600-desktop-memory?path=18",
       "imageUrl": "https://elbadrgroupeg.store/image/cache/catalog/20-236-415-Z01-250x250w.jpg.webp",
@@ -7094,7 +7094,7 @@
       "category": "ram",
       "priceEgp": 1800,
       "priceIsPlaceholder": false,
-      "originalPriceEgp": 8200,
+      "originalPriceEgp": 2500,
       "stockStatus": "out_of_stock",
       "productUrl": "https://elbadrgroupeg.store/gigabyte-16gb-2-x-8gb-288-pin-ddr4-sdram-ddr4-2666-pc4-21300-desktop-memory-model-gp-gr26c16s8k2hu416?path=18",
       "imageUrl": "https://elbadrgroupeg.store/image/cache/catalog/2018091815022986_big-250x250w.png.webp",
