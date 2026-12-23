@@ -1,5 +1,5 @@
 {
-  "capturedAt": "2026-12-21T10:01:59.552Z",
+  "capturedAt": "2026-12-23T09:30:37.166Z",
   "source": "bootstrap subset of retailer_snapshot.json (6 cheapest in-stock listings per category)",
   "retailers": [
     "elbadr",
@@ -367,7 +367,7 @@
       "priceIsPlaceholder": false,
       "originalPriceEgp": null,
       "stockStatus": "in_stock",
-      "productUrl": "https://elbadrgroupeg.store/msi-gt-730-4gb-ddr3-pci-express-2.0-x16?path=24",
+      "productUrl": "https://elbadrgroupeg.store/msi-gt-730-4gb-ddr3-pci-express-2-0-x16?path=24",
       "imageUrl": "https://elbadrgroupeg.store/image/cache/catalog/MSI/ju2fzPJF2RwMUc1hebyfI2fN5S-250x250.png.webp",
       "specs": {
         "template": "opencart",
@@ -424,6 +424,22 @@
     },
     {
       "retailerId": "elbadr",
+      "externalId": "8023",
+      "name": "Apacer AS2280P4 256GB M.2 NVMe SSD – PCIe Gen3 x4, Up to 2100MB/s Read, Up to 1000MB/s Write, 3D TLC NAND, 200TBW (AP256GAS2280P4-1)",
+      "category": "storage",
+      "priceEgp": 2299,
+      "priceIsPlaceholder": false,
+      "originalPriceEgp": 2750,
+      "stockStatus": "in_stock",
+      "productUrl": "https://elbadrgroupeg.store/apacer-as2280p4-256gb-nvme-ssd?path=108",
+      "imageUrl": "https://elbadrgroupeg.store/image/cache/catalog/products_2026/U5XUc2fuV03DHsIO8FHtoDSZktDNAo868Nl1uYq9NCEwu0nqL-250x250.jpg.webp",
+      "specs": {
+        "template": "opencart",
+        "pageCategory": "storage"
+      }
+    },
+    {
+      "retailerId": "elbadr",
       "externalId": "7591",
       "name": "TwinMOS Hyper SSD H2 Ultra 256GB SATA III 2.5\" Internal SSD",
       "category": "storage",
@@ -433,22 +449,6 @@
       "stockStatus": "in_stock",
       "productUrl": "https://elbadrgroupeg.store/twinmos-hyper-ssd-h2-ultra-256gb-sata-iii?path=108",
       "imageUrl": "https://elbadrgroupeg.store/image/cache/catalog/TwinMos/nf4JbOJh72BtoBLKkJTJRYJdGs-250x250.png.webp",
-      "specs": {
-        "template": "opencart",
-        "pageCategory": "storage"
-      }
-    },
-    {
-      "retailerId": "elbadr",
-      "externalId": "8023",
-      "name": "Apacer AS2280P4 256GB M.2 NVMe SSD – PCIe Gen3 x4, Up to 2100MB/s Read, Up to 1000MB/s Write, 3D TLC NAND, 200TBW (AP256GAS2280P4-1)",
-      "category": "storage",
-      "priceEgp": 2750,
-      "priceIsPlaceholder": false,
-      "originalPriceEgp": null,
-      "stockStatus": "in_stock",
-      "productUrl": "https://elbadrgroupeg.store/apacer-as2280p4-256gb-nvme-ssd?path=108",
-      "imageUrl": "https://elbadrgroupeg.store/image/cache/catalog/products_2026/U5XUc2fuV03DHsIO8FHtoDSZktDNAo868Nl1uYq9NCEwu0nqL-250x250.jpg.webp",
       "specs": {
         "template": "opencart",
         "pageCategory": "storage"
