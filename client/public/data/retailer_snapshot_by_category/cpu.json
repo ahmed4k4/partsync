@@ -1,5 +1,5 @@
 {
-  "capturedAt": "2026-12-23T09:30:37.166Z",
+  "capturedAt": "2026-12-25T09:50:55.738Z",
   "products": [
     {
       "retailerId": "alfrensia",
@@ -3261,8 +3261,8 @@
       "externalId": "intel-core-ultra-9-285k-tray-processor",
       "name": "Intel Core Ultra 9 285K Tray Processor",
       "category": "cpu",
-      "priceEgp": 27999,
-      "originalPriceEgp": 30499,
+      "priceEgp": 28999,
+      "originalPriceEgp": null,
       "stockStatus": "unknown",
       "productUrl": "https://alfrensia.com/en/product/intel-core-ultra-9-285k-tray-processor/",
       "imageUrl": "https://alfrensia.com/wp-content/uploads/2025/03/Intel-Core-Ultra-9-285K-Tray-Processor-2.webp",
@@ -3328,7 +3328,7 @@
       "priceIsPlaceholder": false,
       "originalPriceEgp": null,
       "stockStatus": "out_of_stock",
-      "productUrl": "https://elbadrgroupeg.store/cpu/amd-ryzen-3-4300g-4-cores-8-threads-6-mb-3.8-ghz-upto-4.0-ghz-socket-am4",
+      "productUrl": "https://elbadrgroupeg.store/cpu/amd-ryzen-3-4300g-4-cores-8-threads-6-mb-3-8-ghz-upto-4-0-ghz",
       "imageUrl": "https://elbadrgroupeg.store/image/cache/catalog/amd/TkG9IHiGKRMUbaOHK1thD1vl3W-250x250.png.webp",
       "specs": {
         "template": "opencart",
@@ -3340,7 +3340,7 @@
       "externalId": "8024",
       "name": "AMD Ryzen 3 4300G Tray – 4-Core 8-Thread Desktop CPU, 3.8 GHz Base / 4.0 GHz Boost, AM4 Socket, 65W TDP, Radeon Graphics (Tray Version)",
       "category": "cpu",
-      "priceEgp": 4650,
+      "priceEgp": 4499,
       "priceIsPlaceholder": false,
       "originalPriceEgp": null,
       "stockStatus": "in_stock",
@@ -3390,7 +3390,7 @@
       "category": "cpu",
       "priceEgp": 3500,
       "priceIsPlaceholder": false,
-      "originalPriceEgp": 10400,
+      "originalPriceEgp": 8500,
       "stockStatus": "out_of_stock",
       "productUrl": "https://elbadrgroupeg.store/cpu/amd-ryzen-5-3600",
       "imageUrl": "https://elbadrgroupeg.store/image/cache/catalog/19-113-569-Z08-250x250w.jpg.webp",
@@ -3408,7 +3408,7 @@
       "priceIsPlaceholder": false,
       "originalPriceEgp": 3300,
       "stockStatus": "out_of_stock",
-      "productUrl": "https://elbadrgroupeg.store/cpu/amd-ryzen-5-4500-6-core-12-thread-unlocked-desktop-processor-with-wraith-stealth-cooler",
+      "productUrl": "https://elbadrgroupeg.store/cpu/amd-ryzen-5-4500-6-core-12-thread-unlocked-desktop-processor",
       "imageUrl": "https://elbadrgroupeg.store/image/cache/catalog/amd/oLJDiA7kmqWjX4xyqRY7Fb1Lp9tkQVFYKAO6lYqE8EK1TB78-250x250h.jpg.webp",
       "specs": {
         "template": "opencart",
@@ -3424,7 +3424,7 @@
       "priceIsPlaceholder": false,
       "originalPriceEgp": null,
       "stockStatus": "out_of_stock",
-      "productUrl": "https://elbadrgroupeg.store/cpu/amd-ryzen-5-4500-6-core-12-thread-unlocked-desktop-processor-with-wraith-stealth-cooler-1",
+      "productUrl": "https://elbadrgroupeg.store/cpu/amd-ryzen-5-4500-6-core-12-thread-unlocked-desktop-processor-1",
       "imageUrl": "https://elbadrgroupeg.store/image/cache/catalog/amd/Hv8NxDBe6shlTpOujVIkyo1LcM33-250x250.png.webp",
       "specs": {
         "template": "opencart",
@@ -3440,7 +3440,7 @@
       "priceIsPlaceholder": false,
       "originalPriceEgp": null,
       "stockStatus": "out_of_stock",
-      "productUrl": "https://elbadrgroupeg.store/cpu/amd-ryzen-5-4600g-6-core-3.7-ghz-socket-am4-65w-amd-radeon-graphics",
+      "productUrl": "https://elbadrgroupeg.store/cpu/amd-ryzen-5-4600g-6-core-3-7-ghz-socket-am4-65w-amd-radeon",
       "imageUrl": "https://elbadrgroupeg.store/image/cache/catalog/amd/KDXerBw6V34ZdszyawWXic3XY7Eb025d1duo6tEyzc4hZ-250x250.jpg.webp",
       "specs": {
         "template": "opencart",
@@ -3568,7 +3568,7 @@
       "priceIsPlaceholder": false,
       "originalPriceEgp": null,
       "stockStatus": "out_of_stock",
-      "productUrl": "https://elbadrgroupeg.store/cpu/amd-ryzen-5-5600g-ryzen-5-5000-g-series-cezanne-zen-3-6-core-3-9-ghz-socket-am4-65w-amd-radeon-graphics-desktop-processor-100-100000252box",
+      "productUrl": "https://elbadrgroupeg.store/cpu/amd-ryzen-5-5600g-ryzen-5-5000-g-series-cezanne-zen-3-6-core-3",
       "imageUrl": "https://elbadrgroupeg.store/image/cache/catalog/amd/l7N54LpqtGaVK0c0qnMuQQXhd4bEvpi8sBqP75o-250x250w.jpg.webp",
       "specs": {
         "template": "opencart",
@@ -3598,7 +3598,7 @@
       "category": "cpu",
       "priceEgp": 6600,
       "priceIsPlaceholder": false,
-      "originalPriceEgp": 10400,
+      "originalPriceEgp": null,
       "stockStatus": "out_of_stock",
       "productUrl": "https://elbadrgroupeg.store/cpu/amd-ryzen-5-5600gt",
       "imageUrl": "https://elbadrgroupeg.store/image/cache/catalog/amd/VG2ZCGFARq4YDBl2QrPu6XnGat-250x250.png.webp",
@@ -3632,7 +3632,7 @@
       "priceIsPlaceholder": false,
       "originalPriceEgp": null,
       "stockStatus": "out_of_stock",
-      "productUrl": "https://elbadrgroupeg.store/cpu/amd-ryzen-5-5600x-6-core-3-7-ghz-socket-am4-65w-100-100000065box-desktop-processor",
+      "productUrl": "https://elbadrgroupeg.store/cpu/amd-ryzen-5-5600x-6-core-3-7-ghz-socket-am4-65w-100",
       "imageUrl": "https://elbadrgroupeg.store/image/cache/catalog/amd/6zXpQJrChZPXPEh5ID8oOX5myDzsqOT4BtLvm7k-250x250w.jpg.webp",
       "specs": {
         "template": "opencart",
@@ -3712,7 +3712,7 @@
       "priceIsPlaceholder": false,
       "originalPriceEgp": 10650,
       "stockStatus": "out_of_stock",
-      "productUrl": "https://elbadrgroupeg.store/cpu/amd-ryzen-5-7600-processor-am5,-zen-4,-6-core,-12-thread,-3.8ghz,-5.1ghz-turbo,-32mb-cache,-pcie-5.0,-65w,-cpu",
+      "productUrl": "https://elbadrgroupeg.store/cpu/amd-ryzen-5-7600-processor-am5-zen-4-6-core-12-thread-3-8ghz-5",
       "imageUrl": "https://elbadrgroupeg.store/image/cache/catalog/amd/wD9VTiRMj7cmHEq8tYUxOfVlm7-250x250.png.webp",
       "specs": {
         "template": "opencart",
@@ -3744,7 +3744,7 @@
       "priceIsPlaceholder": false,
       "originalPriceEgp": 10400,
       "stockStatus": "out_of_stock",
-      "productUrl": "https://elbadrgroupeg.store/cpu/amd-ryzen-5-7600x-6-core-4-7-ghz-socket-am5-105w-desktop-processor",
+      "productUrl": "https://elbadrgroupeg.store/cpu/amd-ryzen-5-7600x-6-core-4-7-ghz-socket-am5-105w-desktop",
       "imageUrl": "https://elbadrgroupeg.store/image/cache/catalog/amd/4yXzRePQV3W9faPpqg3NnP7Exa8pQd0PprjqylA-250x250w.jpg.webp",
       "specs": {
         "template": "opencart",
@@ -3920,7 +3920,7 @@
       "priceIsPlaceholder": false,
       "originalPriceEgp": 6250,
       "stockStatus": "out_of_stock",
-      "productUrl": "https://elbadrgroupeg.store/cpu/amd-ryzen-5-pro-4650g-3-7ghz-6-cores-cpu-am4-socket-processor-a-wraith-stealth",
+      "productUrl": "https://elbadrgroupeg.store/cpu/amd-ryzen-5-pro-4650g-3-7ghz-6-cores-cpu-am4-socket-processor-a",
       "imageUrl": "https://elbadrgroupeg.store/image/cache/catalog/amd/aR9rqXDh6efhjjMXmOC57qtFkC4gZOtEbTO5iy0-250x250w.png.webp",
       "specs": {
         "template": "opencart",
@@ -3936,7 +3936,7 @@
       "priceIsPlaceholder": false,
       "originalPriceEgp": null,
       "stockStatus": "out_of_stock",
-      "productUrl": "https://elbadrgroupeg.store/cpu/amd-ryzen-5-pro-5650g-3-9-ghz-4-4-ghz-processor-6-core-12-threads-socket-am4-cache-16-mo-7-nm-tdp-65w-tray",
+      "productUrl": "https://elbadrgroupeg.store/cpu/amd-ryzen-5-pro-5650g-3-9-ghz-4-4-ghz-processor-6-core-12",
       "imageUrl": "https://elbadrgroupeg.store/image/cache/catalog/amd/8qRlIQ1f7TyvKw2YMwUeDkoewCeWTcGkyVu3kY5zlcrlqxmuMo-250x250.jpg.webp",
       "specs": {
         "template": "opencart",
@@ -4064,7 +4064,7 @@
       "priceIsPlaceholder": false,
       "originalPriceEgp": null,
       "stockStatus": "out_of_stock",
-      "productUrl": "https://elbadrgroupeg.store/cpu/amd-ryzen-7-5800x-8-core-3-8-ghz-socket-am4-105w-100-100000063wof-desktop-processor",
+      "productUrl": "https://elbadrgroupeg.store/cpu/amd-ryzen-7-5800x-8-core-3-8-ghz-socket-am4-105w-100",
       "imageUrl": "https://elbadrgroupeg.store/image/cache/catalog/amd/ypxg3OdFYLLnZpItMLcMt6k8hbddUv9WRpq3nDc-250x250w.jpg.webp",
       "specs": {
         "template": "opencart",
@@ -4080,7 +4080,7 @@
       "priceIsPlaceholder": false,
       "originalPriceEgp": null,
       "stockStatus": "out_of_stock",
-      "productUrl": "https://elbadrgroupeg.store/cpu/amd-ryzen-7-5800x3d-8-core-16-thread-desktop-processor-with-amd-3d-v-cache-technology",
+      "productUrl": "https://elbadrgroupeg.store/cpu/amd-ryzen-7-5800x3d-8-core-16-thread-desktop-processor-with-amd",
       "imageUrl": "https://elbadrgroupeg.store/image/cache/catalog/amd/9ijzNPu5NxZsSE9vkEBRSmaCFcVO2RNmFEvLNi-250x250.png.webp",
       "specs": {
         "template": "opencart",
@@ -4096,7 +4096,7 @@
       "priceIsPlaceholder": false,
       "originalPriceEgp": null,
       "stockStatus": "out_of_stock",
-      "productUrl": "https://elbadrgroupeg.store/cpu/amd-ryzen-7-7700-8-core-4-5-ghz-socket-am5-105w-desktop-processor-100-100000591wof-1",
+      "productUrl": "https://elbadrgroupeg.store/cpu/amd-ryzen-7-7700-8-core-4-5-ghz-socket-am5-105w-desktop",
       "imageUrl": "https://elbadrgroupeg.store/image/cache/catalog/amd/1AvJ8335x9wBiki7ZtWkr1C3079apHMeyPpGMcQ-250x250w.jpg.webp",
       "specs": {
         "template": "opencart",
@@ -4144,7 +4144,7 @@
       "priceIsPlaceholder": false,
       "originalPriceEgp": null,
       "stockStatus": "out_of_stock",
-      "productUrl": "https://elbadrgroupeg.store/cpu/amd-ryzen-7-7800x3d-8-core,-16-thread-4.2-ghz-socket-am5-120w-amd-radeon-graphics-desktop-processor",
+      "productUrl": "https://elbadrgroupeg.store/cpu/amd-ryzen-7-7800x3d-8-core-16-thread-4-2-ghz-socket-am5-120w",
       "imageUrl": "https://elbadrgroupeg.store/image/cache/catalog/amd/qn4BqoQx9nOwLWhhqM5uBmjOOY-250x250.png.webp",
       "specs": {
         "template": "opencart",
@@ -4268,7 +4268,7 @@
       "externalId": "7807",
       "name": "AMD Ryzen 7 9850X3D Desktop Processor – 8 Cores, 96MB 3D V-Cache, Up to 5.6 GHz",
       "category": "cpu",
-      "priceEgp": 26899,
+      "priceEgp": 26499,
       "priceIsPlaceholder": false,
       "originalPriceEgp": 27500,
       "stockStatus": "in_stock",
@@ -4304,7 +4304,7 @@
       "priceIsPlaceholder": false,
       "originalPriceEgp": null,
       "stockStatus": "out_of_stock",
-      "productUrl": "https://elbadrgroupeg.store/cpu/amd-ryzen-9-5900x-12-core-3-7-ghz-socket-am4-105w-100-100000061wof-desktop-processor",
+      "productUrl": "https://elbadrgroupeg.store/cpu/amd-ryzen-9-5900x-12-core-3-7-ghz-socket-am4-105w-100",
       "imageUrl": "https://elbadrgroupeg.store/image/cache/catalog/amd/HRD5AlNHNGYwZcULs5JzHOUrIuqHnRxgjpQMcoh-250x250w.jpg.webp",
       "specs": {
         "template": "opencart",
@@ -4336,7 +4336,7 @@
       "priceIsPlaceholder": false,
       "originalPriceEgp": 20000,
       "stockStatus": "out_of_stock",
-      "productUrl": "https://elbadrgroupeg.store/cpu/amd-ryzen-9-5950x-16-core-3-4-ghz-socket-am4-105w-100-100000059wof-desktop-processor",
+      "productUrl": "https://elbadrgroupeg.store/cpu/amd-ryzen-9-5950x-16-core-3-4-ghz-socket-am4-105w-100",
       "imageUrl": "https://elbadrgroupeg.store/image/cache/catalog/amd/TSXwHxs1kv6a17QFob7ywRBb0JWwC715nieOWGV-250x250w.jpg.webp",
       "specs": {
         "template": "opencart",
@@ -4368,7 +4368,7 @@
       "priceIsPlaceholder": false,
       "originalPriceEgp": null,
       "stockStatus": "out_of_stock",
-      "productUrl": "https://elbadrgroupeg.store/cpu/amd-ryzen-9-7900x-12-core-4-7-ghz-socket-am5-170w-desktop-processor-100-100000589wof",
+      "productUrl": "https://elbadrgroupeg.store/cpu/amd-ryzen-9-7900x-12-core-4-7-ghz-socket-am5-170w-desktop",
       "imageUrl": "https://elbadrgroupeg.store/image/cache/catalog/amd/j6XFFs6wfQvhOdYVEzG3RBqxkCWlL5jvUBadx68-250x250w.jpg.webp",
       "specs": {
         "template": "opencart",
@@ -4384,7 +4384,7 @@
       "priceIsPlaceholder": false,
       "originalPriceEgp": null,
       "stockStatus": "out_of_stock",
-      "productUrl": "https://elbadrgroupeg.store/cpu/amd-ryzen-9-7900x3d-am5,-zen-4,-12-core,-24-thread,-4.4ghz,-5.6ghz-turbo,-140mb-cache,-pcie-5.0,-120w,-desktop-processor",
+      "productUrl": "https://elbadrgroupeg.store/cpu/amd-ryzen-9-7900x3d-am5-zen-4-12-core-24-thread-4-4ghz-5-6ghz",
       "imageUrl": "https://elbadrgroupeg.store/image/cache/catalog/amd/Z7LPEtnFgqJxRhyLBirGCVzIjD-250x250.png.webp",
       "specs": {
         "template": "opencart",
@@ -4400,7 +4400,7 @@
       "priceIsPlaceholder": false,
       "originalPriceEgp": null,
       "stockStatus": "out_of_stock",
-      "productUrl": "https://elbadrgroupeg.store/cpu/amd-ryzen-9-7950x-16-core-4-5-ghz-socket-am5-170w-desktop-processor-100-100000514wof",
+      "productUrl": "https://elbadrgroupeg.store/cpu/amd-ryzen-9-7950x-16-core-4-5-ghz-socket-am5-170w-desktop",
       "imageUrl": "https://elbadrgroupeg.store/image/cache/catalog/amd/JtqpLyERb6QQM6nWIWzRiu3KMROJiIazkLjQwXD-250x250w.jpg.webp",
       "specs": {
         "template": "opencart",
@@ -4416,7 +4416,7 @@
       "priceIsPlaceholder": false,
       "originalPriceEgp": null,
       "stockStatus": "out_of_stock",
-      "productUrl": "https://elbadrgroupeg.store/cpu/amd-ryzen-9-7950x3d-ryzen-9-7000-series-16-core-4-2-ghz-socket-am5-120w-amd-radeon-graphics-desktop-processor",
+      "productUrl": "https://elbadrgroupeg.store/cpu/amd-ryzen-9-7950x3d-ryzen-9-7000-series-16-core-4-2-ghz-socket",
       "imageUrl": "https://elbadrgroupeg.store/image/cache/catalog/amd/QnSqh339MMz4gmAsldanoQJWnd6RTjcKJ-250x250.png.webp",
       "specs": {
         "template": "opencart",
@@ -4752,7 +4752,7 @@
       "priceIsPlaceholder": false,
       "originalPriceEgp": null,
       "stockStatus": "out_of_stock",
-      "productUrl": "https://elbadrgroupeg.store/cpu/intel-core-i3-12100-alder-lake-4-core-8-thread-up-to-4-3-ghz-lga1700",
+      "productUrl": "https://elbadrgroupeg.store/cpu/intel-core-i3-12100-alder-lake-4-core-8-thread-up-to-4-3-ghz",
       "imageUrl": "https://elbadrgroupeg.store/image/cache/catalog/Intel/2jxqAGHduyzEHSa0A1s3qpEsk6WZ49rZAa9eZq3FEX-250x250.png.webp",
       "specs": {
         "template": "opencart",
@@ -4768,7 +4768,7 @@
       "priceIsPlaceholder": false,
       "originalPriceEgp": null,
       "stockStatus": "out_of_stock",
-      "productUrl": "https://elbadrgroupeg.store/cpu/intel-core-i3-10105-core-i3-10th-gen-comet-lake-quad-core-3-7-ghz-lga-1200-65w-intel-uhd-graphics-630-desktop-processor-bx8070110105",
+      "productUrl": "https://elbadrgroupeg.store/cpu/intel-core-i3-10105-core-i3-10th-gen-comet-lake-quad-core-3-7",
       "imageUrl": "https://elbadrgroupeg.store/image/cache/catalog/Intel/sswP8fJ860myFSt4d4k4lKjZY64G8lBzwrlK12QKyz-250x250.png.webp",
       "specs": {
         "template": "opencart",
@@ -4800,7 +4800,7 @@
       "priceIsPlaceholder": false,
       "originalPriceEgp": null,
       "stockStatus": "out_of_stock",
-      "productUrl": "https://elbadrgroupeg.store/cpu/intel-core-i5-12400f-alder-lake-6-core-12-thread-up-to-4-4ghz-lga1700",
+      "productUrl": "https://elbadrgroupeg.store/cpu/intel-core-i5-12400f-alder-lake-6-core-12-thread-up-to-4-4ghz",
       "imageUrl": "https://elbadrgroupeg.store/image/cache/catalog/Intel/LC0eQ8Ph8BotemDFoUnzzoPdo9NF6cGx0fJTjsuVze-250x250.png.webp",
       "specs": {
         "template": "opencart",
@@ -4816,7 +4816,7 @@
       "priceIsPlaceholder": false,
       "originalPriceEgp": null,
       "stockStatus": "out_of_stock",
-      "productUrl": "https://elbadrgroupeg.store/cpu/intel-core-i5-11400f-rocket-lake-6-core-2-6-ghz-lga-1200-65w-bx8070811400f-desktop-processor",
+      "productUrl": "https://elbadrgroupeg.store/cpu/intel-core-i5-11400f-rocket-lake-6-core-2-6-ghz-lga-1200-65w",
       "imageUrl": "https://elbadrgroupeg.store/image/cache/catalog/Intel/a3FoOLAUWgVyuw5tsvdFkcFe3m75nliWPYKwZkV-250x250w.jpg.webp",
       "specs": {
         "template": "opencart",
@@ -4876,7 +4876,7 @@
       "externalId": "7919",
       "name": "Intel Core i5-14400 (Tray) Desktop Processor – 10 Cores, 4.7GHz, LGA 1700",
       "category": "cpu",
-      "priceEgp": 8999,
+      "priceEgp": 8850,
       "priceIsPlaceholder": false,
       "originalPriceEgp": 10500,
       "stockStatus": "in_stock",
@@ -4896,7 +4896,7 @@
       "priceIsPlaceholder": false,
       "originalPriceEgp": null,
       "stockStatus": "out_of_stock",
-      "productUrl": "https://elbadrgroupeg.store/cpu/intel-core-i5-14400-2.5-ghz-10-core-lga-1700-processor,-intel-uhd-graphics-730,-10-cores-16-threads,-20mb-cache,-5-ghz-maximum-turbo-boost,-dual-ch.-ddr5-4800-192gb-max-bx8071514400srn46",
+      "productUrl": "https://elbadrgroupeg.store/cpu/intel-core-i5-14400-2-5-ghz-10-core-lga-1700-processor-intel",
       "imageUrl": "https://elbadrgroupeg.store/image/cache/catalog/Intel/JSdCLY6nlAplAtFClKiS0p6f56wDz06mJN6vi91FHVy-250x250.png.webp",
       "specs": {
         "template": "opencart",
@@ -4976,7 +4976,7 @@
       "priceIsPlaceholder": false,
       "originalPriceEgp": null,
       "stockStatus": "out_of_stock",
-      "productUrl": "https://elbadrgroupeg.store/cpu/intel-core-i7-12700-alder-lake-12-core-20-thread-up-to-4-9-ghz-lga1700",
+      "productUrl": "https://elbadrgroupeg.store/cpu/intel-core-i7-12700-alder-lake-12-core-20-thread-up-to-4-9-ghz",
       "imageUrl": "https://elbadrgroupeg.store/image/cache/catalog/Intel/2ll6EFgUuQuaBfofqCwT9Ya56EI5RuMLyYDKv3cTvD-250x250.png.webp",
       "specs": {
         "template": "opencart",
@@ -5008,7 +5008,7 @@
       "priceIsPlaceholder": false,
       "originalPriceEgp": null,
       "stockStatus": "out_of_stock",
-      "productUrl": "https://elbadrgroupeg.store/cpu/intel-core-i7-12700kf-alder-lake-12-core-20-thread-up-to-5-0ghz-lga1700-no-hsf-no-igpu",
+      "productUrl": "https://elbadrgroupeg.store/cpu/intel-core-i7-12700kf-alder-lake-12-core-20-thread-up-to-5-0ghz",
       "imageUrl": "https://elbadrgroupeg.store/image/cache/catalog/Intel/qyTM1gg2Yl1wd7OalCjBbXiDwXaiUHGBQyYcBt-250x250w.jpg.webp",
       "specs": {
         "template": "opencart",
@@ -5024,7 +5024,7 @@
       "priceIsPlaceholder": false,
       "originalPriceEgp": null,
       "stockStatus": "out_of_stock",
-      "productUrl": "https://elbadrgroupeg.store/cpu/intel-core-i7-12700k-core-i7-12th-gen-alder-lake-12-core-8p4e-3-6-ghz-lga-1700-125w-intel-uhd-graphics-770-desktop-processor-bx8071512700k",
+      "productUrl": "https://elbadrgroupeg.store/cpu/intel-core-i7-12700k-core-i7-12th-gen-alder-lake-12-core-8p4e-3",
       "imageUrl": "https://elbadrgroupeg.store/image/cache/catalog/Intel/lseQHrfTVTdJ6eFScVbMgl4scDSgCZO1QxZXcDc-250x250.jpg.webp",
       "specs": {
         "template": "opencart",
@@ -5072,7 +5072,7 @@
       "priceIsPlaceholder": false,
       "originalPriceEgp": null,
       "stockStatus": "out_of_stock",
-      "productUrl": "https://elbadrgroupeg.store/cpu/intel-core-i7-14700f-2.1ghz-lga-1700-desktop-processor",
+      "productUrl": "https://elbadrgroupeg.store/cpu/intel-core-i7-14700f-2-1ghz-lga-1700-desktop-processor",
       "imageUrl": "https://elbadrgroupeg.store/image/cache/catalog/Intel/DUu3S7FF06veJODJAW4VuDmDJQVT5iCMfrq6gjoWVO7-250x250.png.webp",
       "specs": {
         "template": "opencart",
@@ -5200,7 +5200,7 @@
       "priceIsPlaceholder": false,
       "originalPriceEgp": null,
       "stockStatus": "out_of_stock",
-      "productUrl": "https://elbadrgroupeg.store/cpu/intel-core-i9-14900ks-special-edition-3.2-ghz-lga-1700-desktop-processor",
+      "productUrl": "https://elbadrgroupeg.store/cpu/intel-core-i9-14900ks-special-edition-3-2-ghz-lga-1700-desktop",
       "imageUrl": "https://elbadrgroupeg.store/image/cache/catalog/products_2024/y6ZHoBbVDlM3cVzNF57afgAuX9sdLqlPxNkY1A2GRJP-250x250.png.webp",
       "specs": {
         "template": "opencart",
@@ -5375,7 +5375,7 @@
       "priceEgp": 16000,
       "priceIsPlaceholder": false,
       "originalPriceEgp": null,
-      "stockStatus": "in_stock",
+      "stockStatus": "out_of_stock",
       "productUrl": "https://elbadrgroupeg.store/cpu/intel-core-ultra-7-265k",
       "imageUrl": "https://elbadrgroupeg.store/image/cache/catalog/Intel/EWCZl3Eu73F8SCx4IuSqWYrT0YySOIjnCagwGCTIyQ-250x250.png.webp",
       "specs": {
@@ -5452,9 +5452,9 @@
       "externalId": "7980",
       "name": "Intel Core Ultra 9 285K 24-Core Arrow Lake Desktop Processor – Tray",
       "category": "cpu",
-      "priceEgp": 30500,
+      "priceEgp": 28999,
       "priceIsPlaceholder": false,
-      "originalPriceEgp": null,
+      "originalPriceEgp": 30500,
       "stockStatus": "in_stock",
       "productUrl": "https://elbadrgroupeg.store/cpu/intel-core-ultra-9-285k-arrow-lake-24-core-tray-processor",
       "imageUrl": "https://elbadrgroupeg.store/image/cache/catalog/Intel/xvFv6YOs8QLxdQEPqO5wsKgoRS03DEJfPE4EDhlAWZ-250x250.png.webp",

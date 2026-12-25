@@ -1,5 +1,5 @@
 {
-  "capturedAt": "2026-12-23T09:30:37.166Z",
+  "capturedAt": "2026-12-25T09:50:55.738Z",
   "products": [
     {
       "retailerId": "alfrensia",
@@ -5515,7 +5515,7 @@
       "originalPriceEgp": null,
       "stockStatus": "unknown",
       "productUrl": "https://alfrensia.com/en/product/msi-gt-710-low-profile-2gb-graphic-card/",
-      "imageUrl": "https://alfrensia.com/wp-content/uploads/2025/01/website-copy-85.webp",
+      "imageUrl": "https://alfrensia.com/wp-content/uploads/2025/01/Msi-GT-710-Low-Profile-2Gb-Graphic-Card.webp",
       "specs": {
         "template": "woocommerce-store-api",
         "categorySource": "url"
@@ -8250,6 +8250,22 @@
     },
     {
       "retailerId": "elbadr",
+      "externalId": "8161",
+      "name": "ASUS Dual Radeon RX 9060 XT 16GB GDDR6 White Edition Graphics Card – PCIe 5.0, 2.5-Slot, Dual Axial-tech Fans, DisplayPort 2.1a, HDMI 2.1b",
+      "category": "gpu",
+      "priceEgp": 38499,
+      "priceIsPlaceholder": false,
+      "originalPriceEgp": null,
+      "stockStatus": "in_stock",
+      "productUrl": "https://elbadrgroupeg.store/asus-dual-radeon-rx-9060-xt-16gb-gddr6-white-edition?path=24",
+      "imageUrl": "https://elbadrgroupeg.store/image/cache/catalog/asus/f2b2e5a28ad3fd5e-250x250.png.webp",
+      "specs": {
+        "template": "opencart",
+        "pageCategory": "gpu"
+      }
+    },
+    {
+      "retailerId": "elbadr",
       "externalId": "6755",
       "name": "ASUS Dual Radeon RX 9060 XT 8GB GDDR6 PCIe 5.0 Graphics Card — 3150 MHz Boost Clock, 2048 Stream Processors, 20 Gbps Memory, HDMI 2.1b & 2x DisplayPort 2.1a, Dual Axial-Tech Fans, 2.5-Slot Design, 550W PSU Recommended",
       "category": "gpu",
@@ -8289,7 +8305,7 @@
       "priceIsPlaceholder": false,
       "originalPriceEgp": null,
       "stockStatus": "out_of_stock",
-      "productUrl": "https://elbadrgroupeg.store/asus-dual-rtx-3060-12gb-gddr6-pci-express-4.0?path=24",
+      "productUrl": "https://elbadrgroupeg.store/asus-dual-rtx-3060-12gb-gddr6-pci-express-4-0?path=24",
       "imageUrl": "https://elbadrgroupeg.store/image/cache/catalog/Asus/y1MKW6qm4gnLdBCX0e3EY80iLh-250x250.png.webp",
       "specs": {
         "template": "opencart",
@@ -8301,7 +8317,7 @@
       "externalId": "5704",
       "name": "ASUS Dual RTX 3060 V2 OC Edition 12GB GDDR6 — 2x powerful Axial-tech fans - 2-slot design for broad compatibility",
       "category": "gpu",
-      "priceEgp": 28500,
+      "priceEgp": 26499,
       "priceIsPlaceholder": false,
       "originalPriceEgp": null,
       "stockStatus": "in_stock",
@@ -8321,7 +8337,7 @@
       "priceIsPlaceholder": false,
       "originalPriceEgp": null,
       "stockStatus": "out_of_stock",
-      "productUrl": "https://elbadrgroupeg.store/asus-phoenix-nvidia-geforce-rtx-3060-v2-gaming-graphics-card-pcie-4-0-12gb-gddr6-memory-hdmi-2-1-displayport-1-4a-axial-tech-fan-design-protective-backplate-dual-ball-fan-bearings-auto-extreme?path=24",
+      "productUrl": "https://elbadrgroupeg.store/asus-phoenix-nvidia-geforce-rtx-3060-v2-gaming-graphics-card?path=24",
       "imageUrl": "https://elbadrgroupeg.store/image/cache/catalog/Asus/Bno7SN64kwSvcHiuom9w6USkE0bgu6TyaHz-250x250.jpg.webp",
       "specs": {
         "template": "opencart",
@@ -8397,10 +8413,10 @@
       "externalId": "7687",
       "name": "ASUS PRIME Radeon RX 9060 XT OC Edition 16GB GDDR6 Graphics Card",
       "category": "gpu",
-      "priceEgp": 35499,
+      "priceEgp": 39999,
       "priceIsPlaceholder": false,
       "originalPriceEgp": null,
-      "stockStatus": "out_of_stock",
+      "stockStatus": "in_stock",
       "productUrl": "https://elbadrgroupeg.store/asus-prime-radeon-rx-9060-xt-oc-16gb-gddr6?path=24",
       "imageUrl": "https://elbadrgroupeg.store/image/cache/catalog/Asus/CMRoigD9ctZLfAYVXS9M8lFTjK-250x250.png.webp",
       "specs": {
@@ -8609,7 +8625,7 @@
       "priceIsPlaceholder": false,
       "originalPriceEgp": null,
       "stockStatus": "out_of_stock",
-      "productUrl": "https://elbadrgroupeg.store/asus-rtx-4090-rog-strix-oc-edition-24gb-gddr6x-pcie-4.0,-24gb-gddr6x,-hdmi-2.1a,-displayport-1.4a?path=24",
+      "productUrl": "https://elbadrgroupeg.store/asus-rtx-4090-rog-strix-oc-edition-24gb-gddr6x-pcie-4-0-24gb?path=24",
       "imageUrl": "https://elbadrgroupeg.store/image/cache/catalog/Asus/8pwCTqKrgm56WoR6IwzDdi3ZTq-250x250.png.webp",
       "specs": {
         "template": "opencart",
@@ -8625,7 +8641,7 @@
       "priceIsPlaceholder": false,
       "originalPriceEgp": null,
       "stockStatus": "out_of_stock",
-      "productUrl": "https://elbadrgroupeg.store/asus-tuf-gaming-geforce-rtx-4090-oc-edition-24gb-gddr6x-384-bit-memory?path=24",
+      "productUrl": "https://elbadrgroupeg.store/asus-tuf-gaming-geforce-rtx-4090-oc-edition-24gb-gddr6x-384-bit?path=24",
       "imageUrl": "https://elbadrgroupeg.store/image/cache/catalog/Asus/Iitmi3my8dQWe9rbbH2eY2fK9X-250x250.png.webp",
       "specs": {
         "template": "opencart",
@@ -8641,7 +8657,7 @@
       "priceIsPlaceholder": false,
       "originalPriceEgp": null,
       "stockStatus": "out_of_stock",
-      "productUrl": "https://elbadrgroupeg.store/asus-tuf-gaming-geforce-rtx-5070ti-16gb-gddr7-btf-white-edition-pcie5?path=24",
+      "productUrl": "https://elbadrgroupeg.store/asus-tuf-gaming-geforce-rtx-5070ti-16gb-gddr7-btf-white-edition?path=24",
       "imageUrl": "https://elbadrgroupeg.store/image/cache/catalog/Asus/0ywOzAtfhIXni2tAyC4a7Arpgs-250x250.png.webp",
       "specs": {
         "template": "opencart",
@@ -8769,7 +8785,7 @@
       "priceIsPlaceholder": false,
       "originalPriceEgp": null,
       "stockStatus": "out_of_stock",
-      "productUrl": "https://elbadrgroupeg.store/galax-rtx-3060-8gb-1-click-oc-gddr6-displayport-1.4a,-hdmi-2.1-hdcp-2.3-vr-ready?path=24",
+      "productUrl": "https://elbadrgroupeg.store/galax-rtx-3060-8gb-1-click-oc-gddr6-displayport-1-4a-hdmi-2-1?path=24",
       "imageUrl": "https://elbadrgroupeg.store/image/cache/catalog/GALAX/IfWtEam61OxA8k59acyjURkdccmwpwRWwFsQXgftw-250x250.jpg.webp",
       "specs": {
         "template": "opencart",
@@ -8801,7 +8817,7 @@
       "priceIsPlaceholder": false,
       "originalPriceEgp": 146000,
       "stockStatus": "out_of_stock",
-      "productUrl": "https://elbadrgroupeg.store/gigabyte-aero-geforce-rtx-4090-24gb-gddr6x-pci-express-4-0-x16-atx-video-card-gv-n4090aero-oc-24gd?path=24",
+      "productUrl": "https://elbadrgroupeg.store/gigabyte-aero-geforce-rtx-4090-24gb-gddr6x-pci-express-4-0-x16?path=24",
       "imageUrl": "https://elbadrgroupeg.store/image/cache/catalog/Gigabyte/pXKtxZKwGxKZsqsLbspTjHRYDv-250x250.png.webp",
       "specs": {
         "template": "opencart",
@@ -8817,7 +8833,7 @@
       "priceIsPlaceholder": false,
       "originalPriceEgp": null,
       "stockStatus": "out_of_stock",
-      "productUrl": "https://elbadrgroupeg.store/gigabyte-aorus-geforce-rtx-4090-master-24g-graphics-card-3x-windforce-fans-24gb-384-bit-gddr6x?path=24",
+      "productUrl": "https://elbadrgroupeg.store/gigabyte-aorus-geforce-rtx-4090-master-24g-graphics-card-3x?path=24",
       "imageUrl": "https://elbadrgroupeg.store/image/cache/catalog/Gigabyte/Hzl52KOKjijJYxi7laCfwiipbX-250x250.png.webp",
       "specs": {
         "template": "opencart",
@@ -9279,7 +9295,7 @@
       "category": "gpu",
       "priceEgp": 9300,
       "priceIsPlaceholder": false,
-      "originalPriceEgp": null,
+      "originalPriceEgp": 8500,
       "stockStatus": "out_of_stock",
       "productUrl": "https://elbadrgroupeg.store/gigabyte-rtx-3050-oc-low-profile-6g?path=24",
       "imageUrl": "https://elbadrgroupeg.store/image/cache/catalog/Gigabyte/cjBINPXYsGHO8kfEYN1SOGtofO-250x250.png.webp",
@@ -9297,7 +9313,7 @@
       "priceIsPlaceholder": false,
       "originalPriceEgp": null,
       "stockStatus": "out_of_stock",
-      "productUrl": "https://elbadrgroupeg.store/gigabyte-rtx-3060-eagle-oc-12g-graphics-card-2-x-windforce-fans-12gb-192-bit-gddr6?path=24",
+      "productUrl": "https://elbadrgroupeg.store/gigabyte-rtx-3060-eagle-oc-12g-graphics-card-2-x-windforce-fans?path=24",
       "imageUrl": "https://elbadrgroupeg.store/image/cache/catalog/Gigabyte/Rt2xO8xYgiUCVdCmazdzwQ9scpLt7vqi68Cki0f-250x250w.jpg.webp",
       "specs": {
         "template": "opencart",
@@ -9311,9 +9327,9 @@
       "category": "gpu",
       "priceEgp": 16000,
       "priceIsPlaceholder": false,
-      "originalPriceEgp": 10400,
+      "originalPriceEgp": 8500,
       "stockStatus": "out_of_stock",
-      "productUrl": "https://elbadrgroupeg.store/gigabyte-rtx-3060-gaming-oc-12g-graphics-card-3-x-windforce-fans-12gb-192-bit-gddr6?path=24",
+      "productUrl": "https://elbadrgroupeg.store/gigabyte-rtx-3060-gaming-oc-12g-graphics-card-3-x-windforce?path=24",
       "imageUrl": "https://elbadrgroupeg.store/image/cache/catalog/Gigabyte/j1rM6SL67648uzSYqNyYjIDEqMoSf4CSyNGEVar-250x250w.jpg.webp",
       "specs": {
         "template": "opencart",
@@ -9345,7 +9361,7 @@
       "priceIsPlaceholder": false,
       "originalPriceEgp": null,
       "stockStatus": "out_of_stock",
-      "productUrl": "https://elbadrgroupeg.store/gigabyte-rtx-3060-windforce-oc-12gb-gddr6-pci-express-4.0-x16-atx-video-card-gv-n3060wf2oc-12gd-rev2.0?path=24",
+      "productUrl": "https://elbadrgroupeg.store/gigabyte-rtx-3060-windforce-oc-12gb-gddr6-pci-express-4-0-x16?path=24",
       "imageUrl": "https://elbadrgroupeg.store/image/cache/catalog/Gigabyte/hM13wwV667qfKGCKPg6h73LK6H-250x250.png.webp",
       "specs": {
         "template": "opencart",
@@ -9361,7 +9377,7 @@
       "priceIsPlaceholder": false,
       "originalPriceEgp": null,
       "stockStatus": "out_of_stock",
-      "productUrl": "https://elbadrgroupeg.store/gigabyte-rtx-4090-gaming-oc-24gb-gddr6x-pci-express-4-0-x16-atx-video-card?path=24",
+      "productUrl": "https://elbadrgroupeg.store/gigabyte-rtx-4090-gaming-oc-24gb-gddr6x-pci-express-4-0-x16-atx?path=24",
       "imageUrl": "https://elbadrgroupeg.store/image/cache/catalog/Gigabyte/TQmNUmnENEZfYh4w9EWMuJ2l7BZdJGuAo9qgPv-250x250w.jpg.webp",
       "specs": {
         "template": "opencart",
@@ -9407,7 +9423,7 @@
       "category": "gpu",
       "priceEgp": 19499,
       "priceIsPlaceholder": false,
-      "originalPriceEgp": null,
+      "originalPriceEgp": 8500,
       "stockStatus": "in_stock",
       "productUrl": "https://elbadrgroupeg.store/msi-geforce-rtx-3050-ventus-2x-8g-oc-gddr6-pci-express-4-0-graphic-card?path=24",
       "imageUrl": "https://elbadrgroupeg.store/image/cache/catalog/msi/Ps8GqMzxue37gqrZdfSFuIeU6mDxZ-250x250w.png.webp",
@@ -9873,7 +9889,7 @@
       "priceIsPlaceholder": false,
       "originalPriceEgp": null,
       "stockStatus": "out_of_stock",
-      "productUrl": "https://elbadrgroupeg.store/msi-rtx-3060-gaming-x-12g-12gb-192-bit-gddr6-pci-express-4-0-hdcp-ready-video-card?path=24",
+      "productUrl": "https://elbadrgroupeg.store/msi-rtx-3060-gaming-x-12g-12gb-192-bit-gddr6-pci-express-4-0?path=24",
       "imageUrl": "https://elbadrgroupeg.store/image/cache/catalog/msi/gki4eIBL0H2J4qWrpHBLOyoDmnomq4KRjEdZ7Sf-250x250w.jpg.webp",
       "specs": {
         "template": "opencart",
@@ -9889,7 +9905,7 @@
       "priceIsPlaceholder": false,
       "originalPriceEgp": null,
       "stockStatus": "out_of_stock",
-      "productUrl": "https://elbadrgroupeg.store/msi-rtx-3060-ventus-2x-12g-oc-12gb-192-bit-gddr6-pci-express-4-0-hdcp-ready-video-card?path=24",
+      "productUrl": "https://elbadrgroupeg.store/msi-rtx-3060-ventus-2x-12g-oc-12gb-192-bit-gddr6-pci-express-4?path=24",
       "imageUrl": "https://elbadrgroupeg.store/image/cache/catalog/msi/G1kcYZXhDL1GkcNCAOP0IbozroQtiHvWZEvRWoH-250x250w.jpg.webp",
       "specs": {
         "template": "opencart",
@@ -9905,7 +9921,7 @@
       "priceIsPlaceholder": false,
       "originalPriceEgp": null,
       "stockStatus": "out_of_stock",
-      "productUrl": "https://elbadrgroupeg.store/msi-rtx-3060-ventus-3x-12g-oc-12gb-192-bit-gddr6-pci-express-4-0-hdcp-ready-video-card?path=24",
+      "productUrl": "https://elbadrgroupeg.store/msi-rtx-3060-ventus-3x-12g-oc-12gb-192-bit-gddr6-pci-express-4?path=24",
       "imageUrl": "https://elbadrgroupeg.store/image/cache/catalog/msi/hJc8UlhgZUDJRVZJvFxw2JLakajn8uPrzEHB1KN-250x250w.jpg.webp",
       "specs": {
         "template": "opencart",
@@ -9921,7 +9937,7 @@
       "priceIsPlaceholder": false,
       "originalPriceEgp": null,
       "stockStatus": "out_of_stock",
-      "productUrl": "https://elbadrgroupeg.store/msi-rx-7900-xtx-gaming-trio-classic-24gb-gddr6-ray-tracing-graphics-card,-6144-streams,-2500mhz-boost?path=24",
+      "productUrl": "https://elbadrgroupeg.store/msi-rx-7900-xtx-gaming-trio-classic-24gb-gddr6-ray-tracing?path=24",
       "imageUrl": "https://elbadrgroupeg.store/image/cache/catalog/MSI/9Mu96lGmYRu6hylhODGVAkuqsr-250x250.png.webp",
       "specs": {
         "template": "opencart",
@@ -9969,7 +9985,7 @@
       "priceIsPlaceholder": false,
       "originalPriceEgp": null,
       "stockStatus": "out_of_stock",
-      "productUrl": "https://elbadrgroupeg.store/palit-geforce-rtx-3060-dual-12gb-gddr6-graphics-card-3584-core-1320-mhz-gpu-1777-mhz-boost-ampere-architecture-3-x-displayport-hdmi-dual-fans-with-0-db-tech?path=24",
+      "productUrl": "https://elbadrgroupeg.store/palit-geforce-rtx-3060-dual-12gb-gddr6-graphics-card-3584-core?path=24",
       "imageUrl": "https://elbadrgroupeg.store/image/cache/catalog/Palit/LFCmzXBABcGKh2bV3pDiMqBE7Hyxjt1GFBE9wuBgaDnWDB9bp0HRvex7ex-250x250w.png.webp",
       "specs": {
         "template": "opencart",
@@ -10129,7 +10145,7 @@
       "priceIsPlaceholder": false,
       "originalPriceEgp": null,
       "stockStatus": "in_stock",
-      "productUrl": "https://elbadrgroupeg.store/pny-geforce-rtx-5060-ti-8gb-oc-dual-fan-graphics-card-gddr7-pcie-5-hdmi-displayport?path=24",
+      "productUrl": "https://elbadrgroupeg.store/pny-geforce-rtx-5060-ti-8gb-oc-dual-fan-graphics-card-gddr7?path=24",
       "imageUrl": "https://elbadrgroupeg.store/image/cache/catalog/PNY/E6KITGlctyo90s4woWaIGpnFKs-250x250.png.webp",
       "specs": {
         "template": "opencart",
@@ -10161,7 +10177,7 @@
       "priceIsPlaceholder": false,
       "originalPriceEgp": null,
       "stockStatus": "out_of_stock",
-      "productUrl": "https://elbadrgroupeg.store/pny-geforce-rtx-5070-oc-12gb-gddr7-graphics-card-triple-fan-pcie-5-hdmi-displayport?path=24",
+      "productUrl": "https://elbadrgroupeg.store/pny-geforce-rtx-5070-oc-12gb-gddr7-graphics-card-triple-fan?path=24",
       "imageUrl": "https://elbadrgroupeg.store/image/cache/catalog/PNY/Mq7rpEhwrFLxHWTuJ1FMhuWkBT-250x250.png.webp",
       "specs": {
         "template": "opencart",
@@ -10239,7 +10255,7 @@
       "category": "gpu",
       "priceEgp": 84500,
       "priceIsPlaceholder": false,
-      "originalPriceEgp": 10400,
+      "originalPriceEgp": null,
       "stockStatus": "out_of_stock",
       "productUrl": "https://elbadrgroupeg.store/pny-nvidia-rtx-a4000?path=24",
       "imageUrl": "https://elbadrgroupeg.store/image/cache/catalog/PNY/rQYFvi8hyA7WpcP7IHGE0CEEaD-250x250.png.webp",
@@ -10289,7 +10305,7 @@
       "priceIsPlaceholder": false,
       "originalPriceEgp": null,
       "stockStatus": "out_of_stock",
-      "productUrl": "https://elbadrgroupeg.store/pny-rtx-4090-24gb-xlr8-gaming-verto-epic-x-rgb-triple-fan-graphics-card?path=24",
+      "productUrl": "https://elbadrgroupeg.store/pny-rtx-4090-24gb-xlr8-gaming-verto-epic-x-rgb-triple-fan?path=24",
       "imageUrl": "https://elbadrgroupeg.store/image/cache/catalog/PNY/SDmBz6VLLqWQOT7KcyTM2CYJsNCNJY5m85Ekm-250x250.jpg.webp",
       "specs": {
         "template": "opencart",
@@ -10481,7 +10497,7 @@
       "priceIsPlaceholder": false,
       "originalPriceEgp": null,
       "stockStatus": "out_of_stock",
-      "productUrl": "https://elbadrgroupeg.store/sapphire-radeon-rx-7900-xt-gaming-graphics-card-with-20gb-gddr6-amd-rdna-3?path=24",
+      "productUrl": "https://elbadrgroupeg.store/sapphire-radeon-rx-7900-xt-gaming-graphics-card-with-20gb-gddr6?path=24",
       "imageUrl": "https://elbadrgroupeg.store/image/cache/catalog/SAPPHIRE/ZLrwWjJQ3s2phoTdaKzvgU8sY45RTrMlNwggsfGF3I3mmfoO-250x250w.jpg.webp",
       "specs": {
         "template": "opencart",
@@ -10497,7 +10513,7 @@
       "priceIsPlaceholder": false,
       "originalPriceEgp": null,
       "stockStatus": "out_of_stock",
-      "productUrl": "https://elbadrgroupeg.store/sapphire-radeon-rx-7900-xtx-gaming-graphics-card-with-24gb-gddr6-amd-rdna-3?path=24",
+      "productUrl": "https://elbadrgroupeg.store/sapphire-radeon-rx-7900-xtx-gaming-graphics-card-with-24gb?path=24",
       "imageUrl": "https://elbadrgroupeg.store/image/cache/catalog/SAPPHIRE/mH42VZ4Momat4i5Ep7y7Y7kX2Oh2rBkQ0T90TQbCKF1yf7Wm-250x250w.jpg.webp",
       "specs": {
         "template": "opencart",
@@ -10593,7 +10609,7 @@
       "priceIsPlaceholder": false,
       "originalPriceEgp": null,
       "stockStatus": "out_of_stock",
-      "productUrl": "https://elbadrgroupeg.store/zotac-gaming-geforce-rtx-3050-twin-edge-8gb-gddr6-128-bit-14-gbps-pcie-4-0-gaming-graphics-card-icestorm-2-0-advanced-cooling-freeze-fan-stop-active-fan-control-zt-a30500e-10m-1-1?path=24",
+      "productUrl": "https://elbadrgroupeg.store/zotac-gaming-geforce-rtx-3050-twin-edge-8gb-gddr6-128-bit-14?path=24",
       "imageUrl": "https://elbadrgroupeg.store/image/cache/catalog/Zotac/zDTeeNVgdfqUJPCI3goMWfY2nKHqjoyx6bLSZVSAtPa5adO-250x250w.jpg.webp",
       "specs": {
         "template": "opencart",
@@ -10625,7 +10641,7 @@
       "priceIsPlaceholder": false,
       "originalPriceEgp": 19500,
       "stockStatus": "out_of_stock",
-      "productUrl": "https://elbadrgroupeg.store/zotac-gaming-geforce-rtx-3060-amp-white-edition-12gb-gddr6-192-bit-1837-15000-hdcp-three-dp-hdmi-premium-pack?path=24",
+      "productUrl": "https://elbadrgroupeg.store/zotac-gaming-geforce-rtx-3060-amp-white-edition-12gb-gddr6-192?path=24",
       "imageUrl": "https://elbadrgroupeg.store/image/cache/catalog/Zotac/m3dRVJEI0SZKpEY2O6dZ39ZXRJXWXaGhcLhQd3BMKFQOnKO-250x250w.jpg.webp",
       "specs": {
         "template": "opencart",
@@ -10865,7 +10881,7 @@
       "priceIsPlaceholder": false,
       "originalPriceEgp": null,
       "stockStatus": "out_of_stock",
-      "productUrl": "https://elbadrgroupeg.store/zotac-rtx-4090-amp-extreme-airo-dlss-3-24gb-gddr6x-384-bit-21-gbps-pcie-4.0-gaming-graphics-card,-icestorm-3.0-advanced-cooling,-spectra-2.0-rgb-lighting,-zt-d40900b-10p?path=24",
+      "productUrl": "https://elbadrgroupeg.store/zotac-rtx-4090-amp-extreme-airo-dlss-3-24gb-gddr6x-384-bit-21?path=24",
       "imageUrl": "https://elbadrgroupeg.store/image/cache/catalog/products_2023/RyXEFOrRoinSWED42E0oQIGqZu-250x250.png.webp",
       "specs": {
         "template": "opencart",

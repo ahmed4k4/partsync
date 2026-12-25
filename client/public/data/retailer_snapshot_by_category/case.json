@@ -1,21 +1,6 @@
 {
-  "capturedAt": "2026-12-23T09:30:37.166Z",
+  "capturedAt": "2026-12-25T09:50:55.738Z",
   "products": [
-    {
-      "retailerId": "alfrensia",
-      "externalId": "aerocool-b312f-flow-tempered-glass-black-mini-tower-case-with-lux-550w-80-plus-bronze-power-supply-combo",
-      "name": "Aerocool B312F Flow Tempered Glass Black Mini Tower Case With LUX 550W 80 Plus Bronze Power Supply Combo",
-      "category": "case",
-      "priceEgp": 2749,
-      "originalPriceEgp": null,
-      "stockStatus": "unknown",
-      "productUrl": "https://alfrensia.com/en/product/aerocool-b312f-flow-tempered-glass-black-mini-tower-case-with-lux-550w-80-plus-bronze-power-supply-combo/",
-      "imageUrl": "https://alfrensia.com/wp-content/uploads/2026/07/Aerocool-B312F-Flow-Tempered-Glass-Black-Mini-Tower-Case.webp",
-      "specs": {
-        "template": "woocommerce-store-api",
-        "categorySource": "url"
-      }
-    },
     {
       "retailerId": "alfrensia",
       "externalId": "aerocool-b508a-argb-flow-lux-550w-80-plus-bronz-mid-tower-case",
@@ -231,7 +216,7 @@
       "externalId": "aerocool-p500a-panoramic-curved-glass-back-connect-support-with-4-120mm-argb-pwm-fans-white-mid-tower-gaming-case",
       "name": "Aerocool P500A Panoramic Curved Glass Back-Connect Support With 4 120mm ARGB PWM Fans White Mid Tower Gaming Case",
       "category": "case",
-      "priceEgp": 3899,
+      "priceEgp": 3999,
       "originalPriceEgp": null,
       "stockStatus": "unknown",
       "productUrl": "https://alfrensia.com/en/product/aerocool-p500a-panoramic-curved-glass-back-connect-support-with-4-120mm-argb-pwm-fans-white-mid-tower-gaming-case/",
@@ -2091,7 +2076,7 @@
       "externalId": "cooler-master-elite-301-argb-micro-tower-case",
       "name": "Cooler Master Elite 301 ARGB Micro Tower Case",
       "category": "case",
-      "priceEgp": 2758,
+      "priceEgp": 2399,
       "originalPriceEgp": null,
       "stockStatus": "unknown",
       "productUrl": "https://alfrensia.com/en/product/cooler-master-elite-301-argb-micro-tower-case/",
@@ -2121,11 +2106,26 @@
       "externalId": "cooler-master-elite-301-white-argb-micro-tower-case",
       "name": "Cooler Master Elite 301 White ARGB Micro Tower Case",
       "category": "case",
-      "priceEgp": 2808,
+      "priceEgp": 2499,
       "originalPriceEgp": null,
       "stockStatus": "unknown",
       "productUrl": "https://alfrensia.com/en/product/cooler-master-elite-301-white-argb-micro-tower-case/",
       "imageUrl": "https://alfrensia.com/wp-content/uploads/2024/12/Cooler-Master-Elite-301-White-ARGB-Micro-Tower-Case-5.webp.jpg",
+      "specs": {
+        "template": "woocommerce-store-api",
+        "categorySource": "url"
+      }
+    },
+    {
+      "retailerId": "alfrensia",
+      "externalId": "cooler-master-elite-461-black-mid-tower-case-with-850w-gold-psu",
+      "name": "Cooler Master Elite 461 Black Mid Tower Case With 850W Gold PSU",
+      "category": "case",
+      "priceEgp": 5700,
+      "originalPriceEgp": null,
+      "stockStatus": "unknown",
+      "productUrl": "https://alfrensia.com/en/product/cooler-master-elite-461-black-mid-tower-case-with-850w-gold-psu/",
+      "imageUrl": "https://alfrensia.com/wp-content/uploads/2026/11/Cooler-Master-Elite-461-Black-Mid-Tower-Case-With-850W-Gold-PSU.webp",
       "specs": {
         "template": "woocommerce-store-api",
         "categorySource": "url"
@@ -3321,8 +3321,8 @@
       "externalId": "corsair-icue-220t-rgb-airflow-tempered-glass-black-mid-tower-case",
       "name": "Corsair Icue 220T RGB Airflow Tempered Glass Black Mid Tower Case",
       "category": "case",
-      "priceEgp": 4028,
-      "originalPriceEgp": null,
+      "priceEgp": 3666,
+      "originalPriceEgp": 4028,
       "stockStatus": "unknown",
       "productUrl": "https://alfrensia.com/en/product/corsair-icue-220t-rgb-airflow-tempered-glass-black-mid-tower-case/",
       "imageUrl": "https://alfrensia.com/wp-content/uploads/2023/05/CORSAIR-ICUE-220T-RGB-AIRFLOW-TEMPERED-GLASS-BLACK-MID-TOWER-Case.jpg",
@@ -3336,8 +3336,8 @@
       "externalId": "corsair-icue-220t-rgb-airflow-tempered-glass-white-mid-tower-case",
       "name": "Corsair Icue 220T RGB Airflow Tempered Glass White Mid Tower Case",
       "category": "case",
-      "priceEgp": 4028,
-      "originalPriceEgp": null,
+      "priceEgp": 3666,
+      "originalPriceEgp": 4028,
       "stockStatus": "unknown",
       "productUrl": "https://alfrensia.com/en/product/corsair-icue-220t-rgb-airflow-tempered-glass-white-mid-tower-case/",
       "imageUrl": "https://alfrensia.com/wp-content/uploads/2025/01/Corsair-Icue-220T-RGB-Airflow-Tempered-Glass-White-Mid-Tower-Case.webp",
@@ -3381,8 +3381,8 @@
       "externalId": "corsair-icue-3000d-airflow-black-mid-tower-case",
       "name": "Corsair Icue 3000D Airflow Black Mid Tower Case",
       "category": "case",
-      "priceEgp": 4768,
-      "originalPriceEgp": null,
+      "priceEgp": 3999,
+      "originalPriceEgp": 4768,
       "stockStatus": "unknown",
       "productUrl": "https://alfrensia.com/en/product/corsair-icue-3000d-airflow-black-mid-tower-case/",
       "imageUrl": "https://alfrensia.com/wp-content/uploads/2023/08/2-14.jpg",
@@ -3396,8 +3396,8 @@
       "externalId": "corsair-icue-3000d-airflow-white-mid-tower-case",
       "name": "Corsair Icue 3000D Airflow White Mid Tower Case",
       "category": "case",
-      "priceEgp": 4768,
-      "originalPriceEgp": null,
+      "priceEgp": 3999,
+      "originalPriceEgp": 4768,
       "stockStatus": "unknown",
       "productUrl": "https://alfrensia.com/en/product/corsair-icue-3000d-airflow-white-mid-tower-case/",
       "imageUrl": "https://alfrensia.com/wp-content/uploads/2023/08/1-16.jpg",
@@ -4046,21 +4046,6 @@
       "stockStatus": "unknown",
       "productUrl": "https://alfrensia.com/en/product/darkflash-c280-eatx-pillar-less-panoramic-glass-back-connect-support-vertical-gpu-type-c-black-mid-tower-case/",
       "imageUrl": "https://alfrensia.com/wp-content/uploads/2026/03/DarkFlash-C280-Eatx-Pillar-Less-Panoramic-Glass-Back-Connect-Support-Vertical-Gpu-Type-C-Black-Mid-Tower-Case-1.webp",
-      "specs": {
-        "template": "woocommerce-store-api",
-        "categorySource": "url"
-      }
-    },
-    {
-      "retailerId": "alfrensia",
-      "externalId": "darkflash-c365-dual-glass-black-mid-tower-case",
-      "name": "DarkFlash C365 E-ATX 330mm GPU 240mm Radiator 270 Degree Dual Glass Mid Tower Case With GP650 650W 80 Plus Bronze Power Supply And 3x CL70 ARGB Fans Combo",
-      "category": "case",
-      "priceEgp": 3448,
-      "originalPriceEgp": null,
-      "stockStatus": "unknown",
-      "productUrl": "https://alfrensia.com/en/product/darkflash-c365-dual-glass-black-mid-tower-case/",
-      "imageUrl": "https://alfrensia.com/wp-content/uploads/2026/07/darkFlash-C365-Dual-Glass-Black-Mid-Tower-Case.webp",
       "specs": {
         "template": "woocommerce-store-api",
         "categorySource": "url"
@@ -5178,6 +5163,21 @@
     },
     {
       "retailerId": "alfrensia",
+      "externalId": "gamdias-aura-gc1-elite-fixed-rgb-tempered-glass-white-mid-tower-case-combo-with-650w-80-plus-bronze-power-supply",
+      "name": "Gamdias Aura GC1 Elite Fixed RGB Tempered Glass White Mid Tower Case Combo with 650W 80 Plus Bronze Power Supply",
+      "category": "case",
+      "priceEgp": 3338,
+      "originalPriceEgp": null,
+      "stockStatus": "unknown",
+      "productUrl": "https://alfrensia.com/en/product/gamdias-aura-gc1-elite-fixed-rgb-tempered-glass-white-mid-tower-case-combo-with-650w-80-plus-bronze-power-supply/",
+      "imageUrl": "https://alfrensia.com/wp-content/uploads/2026/09/Gamdias-Aura-GC1-Elite-Fixed-RGB-Tempered-Glass-White-Mid-Tower-Case-Combo-with-650W-80-Plus-Bronze-Power-Supply.webp",
+      "specs": {
+        "template": "woocommerce-store-api",
+        "categorySource": "url"
+      }
+    },
+    {
+      "retailerId": "alfrensia",
       "externalId": "gamdias-aura-gc2-elite-argb-helios-e1-600w-mid-tower-case",
       "name": "Gamdias Aura GC2 Elite ARGB + Helios E1 600W Mid Tower Case",
       "category": "case",
@@ -5811,7 +5811,7 @@
       "externalId": "hyte-y70-touch-infinite-panoramic-glass-with-14-9-inch-2-5k-ips-touchscreen-4-slot-vertical-gpu-dual-chamber-mid-tower-case",
       "name": "HYTE Y70 Touch Infinite Panoramic Glass with 14.9 Inch 2.5K IPS Touchscreen 4 Slot Vertical GPU Dual Chamber Mid Tower Case",
       "category": "case",
-      "priceEgp": 19999,
+      "priceEgp": 18499,
       "originalPriceEgp": null,
       "stockStatus": "unknown",
       "productUrl": "https://alfrensia.com/en/product/hyte-y70-touch-infinite-panoramic-glass-with-14-9-inch-2-5k-ips-touchscreen-4-slot-vertical-gpu-dual-chamber-mid-tower-case/",
@@ -5826,7 +5826,7 @@
       "externalId": "hyte-y70-touch-infinite-panoramic-glass-with-14-9-inch-2-5k-ips-touchscreen-4-slot-vertical-gpu-dual-chamber-panda-mid-tower-case",
       "name": "HYTE Y70 Touch Infinite Panoramic Glass with 14.9 Inch 2.5K IPS Touchscreen 4 Slot Vertical GPU Dual Chamber Panda Black White Mid Tower Case",
       "category": "case",
-      "priceEgp": 18500,
+      "priceEgp": 18499,
       "originalPriceEgp": null,
       "stockStatus": "unknown",
       "productUrl": "https://alfrensia.com/en/product/hyte-y70-touch-infinite-panoramic-glass-with-14-9-inch-2-5k-ips-touchscreen-4-slot-vertical-gpu-dual-chamber-panda-mid-tower-case/",
@@ -6036,7 +6036,7 @@
       "externalId": "lian-li-dan-b4-mesh-white-micro-tower-gaming-case",
       "name": "Lian Li DAN B4 Mesh White Micro Tower Gaming Case",
       "category": "case",
-      "priceEgp": 4262,
+      "priceEgp": 4100,
       "originalPriceEgp": null,
       "stockStatus": "unknown",
       "productUrl": "https://alfrensia.com/en/product/lian-li-dan-b4-mesh-white-micro-tower-gaming-case/",
@@ -6696,7 +6696,7 @@
       "externalId": "lian-li-o11d-dynamic-mini-v2-flow-white-mid-tower-gaming-case",
       "name": "Lian Li O11D Dynamic Mini V2 Flow White Mid Tower Gaming Case",
       "category": "case",
-      "priceEgp": 4988,
+      "priceEgp": 4800,
       "originalPriceEgp": null,
       "stockStatus": "unknown",
       "productUrl": "https://alfrensia.com/en/product/lian-li-o11d-dynamic-mini-v2-flow-white-mid-tower-gaming-case/",
@@ -7480,7 +7480,7 @@
       "originalPriceEgp": null,
       "stockStatus": "unknown",
       "productUrl": "https://alfrensia.com/en/product/msi-mag-forge-321r-airflow-mid-tower-gaming-case/",
-      "imageUrl": "https://alfrensia.com/wp-content/uploads/2025/06/Msi-Mag-Forge-321R-Airflow-Mid-Tower-Gaming-Case.webp",
+      "imageUrl": "https://alfrensia.com/wp-content/uploads/2025/06/Msi-Mag-Forge-321R-Airflow-Mid-Tower-Gaming-Case-5.webp",
       "specs": {
         "template": "woocommerce-store-api",
         "categorySource": "url"
@@ -9648,6 +9648,21 @@
     },
     {
       "retailerId": "alfrensia",
+      "externalId": "xigmatek-blast-ii-mid-tower-case-with-4x-argb-pwm-fans-and-valkyrie-750w-80-plus-bronze-atx-3-1-power-supply-combo",
+      "name": "Xigmatek Blast II Mid Tower Case With 4x ARGB PWM Fans And Valkyrie 750W 80 Plus Bronze ATX 3.1 Power Supply Combo",
+      "category": "case",
+      "priceEgp": 4500,
+      "originalPriceEgp": null,
+      "stockStatus": "unknown",
+      "productUrl": "https://alfrensia.com/en/product/xigmatek-blast-ii-mid-tower-case-with-4x-argb-pwm-fans-and-valkyrie-750w-80-plus-bronze-atx-3-1-power-supply-combo/",
+      "imageUrl": "https://alfrensia.com/wp-content/uploads/2026/11/Xigmatek-Blast-II-Mid-Tower-Case-With-4x-ARGB-PWM-Fans-And-Valkyrie-750W-80-Plus-Bronze-ATX-3.1-Power-Supply-Combo.webp",
+      "specs": {
+        "template": "woocommerce-store-api",
+        "categorySource": "url"
+      }
+    },
+    {
+      "retailerId": "alfrensia",
       "externalId": "xigmatek-carbonic-3k-twill-weave-carbon-fiber-panel-6063-aluminium-alloy-btf-atx-mid-tower-case",
       "name": "Xigmatek Carbonic 3K Twill Weave Carbon Fiber Panel 6063 Aluminium Alloy BTF ATX Mid Tower Case",
       "category": "case",
@@ -9768,6 +9783,21 @@
     },
     {
       "retailerId": "alfrensia",
+      "externalId": "xigmatek-crystal-storm-arctic-v2-e-atx-420mm-gpu-360mm-radiator-mid-tower-case-with-750w-80-plus-power-supply-combo",
+      "name": "Xigmatek Crystal Storm Arctic V2 E-ATX 420mm GPU 360mm Radiator Mid Tower Case With Valkyrie 750W 80 Plus Bronze ATX 3.1 Power Supply Combo",
+      "category": "case",
+      "priceEgp": 5250,
+      "originalPriceEgp": null,
+      "stockStatus": "unknown",
+      "productUrl": "https://alfrensia.com/en/product/xigmatek-crystal-storm-arctic-v2-e-atx-420mm-gpu-360mm-radiator-mid-tower-case-with-750w-80-plus-power-supply-combo/",
+      "imageUrl": "https://alfrensia.com/wp-content/uploads/2026/10/Xigmatek-Crystal-Storm-Arctic-V2-E-ATX-420mm-GPU-360mm-Radiator-Mid-Tower-Case-With-750W-80-Plus-Power-Supply-Combo.webp",
+      "specs": {
+        "template": "woocommerce-store-api",
+        "categorySource": "url"
+      }
+    },
+    {
+      "retailerId": "alfrensia",
       "externalId": "xigmatek-crystal-storm-v2-4-fan-pwm-argb-curved-tg-mid-tower-case",
       "name": "Xigmatek Crystal Storm V2 4 fan PWM Argb Curved TG Mid Tower Case",
       "category": "case",
@@ -9791,6 +9821,21 @@
       "stockStatus": "unknown",
       "productUrl": "https://alfrensia.com/en/product/xigmatek-crystal-storm-v2-e-atx-420mm-gpu-360mm-radiator-mid-tower-case-with-750w-80-plus-bronze-power-supply-combo/",
       "imageUrl": "https://alfrensia.com/wp-content/uploads/2026/10/Xigmatek-Crystal-Storm-V2-E-ATX-420mm-GPU-360mm-Radiator-Mid-Tower-Case-With-750W-80-Plus-Bronze-Power-Supply-Combo.webp",
+      "specs": {
+        "template": "woocommerce-store-api",
+        "categorySource": "url"
+      }
+    },
+    {
+      "retailerId": "alfrensia",
+      "externalId": "xigmatek-crystal-storm-v2-e-atx-420mm-gpu-360mm-radiator-mid-tower-case-with-850w-80-plus-bronze-power-supply-combo",
+      "name": "Xigmatek Crystal Storm V2 E-ATX 420mm GPU 360mm Radiator Mid Tower Case With Valkyrie 850W 80 Plus Bronze ATX 3.1 Power Supply Combo",
+      "category": "case",
+      "priceEgp": 5699,
+      "originalPriceEgp": null,
+      "stockStatus": "unknown",
+      "productUrl": "https://alfrensia.com/en/product/xigmatek-crystal-storm-v2-e-atx-420mm-gpu-360mm-radiator-mid-tower-case-with-850w-80-plus-bronze-power-supply-combo/",
+      "imageUrl": "https://alfrensia.com/wp-content/uploads/2026/10/Xigmatek-Crystal-Storm-V2-E-ATX-420mm-GPU-360mm-Radiator-Mid-Tower-Case-With-850W-80-Plus-Bronze-Power-Supply-Combo.webp",
       "specs": {
         "template": "woocommerce-store-api",
         "categorySource": "url"
@@ -10166,6 +10211,21 @@
       "stockStatus": "unknown",
       "productUrl": "https://alfrensia.com/en/product/xigmatek-gaming-y-pro-argb-super-tower-case/",
       "imageUrl": "https://alfrensia.com/wp-content/uploads/2024/02/1-6.jpg",
+      "specs": {
+        "template": "woocommerce-store-api",
+        "categorySource": "url"
+      }
+    },
+    {
+      "retailerId": "alfrensia",
+      "externalId": "xigmatek-hero-ii-air-4-fan-argb-mid-tower-case-with-valkyrie-750w-atx-3-1-80-plus-bronze-power-supply-combo",
+      "name": "Xigmatek Hero II Air 4 Fan ARGB Mid Tower Case With Valkyrie 750W ATX 3.1 80 Plus Bronze Power Supply Combo",
+      "category": "case",
+      "priceEgp": 3699,
+      "originalPriceEgp": null,
+      "stockStatus": "unknown",
+      "productUrl": "https://alfrensia.com/en/product/xigmatek-hero-ii-air-4-fan-argb-mid-tower-case-with-valkyrie-750w-atx-3-1-80-plus-bronze-power-supply-combo/",
+      "imageUrl": "https://alfrensia.com/wp-content/uploads/2026/10/Xigmatek-Hero-II-Air-4-Fan-ARGB-Mid-Tower-Case-With-Valkyrie-750W-ATX-3.1-80-Plus-Bronze-Power-Supply-Combo-6.webp",
       "specs": {
         "template": "woocommerce-store-api",
         "categorySource": "url"
@@ -10638,6 +10698,36 @@
     },
     {
       "retailerId": "alfrensia",
+      "externalId": "xigmatek-osiris-ii-super-tower-case-with-4x-140mm-argb-btf-fans-and-valkyrie-750w-80-plus-bronze-atx-3-1-power-supply-combo",
+      "name": "Xigmatek Osiris II Super Tower Case With 4x 140mm ARGB BTF Fans And Valkyrie 750W 80 Plus Bronze ATX 3.1 Power Supply Combo",
+      "category": "case",
+      "priceEgp": 4500,
+      "originalPriceEgp": null,
+      "stockStatus": "unknown",
+      "productUrl": "https://alfrensia.com/en/product/xigmatek-osiris-ii-super-tower-case-with-4x-140mm-argb-btf-fans-and-valkyrie-750w-80-plus-bronze-atx-3-1-power-supply-combo/",
+      "imageUrl": "https://alfrensia.com/wp-content/uploads/2026/11/Xigmatek-Osiris-II-Super-Tower-Case-With-4x-140mm-ARGB-BTF-Fans-And-Valkyrie-750W-80-Plus-Bronze-ATX-3.1-Power-Supply-Combo.webp",
+      "specs": {
+        "template": "woocommerce-store-api",
+        "categorySource": "url"
+      }
+    },
+    {
+      "retailerId": "alfrensia",
+      "externalId": "xigmatek-osiris-ii-super-tower-case-with-4x-140mm-argb-btf-fans-and-valkyrie-850w-80-plus-bronze-atx-3-1-power-supply-combo",
+      "name": "Xigmatek Osiris II Super Tower Case With 4x 140mm ARGB BTF Fans And Valkyrie 850W 80 Plus Bronze ATX 3.1 Power Supply Combo",
+      "category": "case",
+      "priceEgp": 5250,
+      "originalPriceEgp": null,
+      "stockStatus": "unknown",
+      "productUrl": "https://alfrensia.com/en/product/xigmatek-osiris-ii-super-tower-case-with-4x-140mm-argb-btf-fans-and-valkyrie-850w-80-plus-bronze-atx-3-1-power-supply-combo/",
+      "imageUrl": "https://alfrensia.com/wp-content/uploads/2026/11/Osiris_Main-13-1-1.png",
+      "specs": {
+        "template": "woocommerce-store-api",
+        "categorySource": "url"
+      }
+    },
+    {
+      "retailerId": "alfrensia",
       "externalId": "xigmatek-overtake-super-tower-case",
       "name": "Xigmatek Overtake Super Tower Case",
       "category": "case",
@@ -10916,21 +11006,6 @@
       "stockStatus": "unknown",
       "productUrl": "https://alfrensia.com/en/product/xigmatek-sky-m-frgb-3-fan-x-power-600w-80-white-micro-tower-case/",
       "imageUrl": "https://alfrensia.com/wp-content/uploads/2026/06/Xigmatek-Sky-M-FRGB-3-Fan-X-Power-600W-80-White-Micro-Tower-Case-2.webp",
-      "specs": {
-        "template": "woocommerce-store-api",
-        "categorySource": "url"
-      }
-    },
-    {
-      "retailerId": "alfrensia",
-      "externalId": "xigmatek-sky-m-ii-4-fan-frgb-micro-tower-case-with-x-power-600w-80-plus-white-power-supply-combo",
-      "name": "Xigmatek Sky M II 4 Fan FRGB Micro Tower Case With X-Power 600W 80 Plus White Power Supply Combo",
-      "category": "case",
-      "priceEgp": 2199,
-      "originalPriceEgp": null,
-      "stockStatus": "unknown",
-      "productUrl": "https://alfrensia.com/en/product/xigmatek-sky-m-ii-4-fan-frgb-micro-tower-case-with-x-power-600w-80-plus-white-power-supply-combo/",
-      "imageUrl": "https://alfrensia.com/wp-content/uploads/2026/10/Xigmatek-Sky-M-II-4-Fan-FRGB-Micro-Tower-Case-With-X-Power-600W-80-Plus-White-Power-Supply-Combo.webp",
       "specs": {
         "template": "woocommerce-store-api",
         "categorySource": "url"
@@ -11448,21 +11523,6 @@
     },
     {
       "retailerId": "alfrensia",
-      "externalId": "xpg-invader-xe-4x-120mm-argb-tempered-glass-with-core-shift-ii-ve-850w-80-plus-gold-black-mid-tower-case",
-      "name": "XPG Invader XE 4x 120mm ARGB Tempered Glass With Core Shift II VE 850W 80+ Gold Black Mid Tower Case",
-      "category": "case",
-      "priceEgp": 5499,
-      "originalPriceEgp": null,
-      "stockStatus": "unknown",
-      "productUrl": "https://alfrensia.com/en/product/xpg-invader-xe-4x-120mm-argb-tempered-glass-with-core-shift-ii-ve-850w-80-plus-gold-black-mid-tower-case/",
-      "imageUrl": "https://alfrensia.com/wp-content/uploads/2026/12/6_XPG-INVADER-XE-01-Front-interior-RGB.webp",
-      "specs": {
-        "template": "woocommerce-store-api",
-        "categorySource": "url"
-      }
-    },
-    {
-      "retailerId": "alfrensia",
       "externalId": "xpg-lander-500-mid-tower-case",
       "name": "Xpg Lander 500 Mid Tower Case",
       "category": "case",
@@ -11898,7 +11958,7 @@
       "externalId": "8096",
       "name": "Antec C2M ARGB White Compact Micro-ATX PC Case, 240mm Reverse Side Fan, 270° Panoramic Tempered Glass",
       "category": "case",
-      "priceEgp": 3400,
+      "priceEgp": 3399,
       "priceIsPlaceholder": false,
       "originalPriceEgp": null,
       "stockStatus": "in_stock",
@@ -11946,7 +12006,7 @@
       "externalId": "5821",
       "name": "Antec C5 ARGB Black, 7 x 120mm ARGB PWM Fans Included, Up to 10 Fans Simultaneously, Type-C 3.2 Gen 2 Port, Seamless Tempered Glass Front & Side Panels, 360mm Radiator Support, Mid-Tower ATX PC Case",
       "category": "case",
-      "priceEgp": 5499,
+      "priceEgp": 5599,
       "priceIsPlaceholder": false,
       "originalPriceEgp": null,
       "stockStatus": "in_stock",
@@ -11978,7 +12038,7 @@
       "externalId": "7195",
       "name": "Antec C5 Curve ARGB Mid-Tower ATX Gaming Case – Curved Tempered Glass Side Panel, 4 Pre-installed ARGB Fans, Solid Front Panel, USB 3.0, Supports ATX/Micro-ATX/Mini-ITX",
       "category": "case",
-      "priceEgp": 4250,
+      "priceEgp": 4650,
       "priceIsPlaceholder": false,
       "originalPriceEgp": 4999,
       "stockStatus": "in_stock",
@@ -12010,9 +12070,9 @@
       "externalId": "8101",
       "name": "Antec C6 Curve Air White Mid Tower PC Case, Three-Sided Curved Tempered Glass, Side-Mounted PSU Chamber, Back-Connect Support",
       "category": "case",
-      "priceEgp": 6200,
+      "priceEgp": 5599,
       "priceIsPlaceholder": false,
-      "originalPriceEgp": null,
+      "originalPriceEgp": 6200,
       "stockStatus": "in_stock",
       "productUrl": "https://elbadrgroupeg.store/antec-c6-curve-air-white-mid-tower-case?path=25",
       "imageUrl": "https://elbadrgroupeg.store/image/cache/catalog/Antec/Lm9AXoVduQxPcV6K9JCLamiQ33IRg-250x250.jpg.webp",
@@ -12026,7 +12086,7 @@
       "externalId": "8098",
       "name": "Antec C6 Curve ARGB Mid Tower PC Case, Three-Sided Curved Tempered Glass, Side-Mounted PSU Chamber, Back-Connect Support",
       "category": "case",
-      "priceEgp": 5400,
+      "priceEgp": 5399,
       "priceIsPlaceholder": false,
       "originalPriceEgp": null,
       "stockStatus": "in_stock",
@@ -12058,7 +12118,7 @@
       "externalId": "8100",
       "name": "Antec C6 Wood White Mid Tower PC Case, Walnut Wood Accents, Tempered Glass, Side-Mounted PSU Chamber, Back-Connect Support",
       "category": "case",
-      "priceEgp": 5400,
+      "priceEgp": 5399,
       "priceIsPlaceholder": false,
       "originalPriceEgp": null,
       "stockStatus": "in_stock",
@@ -12170,7 +12230,7 @@
       "externalId": "6071",
       "name": "Antec Connect C120R Reverse ARGB PWM Case Fan Black 3PK — Black, 5 Blade, 1800rpm, 43.2CFM, 27.2dBA, Hydraulic Bearing, 4-Pin",
       "category": "case",
-      "priceEgp": 1250,
+      "priceEgp": 1299,
       "priceIsPlaceholder": false,
       "originalPriceEgp": null,
       "stockStatus": "out_of_stock",
@@ -12186,7 +12246,7 @@
       "externalId": "6072",
       "name": "Antec Connect C120R Reverse ARGB PWM Case Fan White 3PK — Black, 5 Blade, 1800rpm, 43.2CFM, 27.2dBA, Hydraulic Bearing, 4-Pin",
       "category": "case",
-      "priceEgp": 1250,
+      "priceEgp": 1299,
       "priceIsPlaceholder": false,
       "originalPriceEgp": null,
       "stockStatus": "out_of_stock",
@@ -12222,7 +12282,7 @@
       "priceIsPlaceholder": false,
       "originalPriceEgp": null,
       "stockStatus": "out_of_stock",
-      "productUrl": "https://elbadrgroupeg.store/antec-cx300-argb-mid-tower-4x120mm-fan-gaming-case-atom-v650-650w-psu?path=25",
+      "productUrl": "https://elbadrgroupeg.store/antec-cx300-argb-mid-tower-4x120mm-fan-gaming-case-atom-v650?path=25",
       "imageUrl": "https://elbadrgroupeg.store/image/cache/catalog/Antec/KR3qZcNwaojog8nPY66u0C7hzc-250x250.png.webp",
       "specs": {
         "template": "opencart",
@@ -12302,7 +12362,7 @@
       "priceIsPlaceholder": false,
       "originalPriceEgp": null,
       "stockStatus": "out_of_stock",
-      "productUrl": "https://elbadrgroupeg.store/antec-df800-mid-tower-rgb-gaming-casing-5fans-3x-120m-argb-f-2x-120m-argb-r-atom-b650-650w-80-bronze-psu?path=25",
+      "productUrl": "https://elbadrgroupeg.store/antec-df800-mid-tower-rgb-gaming-casing-5fans-3x-120m-argb-f-2x?path=25",
       "imageUrl": "https://elbadrgroupeg.store/image/cache/catalog/Antec/a33JObSaSFXwUYQfuWUQncBEC30Rh7wf7IgWkd-250x250w.jpg.webp",
       "specs": {
         "template": "opencart",
@@ -12334,7 +12394,7 @@
       "priceIsPlaceholder": false,
       "originalPriceEgp": null,
       "stockStatus": "out_of_stock",
-      "productUrl": "https://elbadrgroupeg.store/antec-dp503-atx-mid-tower-pc-case-type-c-gen2-3-x-120mm-argb-fans-with-argb-pwm-controller-up-to-2-x-360mm-radiator-gpu-bracket-eatx-gaming-pc-case-black?path=25",
+      "productUrl": "https://elbadrgroupeg.store/antec-dp503-atx-mid-tower-pc-case-type-c-gen2-3-x-120mm-argb?path=25",
       "imageUrl": "https://elbadrgroupeg.store/image/cache/catalog/Antec/RgqEU9RmahigoLokgIbcaqdKjtgVAygXlFganmRNe-250x250.jpg.webp",
       "specs": {
         "template": "opencart",
@@ -12423,6 +12483,22 @@
     },
     {
       "retailerId": "elbadr",
+      "externalId": "6067",
+      "name": "Antec FLUX White — 5 x PWM Fans Included, High-Airflow Front Panel With Birch Wood, Type-C, 420mm Radiator & Back Connect Motherboard Support, Up to 9 Fans Simultaneously, Mid-Tower E-ATX PC Case",
+      "category": "case",
+      "priceEgp": 5700,
+      "priceIsPlaceholder": false,
+      "originalPriceEgp": null,
+      "stockStatus": "in_stock",
+      "productUrl": "https://elbadrgroupeg.store/antec-flux-white?path=25",
+      "imageUrl": "https://elbadrgroupeg.store/image/cache/catalog/Antec/8SPkVIZFJsbOL3NBvSLQYQFqk2-250x250.png.webp",
+      "specs": {
+        "template": "opencart",
+        "pageCategory": "case"
+      }
+    },
+    {
+      "retailerId": "elbadr",
       "externalId": "3636",
       "name": "Antec NX Series NX800, Mid Tower E-ATX Gaming Case, Tempered Glass Side Panel, 360 & 280 mm Radiators Support, Built-In LED Controller, 2 x 200 mm ARGB Fans in Front & 1 x 140 mm ARGB Fan in Rear",
       "category": "case",
@@ -12430,7 +12506,7 @@
       "priceIsPlaceholder": false,
       "originalPriceEgp": null,
       "stockStatus": "out_of_stock",
-      "productUrl": "https://elbadrgroupeg.store/antec-nx-series-nx800-mid-tower-e-atx-gaming-case-tempered-glass-side-panel-360-280-mm-radiators-support-built-in-led-controller-2-x-200-mm-argb-fans-in-front-1-x-120-mm-argb-fan-in-rear?path=25",
+      "productUrl": "https://elbadrgroupeg.store/antec-nx-series-nx800-mid-tower-e-atx-gaming-case-tempered?path=25",
       "imageUrl": "https://elbadrgroupeg.store/image/cache/catalog/Antec/R0Jb3NDj3fsUuPJfSI3P3HUyRUplE9wa85F27X2lw-250x250.jpg.webp",
       "specs": {
         "template": "opencart",
@@ -12446,7 +12522,7 @@
       "priceIsPlaceholder": false,
       "originalPriceEgp": null,
       "stockStatus": "out_of_stock",
-      "productUrl": "https://elbadrgroupeg.store/antec-nx-series-nx800-mid-tower-e-atx-gaming-case-tempered-glass-side-panel-360-280-mm-radiators-support-built-in-led-controller-2-x-200-mm-argb-fans-in-front-1-x-120-mm-argb-fan-in-rear-1?path=25",
+      "productUrl": "https://elbadrgroupeg.store/antec-nx-series-nx800-mid-tower-e-atx-gaming-case-tempered-1?path=25",
       "imageUrl": "https://elbadrgroupeg.store/image/cache/catalog/Antec/R2bc5Yxjy9WShpqEa0zb9lHcxTtiyKcrtxLdmSLyENBXGrw-250x250.jpg.webp",
       "specs": {
         "template": "opencart",
@@ -12494,7 +12570,7 @@
       "priceIsPlaceholder": false,
       "originalPriceEgp": null,
       "stockStatus": "out_of_stock",
-      "productUrl": "https://elbadrgroupeg.store/antec-nx290-mid-tower-rgb-gaming-casing-4fans-3x-120m-argb-f-1x-120m-argb-r-atom-b650-650w-80bronze-psu?path=25",
+      "productUrl": "https://elbadrgroupeg.store/antec-nx290-mid-tower-rgb-gaming-casing-4fans-3x-120m-4446?path=25",
       "imageUrl": "https://elbadrgroupeg.store/image/cache/catalog/Antec/B6aNBnlzDEj6W8KphOtcGQ08KdjI4rcyv6QGkqAx2-250x250.jpg.webp",
       "specs": {
         "template": "opencart",
@@ -12510,7 +12586,7 @@
       "priceIsPlaceholder": false,
       "originalPriceEgp": null,
       "stockStatus": "out_of_stock",
-      "productUrl": "https://elbadrgroupeg.store/antec-nx290-mid-tower-rgb-gaming-casing-4fans-3x-120m-argb-f-1x-120m-argb-r-atom-v550-550w-psu?path=25",
+      "productUrl": "https://elbadrgroupeg.store/antec-nx290-mid-tower-rgb-gaming-casing-4fans-3x-120m-argb-f-1x?path=25",
       "imageUrl": "https://elbadrgroupeg.store/image/cache/catalog/Antec/B6aNBnlzDEj6W8KphOtcGQ08KdjI4rcyv6QGkqAx2-250x250.jpg.webp",
       "specs": {
         "template": "opencart",
@@ -12542,7 +12618,7 @@
       "priceIsPlaceholder": false,
       "originalPriceEgp": null,
       "stockStatus": "out_of_stock",
-      "productUrl": "https://elbadrgroupeg.store/antec-nx291-mid-tower-rgb-gaming-casing-4fans-3x-120m-argb-f-1x-120m-argb-r-atom-b650-650w-80-bronze-psu?path=25",
+      "productUrl": "https://elbadrgroupeg.store/antec-nx291-mid-tower-rgb-gaming-casing-4fans-3x-120m-4447?path=25",
       "imageUrl": "https://elbadrgroupeg.store/image/cache/catalog/Antec/L3l1uXtZSqfi2E95AOTyUrkBBBM2qKeqx5AyyZDoz-250x250.jpg.webp",
       "specs": {
         "template": "opencart",
@@ -12558,7 +12634,7 @@
       "priceIsPlaceholder": false,
       "originalPriceEgp": null,
       "stockStatus": "out_of_stock",
-      "productUrl": "https://elbadrgroupeg.store/antec-nx291-mid-tower-rgb-gaming-casing-4fans-3x-120m-argb-f-1x-120m-argb-r-atom-v550-550w-psu?path=25",
+      "productUrl": "https://elbadrgroupeg.store/antec-nx291-mid-tower-rgb-gaming-casing-4fans-3x-120m-argb-f-1x?path=25",
       "imageUrl": "https://elbadrgroupeg.store/image/cache/catalog/Antec/L3l1uXtZSqfi2E95AOTyUrkBBBM2qKeqx5AyyZDoz-250x250.jpg.webp",
       "specs": {
         "template": "opencart",
@@ -12590,7 +12666,7 @@
       "priceIsPlaceholder": false,
       "originalPriceEgp": null,
       "stockStatus": "out_of_stock",
-      "productUrl": "https://elbadrgroupeg.store/antec-nx292-mid-tower-rgb-gaming-casing-4fans-3x-120m-argb-f-1x-120m-argb-r-atom-b650-650w-80-bronze-psu?path=25",
+      "productUrl": "https://elbadrgroupeg.store/antec-nx292-mid-tower-rgb-gaming-casing-4fans-3x-120m-4448?path=25",
       "imageUrl": "https://elbadrgroupeg.store/image/cache/catalog/Antec/OlvgLdjxYKyVzSJ6jFWioWd650ERxpOs6K8UydvpX-250x250.jpg.webp",
       "specs": {
         "template": "opencart",
@@ -12606,7 +12682,7 @@
       "priceIsPlaceholder": false,
       "originalPriceEgp": null,
       "stockStatus": "out_of_stock",
-      "productUrl": "https://elbadrgroupeg.store/antec-nx292-mid-tower-rgb-gaming-casing-4fans-3x-120m-argb-f-1x-120m-argb-r-atom-v550-550w-psu?path=25",
+      "productUrl": "https://elbadrgroupeg.store/antec-nx292-mid-tower-rgb-gaming-casing-4fans-3x-120m-argb-f-1x?path=25",
       "imageUrl": "https://elbadrgroupeg.store/image/cache/catalog/Antec/OlvgLdjxYKyVzSJ6jFWioWd650ERxpOs6K8UydvpX-250x250.jpg.webp",
       "specs": {
         "template": "opencart",
@@ -12718,7 +12794,7 @@
       "priceIsPlaceholder": false,
       "originalPriceEgp": null,
       "stockStatus": "out_of_stock",
-      "productUrl": "https://elbadrgroupeg.store/antec-nx4155-2x-140mm-argb-1x-120mm-argb-mid-tower-case-black-antec-atom-v550?path=25",
+      "productUrl": "https://elbadrgroupeg.store/antec-nx4155-2x-140mm-argb-1x-120mm-argb-mid-tower-case-black?path=25",
       "imageUrl": "https://elbadrgroupeg.store/image/cache/catalog/Antec/XhRkxJ4IdEuZwj1y5xlG1q3GtUXxDzsaeQhhWWmKw-250x250.jpg.webp",
       "specs": {
         "template": "opencart",
@@ -12782,7 +12858,7 @@
       "priceIsPlaceholder": false,
       "originalPriceEgp": null,
       "stockStatus": "out_of_stock",
-      "productUrl": "https://elbadrgroupeg.store/antec-nx700-mid-tower-rgb-gaming-casing-3fans-2x-185m-argb-f-1x-120m-argb-r-atom-b650-650w-80-bronze-psu?path=25",
+      "productUrl": "https://elbadrgroupeg.store/antec-nx700-mid-tower-rgb-gaming-casing-3fans-2x-185m-argb-f-1x?path=25",
       "imageUrl": "https://elbadrgroupeg.store/image/cache/catalog/Antec/ZTlmg5JX7vsyhNyq2Xr88N2Mh9ZEHW66bBCA0N6xT-250x250.jpg.webp",
       "specs": {
         "template": "opencart",
@@ -12826,7 +12902,7 @@
       "externalId": "7519",
       "name": "Antec P30 ARGB Mid-Tower PC Case (5x PWM ARGB Fans)",
       "category": "case",
-      "priceEgp": 3750,
+      "priceEgp": 3799,
       "priceIsPlaceholder": false,
       "originalPriceEgp": null,
       "stockStatus": "in_stock",
@@ -12938,7 +13014,7 @@
       "externalId": "5832",
       "name": "Antec Storm T3 (3 Packs) , PWM PC Fans, 140mm Fan, Premium High-Performance Case Fans, 4-pin PWM Connector, Computer Fans with 1500 RPM, Storm T3 Series 3 Packs",
       "category": "case",
-      "priceEgp": 1799,
+      "priceEgp": 1499,
       "priceIsPlaceholder": false,
       "originalPriceEgp": null,
       "stockStatus": "out_of_stock",
@@ -13086,7 +13162,7 @@
       "priceIsPlaceholder": false,
       "originalPriceEgp": null,
       "stockStatus": "out_of_stock",
-      "productUrl": "https://elbadrgroupeg.store/asus-a32-atx-dual-chamber-pc-case-panoramic-design-420mm-gpu-360mm-radiator?path=25",
+      "productUrl": "https://elbadrgroupeg.store/asus-a32-atx-dual-chamber-pc-case-panoramic-design-420mm-gpu?path=25",
       "imageUrl": "https://elbadrgroupeg.store/image/cache/catalog/Asus/l2rlqU69jlRU5IJJxl34feaeKX-250x250.png.webp",
       "specs": {
         "template": "opencart",
@@ -13102,7 +13178,7 @@
       "priceIsPlaceholder": false,
       "originalPriceEgp": null,
       "stockStatus": "out_of_stock",
-      "productUrl": "https://elbadrgroupeg.store/asus-a32-atx-dual-chamber-pc-case-panoramic-design-420mm-gpu-360mm-radiator-white?path=25",
+      "productUrl": "https://elbadrgroupeg.store/asus-a32-atx-dual-chamber-pc-case-panoramic-design-420mm-gpu?path=25",
       "imageUrl": "https://elbadrgroupeg.store/image/cache/catalog/Asus/Eef4gFCT8AK9UDN5jrSITOWJt6-250x250.png.webp",
       "specs": {
         "template": "opencart",
@@ -13310,7 +13386,7 @@
       "priceIsPlaceholder": false,
       "originalPriceEgp": null,
       "stockStatus": "out_of_stock",
-      "productUrl": "https://elbadrgroupeg.store/asus-rog-strix-helios-gx601-rgb-mid-tower-computer-case-for-up-to-eatx-motherboards-with-usb-3-1-front-panel-smoked-tempered-glass-brushed-aluminum-and-steel-construction-and-four-case-fans?path=25",
+      "productUrl": "https://elbadrgroupeg.store/asus-rog-strix-helios-gx601-rgb-mid-tower-computer-case-for-up?path=25",
       "imageUrl": "https://elbadrgroupeg.store/image/cache/catalog/81dQ4Pj-YYL._SL1500_-250x250.jpg.webp",
       "specs": {
         "template": "opencart",
@@ -13582,7 +13658,7 @@
       "priceIsPlaceholder": false,
       "originalPriceEgp": null,
       "stockStatus": "out_of_stock",
-      "productUrl": "https://elbadrgroupeg.store/bitfenix-enso-white-atx-case-tempered-glass-alchemy-3-0-addressable-asus-aura-sync-rgb-with-controller?path=25",
+      "productUrl": "https://elbadrgroupeg.store/bitfenix-enso-white-atx-case-tempered-glass-alchemy-3-0?path=25",
       "imageUrl": "https://elbadrgroupeg.store/image/cache/catalog/31gAMaW36cL-250x250.jpg.webp",
       "specs": {
         "template": "opencart",
@@ -13598,7 +13674,7 @@
       "priceIsPlaceholder": false,
       "originalPriceEgp": null,
       "stockStatus": "out_of_stock",
-      "productUrl": "https://elbadrgroupeg.store/bitfenix-nova-mesh-tg-black-pc-gaming-case-rgb-edition-eatx-atx-micro-atx-mini-itx-tempered-glass-aura-sync-black?path=25",
+      "productUrl": "https://elbadrgroupeg.store/bitfenix-nova-mesh-tg-black-pc-gaming-case-rgb-edition-eatx-atx?path=25",
       "imageUrl": "https://elbadrgroupeg.store/image/cache/catalog/614Va6696TL._SL1000_-250x250.jpg.webp",
       "specs": {
         "template": "opencart",
@@ -13614,7 +13690,7 @@
       "priceIsPlaceholder": false,
       "originalPriceEgp": null,
       "stockStatus": "out_of_stock",
-      "productUrl": "https://elbadrgroupeg.store/bitfenix-saber-case-eatx-atx-micro-atx-mini-itx-aura-sync-argb-aluminium-front-tempered-glass?path=25",
+      "productUrl": "https://elbadrgroupeg.store/bitfenix-saber-case-eatx-atx-micro-atx-mini-itx-aura-sync-argb?path=25",
       "imageUrl": "https://elbadrgroupeg.store/image/cache/catalog/61VtakjU5VL._SL1000_-250x250.jpg.webp",
       "specs": {
         "template": "opencart",
@@ -13662,7 +13738,7 @@
       "priceIsPlaceholder": false,
       "originalPriceEgp": null,
       "stockStatus": "out_of_stock",
-      "productUrl": "https://elbadrgroupeg.store/cooler-master-cmp-510-atx-mid-tower-with-mesh-intakes-argb-edge-strip-tempered-glass-side-panel-triple-120mm-argb-lighting-fans?path=25",
+      "productUrl": "https://elbadrgroupeg.store/cooler-master-cmp-510-atx-mid-tower-with-mesh-intakes-argb-edge?path=25",
       "imageUrl": "https://elbadrgroupeg.store/image/cache/catalog/coolermaster/z7vuPVvwJENpZk57gXAaPc4qNkhFCWg8dcvQKj-250x250w.jpg.webp",
       "specs": {
         "template": "opencart",
@@ -13934,7 +14010,7 @@
       "priceIsPlaceholder": false,
       "originalPriceEgp": null,
       "stockStatus": "out_of_stock",
-      "productUrl": "https://elbadrgroupeg.store/cooler-master-haf700-evo-h700e-ignn-s00-titanium-grey-sgcc-steel-mesh-abs-plastic-tempered-glass-atx-full-tower-computer-case?path=25",
+      "productUrl": "https://elbadrgroupeg.store/cooler-master-haf700-evo-h700e-ignn-s00-titanium-grey-sgcc?path=25",
       "imageUrl": "https://elbadrgroupeg.store/image/cache/catalog/coolermaster/0UT00fFEuYXcohgeGWSgdzCJV6s4DHAZpIXKlAlrJDdR9vxtEPWE-250x250.png.webp",
       "specs": {
         "template": "opencart",
@@ -13950,7 +14026,7 @@
       "priceIsPlaceholder": false,
       "originalPriceEgp": null,
       "stockStatus": "out_of_stock",
-      "productUrl": "https://elbadrgroupeg.store/cooler-master-haf700-titanium-grey-sgcc-steel-mesh-abs-plastic-tempered-glass-atx-full-tower-computer-case?path=25",
+      "productUrl": "https://elbadrgroupeg.store/cooler-master-haf700-titanium-grey-sgcc-steel-mesh-abs-plastic?path=25",
       "imageUrl": "https://elbadrgroupeg.store/image/cache/catalog/coolermaster/BBq68nYslBRvb73fbVQFiKaVpm9YtywJagzTdEYv08jFuHF2-250x250.png.webp",
       "specs": {
         "template": "opencart",
@@ -14078,7 +14154,7 @@
       "priceIsPlaceholder": false,
       "originalPriceEgp": null,
       "stockStatus": "out_of_stock",
-      "productUrl": "https://elbadrgroupeg.store/cooler-master-masterbox-k501l-rgb-mid-tower-gaming-cabinet-with-pre-installed-fans-and-tempered-glass-side-panel?path=25",
+      "productUrl": "https://elbadrgroupeg.store/cooler-master-masterbox-k501l-rgb-mid-tower-gaming-cabinet-with?path=25",
       "imageUrl": "https://elbadrgroupeg.store/image/cache/catalog/k501l-1-min-zoom-250x250.png.webp",
       "specs": {
         "template": "opencart",
@@ -14094,7 +14170,7 @@
       "priceIsPlaceholder": false,
       "originalPriceEgp": null,
       "stockStatus": "out_of_stock",
-      "productUrl": "https://elbadrgroupeg.store/cooler-master-masterbox-mb511-argb-atx-mid-tower-with-three-120mm-argb-fans-fine-mesh-front-panel-mesh-side-intakes-tempered-glass-argb-lighting-system?path=25",
+      "productUrl": "https://elbadrgroupeg.store/cooler-master-masterbox-mb511-argb-atx-mid-tower-with-three?path=25",
       "imageUrl": "https://elbadrgroupeg.store/image/cache/catalog/coolermaster/nou0zBFC5F10QVXvyxPQsMo7SQIyViHjQ6yq4c-250x250.png.webp",
       "specs": {
         "template": "opencart",
@@ -14124,7 +14200,7 @@
       "category": "case",
       "priceEgp": 3300,
       "priceIsPlaceholder": false,
-      "originalPriceEgp": null,
+      "originalPriceEgp": 8500,
       "stockStatus": "out_of_stock",
       "productUrl": "https://elbadrgroupeg.store/cooler-master-masterbox-mb520-rgb-atx-mid-tower-psu-600w?path=25",
       "imageUrl": "https://elbadrgroupeg.store/image/cache/catalog/11-119-357-V15-250x250w.jpg.webp",
@@ -14142,7 +14218,7 @@
       "priceIsPlaceholder": false,
       "originalPriceEgp": null,
       "stockStatus": "out_of_stock",
-      "productUrl": "https://elbadrgroupeg.store/cooler-master-masterbox-mb530p-atx-case-come-with-3-x-120mm-argb-fans-and-controller-along-with-3-x-tempered-glass-panel?path=25",
+      "productUrl": "https://elbadrgroupeg.store/cooler-master-masterbox-mb530p-atx-case-come-with-3-x-120mm?path=25",
       "imageUrl": "https://elbadrgroupeg.store/image/cache/catalog/11-119-354-V19-250x250w.jpg.webp",
       "specs": {
         "template": "opencart",
@@ -14158,7 +14234,7 @@
       "priceIsPlaceholder": false,
       "originalPriceEgp": null,
       "stockStatus": "out_of_stock",
-      "productUrl": "https://elbadrgroupeg.store/cooler-master-masterbox-mb600l-v2-tempered-glass-with-odd-psu-elite-600w?path=25",
+      "productUrl": "https://elbadrgroupeg.store/cooler-master-masterbox-mb600l-v2-tempered-glass-with-odd-psu?path=25",
       "imageUrl": "https://elbadrgroupeg.store/image/cache/catalog/coolermaster/J63Mu3ljCnXuz4sGsllZWBE3XGvNZEK6Os1avqSpie0PRtArmTshHhNesEM3V-250x250.png.webp",
       "specs": {
         "template": "opencart",
@@ -14174,7 +14250,7 @@
       "priceIsPlaceholder": false,
       "originalPriceEgp": null,
       "stockStatus": "out_of_stock",
-      "productUrl": "https://elbadrgroupeg.store/cooler-master-masterbox-q500l-matx-tower-w-atx-mb-support-magnetic-dust-filter-transparent-acrylic-side-panel-adjustable-i-o-fully-ventilated-for-airflow?path=25",
+      "productUrl": "https://elbadrgroupeg.store/cooler-master-masterbox-q500l-matx-tower-w-atx-mb-support?path=25",
       "imageUrl": "https://elbadrgroupeg.store/image/cache/catalog/61CZuJ4-IsL._SL1200_-250x250w.jpg.webp",
       "specs": {
         "template": "opencart",
@@ -14206,7 +14282,7 @@
       "priceIsPlaceholder": false,
       "originalPriceEgp": null,
       "stockStatus": "out_of_stock",
-      "productUrl": "https://elbadrgroupeg.store/cooler-master-masterbox-td500-mesh-black-airflow-atx-mid-tower-with-polygonal-mesh-front-panel-crystalline-tempered-glass-e-atx-up-to-10-5-three-120mm-argb-fans-argb-lighting-system?path=25",
+      "productUrl": "https://elbadrgroupeg.store/cooler-master-masterbox-td500-mesh-black-airflow-atx-mid-tower?path=25",
       "imageUrl": "https://elbadrgroupeg.store/image/cache/catalog/coolermaster/7P4aAzZ1OfQ7idLumxwZej0Xf1YACHRCyDJOpUpeKwPwP0bqHaMBK5Fhw-250x250.png.webp",
       "specs": {
         "template": "opencart",
@@ -14254,7 +14330,7 @@
       "priceIsPlaceholder": false,
       "originalPriceEgp": 7000,
       "stockStatus": "out_of_stock",
-      "productUrl": "https://elbadrgroupeg.store/cooler-master-masterbox-td500-mesh-white-airflow-atx-mid-tower-with-polygonal-mesh-front-panel-crystalline-tempered-glass-e-atx-up-to-10-5-three-120mm-argb-fans-argb-lighting-system-1-1?path=25",
+      "productUrl": "https://elbadrgroupeg.store/cooler-master-masterbox-td500-mesh-white-airflow-atx-mid-tower?path=25",
       "imageUrl": "https://elbadrgroupeg.store/image/cache/catalog/coolermaster/gZ3wuyA1I2qA9yPZz3EoQjMaq8aRcJAaJZQUJIaEfAWiL272YGgq641ou-250x250.png.webp",
       "specs": {
         "template": "opencart",
@@ -14270,7 +14346,7 @@
       "priceIsPlaceholder": false,
       "originalPriceEgp": null,
       "stockStatus": "out_of_stock",
-      "productUrl": "https://elbadrgroupeg.store/cooler-master-mastercase-h500-argb-airflow-atx-mid-tower-with-mesh-transparent-front-panel-option-2-x-200mm-argb-fans-and-a-tempered-glass-side-panel-mcm-h500-ignn-s01?path=25",
+      "productUrl": "https://elbadrgroupeg.store/cooler-master-mastercase-h500-argb-airflow-atx-mid-tower-with?path=25",
       "imageUrl": "https://elbadrgroupeg.store/image/cache/catalog/coolermaster/2dei5bnymEIW6ql3cHJTNnpQUphwI3wyH0VZbuE-250x250w.jpg.webp",
       "specs": {
         "template": "opencart",
@@ -14286,7 +14362,7 @@
       "priceIsPlaceholder": false,
       "originalPriceEgp": null,
       "stockStatus": "out_of_stock",
-      "productUrl": "https://elbadrgroupeg.store/cooler-master-mastercase-h500-atx-mid-tower-tempered-glass-panel-two-200mm-rgb-fans-with-controller-and-case-handle-for-transport?path=25",
+      "productUrl": "https://elbadrgroupeg.store/cooler-master-mastercase-h500-atx-mid-tower-tempered-glass?path=25",
       "imageUrl": "https://elbadrgroupeg.store/image/cache/catalog/11-119-350-V03-250x250w.jpg.webp",
       "specs": {
         "template": "opencart",
@@ -14302,7 +14378,7 @@
       "priceIsPlaceholder": false,
       "originalPriceEgp": null,
       "stockStatus": "out_of_stock",
-      "productUrl": "https://elbadrgroupeg.store/cooler-master-mastercase-h500m-atx-mid-tower-four-tempered-glass-panels-two-200mm-argb-fans-with-controller-and-three-cable-management-covers-case?path=25",
+      "productUrl": "https://elbadrgroupeg.store/cooler-master-mastercase-h500m-atx-mid-tower-four-tempered?path=25",
       "imageUrl": "https://elbadrgroupeg.store/image/cache/catalog/11-119-349-V13-250x250w.jpg.webp",
       "specs": {
         "template": "opencart",
@@ -14318,7 +14394,7 @@
       "priceIsPlaceholder": false,
       "originalPriceEgp": null,
       "stockStatus": "out_of_stock",
-      "productUrl": "https://elbadrgroupeg.store/cooler-master-mastercase-h500p-mesh-argb-airflow-atx-mid-tower-with-dual-200mm-argb-fans-gun-metal-mesh-front-panel-tempered-glass-side-panel-argb-lighting-system?path=25",
+      "productUrl": "https://elbadrgroupeg.store/cooler-master-mastercase-h500p-mesh-argb-airflow-atx-mid-tower?path=25",
       "imageUrl": "https://elbadrgroupeg.store/image/cache/catalog/coolermaster/8z0wf59GnPExZG3x32e0A0EmyMcem2DozVAHkqPJRUyU3CLvUbhI-250x250.png.webp",
       "specs": {
         "template": "opencart",
@@ -14334,7 +14410,7 @@
       "priceIsPlaceholder": false,
       "originalPriceEgp": null,
       "stockStatus": "out_of_stock",
-      "productUrl": "https://elbadrgroupeg.store/cooler-master-mastercase-h500p-mesh-white-argb-airflow-atx-mid-tower-with-dual-200mm-argb-fans-mesh-front-panel-tempered-glass-side-panel-argb-lighting-system?path=25",
+      "productUrl": "https://elbadrgroupeg.store/cooler-master-mastercase-h500p-mesh-white-argb-airflow-atx-mid?path=25",
       "imageUrl": "https://elbadrgroupeg.store/image/cache/catalog/coolermaster/MuW9YJ3QxGhXxR8PRXdKD9GU2XU9vaLaPFbPVve-250x250w.jpg.webp",
       "specs": {
         "template": "opencart",
@@ -14366,7 +14442,7 @@
       "priceIsPlaceholder": false,
       "originalPriceEgp": null,
       "stockStatus": "out_of_stock",
-      "productUrl": "https://elbadrgroupeg.store/cooler-master-mastercase-sl600m-w-aluminum-panels-vertical-chimney-layout-type-c-i-o-panel-noise-reduction-technology-discreet-top-air-vents?path=25",
+      "productUrl": "https://elbadrgroupeg.store/cooler-master-mastercase-sl600m-w-aluminum-panels-vertical?path=25",
       "imageUrl": "https://elbadrgroupeg.store/image/cache/catalog/11-119-364-V01-250x250w.jpg.webp",
       "specs": {
         "template": "opencart",
@@ -14606,7 +14682,7 @@
       "priceIsPlaceholder": false,
       "originalPriceEgp": null,
       "stockStatus": "out_of_stock",
-      "productUrl": "https://elbadrgroupeg.store/corsair-4000d-tempered-glass-mid-tower-atx-case-black-cc-9011198-ww?path=25",
+      "productUrl": "https://elbadrgroupeg.store/corsair-4000d-tempered-glass-mid-tower-atx-case-black-cc?path=25",
       "imageUrl": "https://elbadrgroupeg.store/image/cache/catalog/Corsair/4nxqjMwPpgy2yNsZgrUx34aV8B-250x250.png.webp",
       "specs": {
         "template": "opencart",
@@ -14622,7 +14698,7 @@
       "priceIsPlaceholder": false,
       "originalPriceEgp": null,
       "stockStatus": "out_of_stock",
-      "productUrl": "https://elbadrgroupeg.store/corsair-5000d-airflow-tempered-glass-mid-tower-atx-pc-case-%E2%80%94-black?path=25",
+      "productUrl": "https://elbadrgroupeg.store/corsair-5000d-airflow-tempered-glass-mid-tower-atx-pc-case-black?path=25",
       "imageUrl": "https://elbadrgroupeg.store/image/cache/catalog/Corsair/JWauikZQe8TaL9UlpFz6m1D3Bl93EPAkr-250x250.png.webp",
       "specs": {
         "template": "opencart",
@@ -14638,7 +14714,7 @@
       "priceIsPlaceholder": false,
       "originalPriceEgp": null,
       "stockStatus": "out_of_stock",
-      "productUrl": "https://elbadrgroupeg.store/corsair-5000d-airflow-tempered-glass-mid-tower-atx-pc-case-%E2%80%94-white?path=25",
+      "productUrl": "https://elbadrgroupeg.store/corsair-5000d-airflow-tempered-glass-mid-tower-atx-pc-case-white?path=25",
       "imageUrl": "https://elbadrgroupeg.store/image/cache/catalog/Corsair/jeRJLe3r97636AiFQ6NvGEshsHxzrpwuKXrO5-250x250.png.webp",
       "specs": {
         "template": "opencart",
@@ -14702,7 +14778,7 @@
       "priceIsPlaceholder": false,
       "originalPriceEgp": null,
       "stockStatus": "out_of_stock",
-      "productUrl": "https://elbadrgroupeg.store/corsair-carbide-series-270r-black-steel-windowed-atx-mid-tower-case?path=25",
+      "productUrl": "https://elbadrgroupeg.store/corsair-carbide-series-270r-black-steel-windowed-atx-mid-tower?path=25",
       "imageUrl": "https://elbadrgroupeg.store/image/cache/catalog/11-139-088-01-250x250w.jpg.webp",
       "specs": {
         "template": "opencart",
@@ -14718,7 +14794,7 @@
       "priceIsPlaceholder": false,
       "originalPriceEgp": null,
       "stockStatus": "out_of_stock",
-      "productUrl": "https://elbadrgroupeg.store/corsair-carbide-series-275r-cc-9011133-ww-white-steel-plastic-tempered-glass-atx-mid-tower-gaming-case?path=25",
+      "productUrl": "https://elbadrgroupeg.store/corsair-carbide-series-275r-cc-9011133-ww-white-steel-plastic?path=25",
       "imageUrl": "https://elbadrgroupeg.store/image/cache/catalog/11-139-116-V01-250x250w.jpg.webp",
       "specs": {
         "template": "opencart",
@@ -14734,7 +14810,7 @@
       "priceIsPlaceholder": false,
       "originalPriceEgp": null,
       "stockStatus": "out_of_stock",
-      "productUrl": "https://elbadrgroupeg.store/corsair-carbide-series-spec-05-cc-9011138-ww-black-steel-plastic-acrylic-atx-mid-tower-gaming-case?path=25",
+      "productUrl": "https://elbadrgroupeg.store/corsair-carbide-series-spec-05-cc-9011138-ww-black-steel?path=25",
       "imageUrl": "https://elbadrgroupeg.store/image/cache/catalog/11-139-122-V01-250x250w.jpg.webp",
       "specs": {
         "template": "opencart",
@@ -14750,7 +14826,7 @@
       "priceIsPlaceholder": false,
       "originalPriceEgp": null,
       "stockStatus": "out_of_stock",
-      "productUrl": "https://elbadrgroupeg.store/corsair-carbide-series-spec-06-cc-9011145-ww-white-steel-plastic-tempered-glass-atx-mid-tower-computer-case?path=25",
+      "productUrl": "https://elbadrgroupeg.store/corsair-carbide-series-spec-06-cc-9011145-ww-white-steel?path=25",
       "imageUrl": "https://elbadrgroupeg.store/image/cache/catalog/11-139-133-V20-250x250w.jpg.webp",
       "specs": {
         "template": "opencart",
@@ -14766,7 +14842,7 @@
       "priceIsPlaceholder": false,
       "originalPriceEgp": null,
       "stockStatus": "out_of_stock",
-      "productUrl": "https://elbadrgroupeg.store/corsair-carbide-series-spec-06-rgb-cc-9011146-ww-black-steel-plastic-tempered-glass-atx-mid-tower-computer-case?path=25",
+      "productUrl": "https://elbadrgroupeg.store/corsair-carbide-series-spec-06-rgb-cc-9011146-ww-black-steel?path=25",
       "imageUrl": "https://elbadrgroupeg.store/image/cache/catalog/11-139-132-V25-250x250w.jpg.webp",
       "specs": {
         "template": "opencart",
@@ -14782,7 +14858,7 @@
       "priceIsPlaceholder": false,
       "originalPriceEgp": null,
       "stockStatus": "out_of_stock",
-      "productUrl": "https://elbadrgroupeg.store/corsair-carbide-series-spec-delta-rgb-tempered-glass-mid-tower-atx-gaming-case-black-power-supply-vs-550w?path=25",
+      "productUrl": "https://elbadrgroupeg.store/corsair-carbide-series-spec-delta-rgb-tempered-glass-mid-tower?path=25",
       "imageUrl": "https://elbadrgroupeg.store/image/cache/catalog/11-139-136-V20-250x250w.jpg.webp",
       "specs": {
         "template": "opencart",
@@ -14798,7 +14874,7 @@
       "priceIsPlaceholder": false,
       "originalPriceEgp": null,
       "stockStatus": "out_of_stock",
-      "productUrl": "https://elbadrgroupeg.store/corsair-crystal-460x-rgb-white-cc-9011129-ww-white-steel-tempered-glass-atx-mid-tower-computer-case?path=25",
+      "productUrl": "https://elbadrgroupeg.store/corsair-crystal-460x-rgb-white-cc-9011129-ww-white-steel?path=25",
       "imageUrl": "https://elbadrgroupeg.store/image/cache/catalog/11-139-110-V01-250x250w.jpg.webp",
       "specs": {
         "template": "opencart",
@@ -14814,7 +14890,7 @@
       "priceIsPlaceholder": false,
       "originalPriceEgp": null,
       "stockStatus": "out_of_stock",
-      "productUrl": "https://elbadrgroupeg.store/corsair-crystal-570x-rgb-tempered-glass-premium-atx-mid-tower-case-white?path=25",
+      "productUrl": "https://elbadrgroupeg.store/corsair-crystal-570x-rgb-tempered-glass-premium-atx-mid-tower?path=25",
       "imageUrl": "https://elbadrgroupeg.store/image/cache/catalog/11-139-092-V01-250x250w.jpg.webp",
       "specs": {
         "template": "opencart",
@@ -14876,7 +14952,7 @@
       "category": "case",
       "priceEgp": 4100,
       "priceIsPlaceholder": false,
-      "originalPriceEgp": 10400,
+      "originalPriceEgp": 8500,
       "stockStatus": "out_of_stock",
       "productUrl": "https://elbadrgroupeg.store/corsair-graphite-series-760t-full-tower-windowed-case-black?path=25",
       "imageUrl": "https://elbadrgroupeg.store/image/cache/catalog/760T_three_quarter_hero_up_blk-250x250h.png.webp",
@@ -14894,7 +14970,7 @@
       "priceIsPlaceholder": false,
       "originalPriceEgp": null,
       "stockStatus": "out_of_stock",
-      "productUrl": "https://elbadrgroupeg.store/corsair-icue-220t-rgb-airflow-cc-9011173-ww-black-steel-plastic-tempered-glass-atx-mid-tower-computer-case?path=25",
+      "productUrl": "https://elbadrgroupeg.store/corsair-icue-220t-rgb-airflow-cc-9011173-ww-black-steel-plastic?path=25",
       "imageUrl": "https://elbadrgroupeg.store/image/cache/catalog/Corsair/Wm9GrYXfl8m7SNzJDhAUwg0zj76PF3Sgaz014Ey-250x250w.jpg.webp",
       "specs": {
         "template": "opencart",
@@ -14910,7 +14986,7 @@
       "priceIsPlaceholder": false,
       "originalPriceEgp": null,
       "stockStatus": "out_of_stock",
-      "productUrl": "https://elbadrgroupeg.store/corsair-icue-220t-rgb-airflow-cc-9011173-ww-black-steel-plastic-tempered-glass-atx-mid-tower-computer-case-1?path=25",
+      "productUrl": "https://elbadrgroupeg.store/corsair-icue-220t-rgb-airflow-cc-9011173-ww-black-steel-3771?path=25",
       "imageUrl": "https://elbadrgroupeg.store/image/cache/catalog/Corsair/4MLzaNPw5Z8esIDnZcQwJjdtfapTgLnQTK1I2qM5XQLtr50BKiBQ0TR-250x250w.jpg.webp",
       "specs": {
         "template": "opencart",
@@ -14958,7 +15034,7 @@
       "priceIsPlaceholder": false,
       "originalPriceEgp": null,
       "stockStatus": "out_of_stock",
-      "productUrl": "https://elbadrgroupeg.store/corsair-icue-4000x-rgb-cc-9011205-ww-white-steel-plastic-tempered-glass-atx-mid-tower-computer-case?path=25",
+      "productUrl": "https://elbadrgroupeg.store/corsair-icue-4000x-rgb-cc-9011205-ww-white-steel-plastic?path=25",
       "imageUrl": "https://elbadrgroupeg.store/image/cache/catalog/Corsair/Aqyb4LDxlgWEXF3ihRmAYF1qkIpnDLZ9Xalr4Sh-250x250w.jpg.webp",
       "specs": {
         "template": "opencart",
@@ -15022,7 +15098,7 @@
       "priceIsPlaceholder": false,
       "originalPriceEgp": null,
       "stockStatus": "out_of_stock",
-      "productUrl": "https://elbadrgroupeg.store/corsair-icue-5000t-rgb-tempered-glass-mid-tower-atx-pc-case-%E2%80%94-black?path=25",
+      "productUrl": "https://elbadrgroupeg.store/corsair-icue-5000t-rgb-tempered-glass-mid-tower-atx-pc-case?path=25",
       "imageUrl": "https://elbadrgroupeg.store/image/cache/catalog/Corsair/xE9FMpKzsXgM47neGJMYQQfASDRnGFBIvxnV0Lz-250x250.png.webp",
       "specs": {
         "template": "opencart",
@@ -15070,7 +15146,7 @@
       "priceIsPlaceholder": false,
       "originalPriceEgp": null,
       "stockStatus": "out_of_stock",
-      "productUrl": "https://elbadrgroupeg.store/corsair-obsidian-series-1000d-cc-9011148-ww-super-tower-case-premium-tempered-glass-and-aluminum-smart-case?path=25",
+      "productUrl": "https://elbadrgroupeg.store/corsair-obsidian-series-1000d-cc-9011148-ww-super-tower-case?path=25",
       "imageUrl": "https://elbadrgroupeg.store/image/cache/catalog/Corsair/9R5XZUHnEkjFnau3WzPQUbAhRlDHLDes7-250x250.png.webp",
       "specs": {
         "template": "opencart",
@@ -15182,7 +15258,7 @@
       "priceIsPlaceholder": false,
       "originalPriceEgp": null,
       "stockStatus": "out_of_stock",
-      "productUrl": "https://elbadrgroupeg.store/cougar-gemini-t-tempered-glass-mid-tower-rgb-led-gaming-case-with-tool-less-side-panels?path=25",
+      "productUrl": "https://elbadrgroupeg.store/cougar-gemini-t-tempered-glass-mid-tower-rgb-led-gaming-case?path=25",
       "imageUrl": "https://elbadrgroupeg.store/image/cache/catalog/51UyDvXLbML._SL1000_-250x250.jpg.webp",
       "specs": {
         "template": "opencart",
@@ -15214,7 +15290,7 @@
       "priceIsPlaceholder": false,
       "originalPriceEgp": null,
       "stockStatus": "out_of_stock",
-      "productUrl": "https://elbadrgroupeg.store/cougar-panzer-evo-rgb-black-atx-full-tower-rgb-led-gaming-case-with-remote?path=25",
+      "productUrl": "https://elbadrgroupeg.store/cougar-panzer-evo-rgb-black-atx-full-tower-rgb-led-gaming-case?path=25",
       "imageUrl": "https://elbadrgroupeg.store/image/cache/catalog/11-553-035-V10-250x250w.jpg.webp",
       "specs": {
         "template": "opencart",
@@ -15357,7 +15433,7 @@
       "priceEgp": 3199,
       "priceIsPlaceholder": false,
       "originalPriceEgp": null,
-      "stockStatus": "in_stock",
+      "stockStatus": "out_of_stock",
       "productUrl": "https://elbadrgroupeg.store/darkflash-c365-e-atx-pc-case-3x-cl70-fans-650w-psu?path=25",
       "imageUrl": "https://elbadrgroupeg.store/image/cache/catalog/darkFlash/KKTyhmHv8nWfLjBKsGGONvwFAu-250x250.png.webp",
       "specs": {
@@ -15690,9 +15766,9 @@
       "externalId": "8087",
       "name": "DarkFlash K430 BTF ATX PC Case (Black) – Includes 4x DM20 ARGB Fans & GS750 750W 80+ Bronze ATX 3.1 PSU",
       "category": "case",
-      "priceEgp": 5250,
+      "priceEgp": 4999,
       "priceIsPlaceholder": false,
-      "originalPriceEgp": null,
+      "originalPriceEgp": 5250,
       "stockStatus": "in_stock",
       "productUrl": "https://elbadrgroupeg.store/darkflash-k430-btf-atx-pc-case-4x-dm20-gs750-bundle?path=25",
       "imageUrl": "https://elbadrgroupeg.store/image/cache/catalog/darkFlash/fR0JdFgtqwF9PfCF0jPRnQGI4pnMSalmukvHDh9dJ6gKUV9QGiqQ-250x250.jpg.webp",
@@ -15916,7 +15992,7 @@
       "category": "case",
       "priceEgp": 3750,
       "priceIsPlaceholder": false,
-      "originalPriceEgp": null,
+      "originalPriceEgp": 8500,
       "stockStatus": "out_of_stock",
       "productUrl": "https://elbadrgroupeg.store/gamdias-athena-p3-atx-case-tempered-glass?path=25",
       "imageUrl": "https://elbadrgroupeg.store/image/cache/catalog/GAMDIAS/3ItvxiXqyqJuAt0NTJ26Ut9gXC-250x250.png.webp",
@@ -15980,7 +16056,7 @@
       "category": "case",
       "priceEgp": 3000,
       "priceIsPlaceholder": false,
-      "originalPriceEgp": null,
+      "originalPriceEgp": 8500,
       "stockStatus": "out_of_stock",
       "productUrl": "https://elbadrgroupeg.store/gamdias-aura-gc1-elite-argb-mesh-mid-tower?path=25",
       "imageUrl": "https://elbadrgroupeg.store/image/cache/catalog/GAMDIAS/Vay5U6scrVOR8w1jDVqblD7yAA-250x250.png.webp",
@@ -16012,7 +16088,7 @@
       "category": "case",
       "priceEgp": 6325,
       "priceIsPlaceholder": false,
-      "originalPriceEgp": 10400,
+      "originalPriceEgp": null,
       "stockStatus": "out_of_stock",
       "productUrl": "https://elbadrgroupeg.store/gamdias-neso-p1-pro-ww-white-atx-case-tempered-glass?path=25",
       "imageUrl": "https://elbadrgroupeg.store/image/cache/catalog/GAMDIAS/LptkXv3DzGquq748COBhCxm5Hs-250x250.png.webp",
@@ -16236,7 +16312,7 @@
       "category": "case",
       "priceEgp": 4500,
       "priceIsPlaceholder": false,
-      "originalPriceEgp": 10400,
+      "originalPriceEgp": null,
       "stockStatus": "out_of_stock",
       "productUrl": "https://elbadrgroupeg.store/gigabyte-c500-panoramic-stealth-ice?path=25",
       "imageUrl": "https://elbadrgroupeg.store/image/cache/catalog/Gigabyte/JERtJckGptvMMtFMX3hGSUo1OI-250x250.png.webp",
@@ -16382,7 +16458,7 @@
       "priceIsPlaceholder": false,
       "originalPriceEgp": null,
       "stockStatus": "out_of_stock",
-      "productUrl": "https://elbadrgroupeg.store/hyte-y40-pitch-black-atx-mid-tower-case-50l-vertical-gpu-pcie4-riser?path=25",
+      "productUrl": "https://elbadrgroupeg.store/hyte-y40-pitch-black-atx-mid-tower-case-50l-vertical-gpu-pcie4?path=25",
       "imageUrl": "https://elbadrgroupeg.store/image/cache/catalog/HYTE/ce4aBeanhhF97S3UXbitWDpqwc-250x250.png.webp",
       "specs": {
         "template": "opencart",
@@ -16926,7 +17002,7 @@
       "priceIsPlaceholder": false,
       "originalPriceEgp": null,
       "stockStatus": "out_of_stock",
-      "productUrl": "https://elbadrgroupeg.store/lian-li-bora-digital-series-rgb-br-digital-3r-s-120mm-addressable-rgb-led-pwm-fan-3-fans-pack-black-frame?path=62",
+      "productUrl": "https://elbadrgroupeg.store/lian-li-bora-digital-series-rgb-br-digital-3r-s-120mm?path=62",
       "imageUrl": "https://elbadrgroupeg.store/image/cache/catalog/Lian-Li/nsgt97Zo8f7P1lW9DWIZWvlNUR5xh8qjOdM2leOsALJR9XlM-250x250w.jpg.webp",
       "specs": {
         "template": "opencart",
@@ -16942,7 +17018,7 @@
       "priceIsPlaceholder": false,
       "originalPriceEgp": null,
       "stockStatus": "out_of_stock",
-      "productUrl": "https://elbadrgroupeg.store/lian-li-bora-digital-series-rgb-br-digital-3r-s-120mm-3-fans-pack-grey-frame?path=62",
+      "productUrl": "https://elbadrgroupeg.store/lian-li-bora-digital-series-rgb-br-digital-3r-s-120mm-3-fans-1?path=62",
       "imageUrl": "https://elbadrgroupeg.store/image/cache/catalog/Lian-Li/ZjKwuzPB2o7wR1eauJA3Xmg9khA9os1mw25SESgmUUyvawzy-250x250w.jpg.webp",
       "specs": {
         "template": "opencart",
@@ -16958,11 +17034,43 @@
       "priceIsPlaceholder": false,
       "originalPriceEgp": null,
       "stockStatus": "out_of_stock",
-      "productUrl": "https://elbadrgroupeg.store/lian-li-bora-digital-series-rgb-br-digital-3r-s-120mm-3-fans-pack-silver-frame?path=62",
+      "productUrl": "https://elbadrgroupeg.store/lian-li-bora-digital-series-rgb-br-digital-3r-s-120mm-3-fans?path=62",
       "imageUrl": "https://elbadrgroupeg.store/image/cache/catalog/Lian-Li/6rpx3JVrShcRtRe1PRurVGajZoGMZa8jSp028OXG6-250x250w.jpg.webp",
       "specs": {
         "template": "opencart",
         "pageCategory": "cooling"
+      }
+    },
+    {
+      "retailerId": "elbadr",
+      "externalId": "4472",
+      "name": "LIAN LI LANCOOL 205 Black Mid-Tower Chassis ATX",
+      "category": "case",
+      "priceEgp": 2650,
+      "priceIsPlaceholder": false,
+      "originalPriceEgp": null,
+      "stockStatus": "out_of_stock",
+      "productUrl": "https://elbadrgroupeg.store/lian-li-lancool-205-black-mid-tower-chassis-atx-tempered-glass?path=25",
+      "imageUrl": "https://elbadrgroupeg.store/image/cache/catalog/Lian-Li/aB6heDePq9hrsSWJ38oOo1GYppY1es1cF1MTni0jCwplbFMGFzYt-250x250.jpg.webp",
+      "specs": {
+        "template": "opencart",
+        "pageCategory": "case"
+      }
+    },
+    {
+      "retailerId": "elbadr",
+      "externalId": "3930",
+      "name": "Lian Li LANCOOL 205 MESH Black Gaming Case",
+      "category": "case",
+      "priceEgp": 2350,
+      "priceIsPlaceholder": false,
+      "originalPriceEgp": null,
+      "stockStatus": "out_of_stock",
+      "productUrl": "https://elbadrgroupeg.store/lian-li-mesh-airflow-atx-pc-case-gaming-computer-case-mid-tower?path=25",
+      "imageUrl": "https://elbadrgroupeg.store/image/cache/catalog/Lian-Li/4obgWyHouN38ZOYQfrIQ298HrgrJEnmAD020w4cyv-250x250w.jpg.webp",
+      "specs": {
+        "template": "opencart",
+        "pageCategory": "case"
       }
     },
     {
@@ -16972,10 +17080,26 @@
       "category": "case",
       "priceEgp": 3500,
       "priceIsPlaceholder": false,
-      "originalPriceEgp": null,
+      "originalPriceEgp": 8500,
       "stockStatus": "out_of_stock",
       "productUrl": "https://elbadrgroupeg.store/lian-li-lancool-205-mesh-white-gaming-case?path=25",
       "imageUrl": "https://elbadrgroupeg.store/image/cache/catalog/Lian-Li/I8N9wqsIMP8d50QYDZQJiIQoV08UHmj7f84F3pXmoWMsPGks-250x250h.jpg.webp",
+      "specs": {
+        "template": "opencart",
+        "pageCategory": "case"
+      }
+    },
+    {
+      "retailerId": "elbadr",
+      "externalId": "4471",
+      "name": "LIAN LI LANCOOL 205 White Mid-Tower Chassis ATX",
+      "category": "case",
+      "priceEgp": 3000,
+      "priceIsPlaceholder": false,
+      "originalPriceEgp": null,
+      "stockStatus": "out_of_stock",
+      "productUrl": "https://elbadrgroupeg.store/lian-li-lancool-205-white-mid-tower-chassis-atx-tempered-glass?path=25",
+      "imageUrl": "https://elbadrgroupeg.store/image/cache/catalog/Lian-Li/pNfhUsB8ZXuHNikxQR2eVpjNAaRbOVdgdeREkby2wUABLOW5LRN5-250x250.jpg.webp",
       "specs": {
         "template": "opencart",
         "pageCategory": "case"
@@ -17022,7 +17146,7 @@
       "priceIsPlaceholder": false,
       "originalPriceEgp": null,
       "stockStatus": "out_of_stock",
-      "productUrl": "https://elbadrgroupeg.store/lian-li-lancool-215-x-black-steel-tempered-glass-atx-mid-tower-computer-case?path=25",
+      "productUrl": "https://elbadrgroupeg.store/lian-li-lancool-215-x-black-steel-tempered-glass-atx-mid-tower?path=25",
       "imageUrl": "https://elbadrgroupeg.store/image/cache/catalog/Lian-Li/LAttatEW6QyWNs9KhXwK0WktH0g72jsBjYNV4eOLn-250x250.jpg.webp",
       "specs": {
         "template": "opencart",
@@ -17070,7 +17194,7 @@
       "priceIsPlaceholder": false,
       "originalPriceEgp": null,
       "stockStatus": "out_of_stock",
-      "productUrl": "https://elbadrgroupeg.store/lian-li-lancool-ii-mesh-performance-black-tempered-glass-atx-case-black-color-lancool-ii-mesh-performance-x?path=25",
+      "productUrl": "https://elbadrgroupeg.store/lian-li-lancool-ii-mesh-performance-black-tempered-glass-atx?path=25",
       "imageUrl": "https://elbadrgroupeg.store/image/cache/catalog/products_2021/wuupZ3NxQOaU8XbeHwbqm8Qki98Xan0BNZmGLb35P-250x250w.jpg.webp",
       "specs": {
         "template": "opencart",
@@ -17086,7 +17210,7 @@
       "priceIsPlaceholder": false,
       "originalPriceEgp": null,
       "stockStatus": "out_of_stock",
-      "productUrl": "https://elbadrgroupeg.store/lian-li-lancool-ii-mesh-rgb-black-tempered-glass-atx-case-black-color-lancool-ii-mesh-rgb-x?path=25",
+      "productUrl": "https://elbadrgroupeg.store/lian-li-lancool-ii-mesh-rgb-black-tempered-glass-atx-case-black?path=25",
       "imageUrl": "https://elbadrgroupeg.store/image/cache/catalog/Lian-Li/5izz5V3vHAL0waPGgPNeiJdlSJsewUmQica9nkzy1-250x250w.jpg.webp",
       "specs": {
         "template": "opencart",
@@ -17102,7 +17226,7 @@
       "priceIsPlaceholder": false,
       "originalPriceEgp": null,
       "stockStatus": "out_of_stock",
-      "productUrl": "https://elbadrgroupeg.store/lian-li-lancool-ii-mesh-rgb-white-tempered-glass-atx-case-white-color-lancool-ii-mesh-rgb-w-1?path=25",
+      "productUrl": "https://elbadrgroupeg.store/lian-li-lancool-ii-mesh-rgb-white-tempered-glass-atx-case-3934?path=25",
       "imageUrl": "https://elbadrgroupeg.store/image/cache/catalog/Lian-Li/ArEwxmTYHTM3BZ97RXyc6ItdxicKtZGViQUnT0cBY-250x250w.jpg.webp",
       "specs": {
         "template": "opencart",
@@ -17118,7 +17242,7 @@
       "priceIsPlaceholder": false,
       "originalPriceEgp": null,
       "stockStatus": "out_of_stock",
-      "productUrl": "https://elbadrgroupeg.store/lian-li-lancool-ii-mesh-rgb-white-tempered-glass-atx-case-white-color-lancool-ii-mesh-rgb-w?path=25",
+      "productUrl": "https://elbadrgroupeg.store/lian-li-lancool-ii-mesh-rgb-white-tempered-glass-atx-case-white?path=25",
       "imageUrl": "https://elbadrgroupeg.store/image/cache/catalog/Lian-Li/ZzBNwClUuYGq52vOqExHpyItaUwqSTvW2B9l1qKGL-250x250w.jpg.webp",
       "specs": {
         "template": "opencart",
@@ -17134,7 +17258,7 @@
       "priceIsPlaceholder": false,
       "originalPriceEgp": null,
       "stockStatus": "out_of_stock",
-      "productUrl": "https://elbadrgroupeg.store/lian-li-lancool-ii-white-tempered-glass-atx-case-white-color-lancool-ii?path=25",
+      "productUrl": "https://elbadrgroupeg.store/lian-li-lancool-ii-white-tempered-glass-atx-case-white-color?path=25",
       "imageUrl": "https://elbadrgroupeg.store/image/cache/catalog/Lian-Li/LmQXX7ThMGfxefLySWuIFS787HurXbLmbXIrzrnHS-250x250w.jpg.webp",
       "specs": {
         "template": "opencart",
@@ -17164,7 +17288,7 @@
       "category": "case",
       "priceEgp": 7250,
       "priceIsPlaceholder": false,
-      "originalPriceEgp": null,
+      "originalPriceEgp": 8500,
       "stockStatus": "in_stock",
       "productUrl": "https://elbadrgroupeg.store/lian-li-lancool-iii-rgb-white?path=25",
       "imageUrl": "https://elbadrgroupeg.store/image/cache/catalog/Lian-Li/0Evyf44EOZ5JqaRZk0RJ9ge31B-250x250.png.webp",
@@ -17244,7 +17368,7 @@
       "category": "case",
       "priceEgp": 11700,
       "priceIsPlaceholder": false,
-      "originalPriceEgp": 10400,
+      "originalPriceEgp": null,
       "stockStatus": "in_stock",
       "productUrl": "https://elbadrgroupeg.store/lian-li-o11-dynamic-evo-xl?path=25",
       "imageUrl": "https://elbadrgroupeg.store/image/cache/catalog/Lian-Li/Om556rq9HyVAOshlURGlbeDY0K-250x250.png.webp",
@@ -17358,7 +17482,7 @@
       "priceIsPlaceholder": false,
       "originalPriceEgp": null,
       "stockStatus": "out_of_stock",
-      "productUrl": "https://elbadrgroupeg.store/lian-li-pc-o11-dynamic-black-tempered-glass-on-the-front-and-left-side-chassis-body-secc-atx-mid-tower-gaming-computer-case-pc-o11dx-black?path=25",
+      "productUrl": "https://elbadrgroupeg.store/lian-li-pc-o11-dynamic-black-tempered-glass-on-the-front-and?path=25",
       "imageUrl": "https://elbadrgroupeg.store/image/cache/catalog/Lian-Li/aieSvN3hSKLeGbmKQPMYSGFivpbkbGOivXWHyFwYk-250x250.jpg.webp",
       "specs": {
         "template": "opencart",
@@ -17374,7 +17498,7 @@
       "priceIsPlaceholder": false,
       "originalPriceEgp": null,
       "stockStatus": "out_of_stock",
-      "productUrl": "https://elbadrgroupeg.store/lian-li-pc-o11-dynamic-white-tempered-glass-on-the-front-and-left-sides-chassis-body-secc-atx-mid-tower-gaming-computer-case-pc-o11dw?path=25",
+      "productUrl": "https://elbadrgroupeg.store/lian-li-pc-o11-dynamic-white-tempered-glass-on-the-front-and?path=25",
       "imageUrl": "https://elbadrgroupeg.store/image/cache/catalog/Lian-Li/pyJnQItH5jMyXjRzynZkMUGbbpOdyqwCvc7Wuty0Z8vZcpo3yydibk0xhr-250x250w.jpg.webp",
       "specs": {
         "template": "opencart",
@@ -17390,7 +17514,7 @@
       "priceIsPlaceholder": false,
       "originalPriceEgp": null,
       "stockStatus": "out_of_stock",
-      "productUrl": "https://elbadrgroupeg.store/lian-li-pc-o11-dynamic-razer-edition-black-tempered-glass-on-the-front-and-left-side-chassis-body-secc-atx-mid-tower-gaming-computer-case-pc-o11d-razer?path=25",
+      "productUrl": "https://elbadrgroupeg.store/lian-li-pc-o11-dynamic-razer-edition-black-tempered-glass-on?path=25",
       "imageUrl": "https://elbadrgroupeg.store/image/cache/catalog/products_2021/oW2i3OmTXmg0PJpYk4T9YGYCS5aht1AMytNMQ2HQUjbfkkEEncYGpDOpHO-250x250w.jpg.webp",
       "specs": {
         "template": "opencart",
@@ -17454,7 +17578,7 @@
       "priceIsPlaceholder": false,
       "originalPriceEgp": null,
       "stockStatus": "out_of_stock",
-      "productUrl": "https://elbadrgroupeg.store/msi-mag-forge-100r-atx-mid-tower-computer-case-2x120mm-argb-1x12mm-black?path=25",
+      "productUrl": "https://elbadrgroupeg.store/msi-mag-forge-100r-atx-mid-tower-computer-case-2x120mm-argb?path=25",
       "imageUrl": "https://elbadrgroupeg.store/image/cache/catalog/msi/2Q5f57RkyHkNTN7Hed2l4jOhYfa7XjxS6dYZTjBtEm8r4QkTifvnv9SFobxOaFa-250x250w.png.webp",
       "specs": {
         "template": "opencart",
@@ -17566,7 +17690,7 @@
       "priceIsPlaceholder": false,
       "originalPriceEgp": null,
       "stockStatus": "out_of_stock",
-      "productUrl": "https://elbadrgroupeg.store/msi-mpg-gungnir-100d-mid-tower-chassis-support-up-to-eatx-motherboard-side-panel-of-4mm-tempered-glass-120mm-fan-reserved-cooling-space-and-front-usb-3-0-ports?path=25",
+      "productUrl": "https://elbadrgroupeg.store/msi-mpg-gungnir-100d-mid-tower-chassis-support-up-to-eatx?path=25",
       "imageUrl": "https://elbadrgroupeg.store/image/cache/catalog/51+2KSGuLOL._AC_SL1080_-250x250w.jpg.webp",
       "specs": {
         "template": "opencart",
@@ -17598,7 +17722,7 @@
       "priceIsPlaceholder": false,
       "originalPriceEgp": null,
       "stockStatus": "out_of_stock",
-      "productUrl": "https://elbadrgroupeg.store/msi-mpg-velox-100r-mid-tower-pc-case-supports-e-atx-atx-micro-atx-mini-itx-motherboards,-tempered-glass-side-panel,-4x-120mm-argb-fans-included,-up-to-380mm-gpu-length,-175mm-cpu-cooler-height,-usb-3.2-gen-2x2-type-c,-7-expansion-slots,-argb-lighting?path=25",
+      "productUrl": "https://elbadrgroupeg.store/msi-mpg-velox-100r-mid-tower-pc-case-supports-e-atx-atx-micro?path=25",
       "imageUrl": "https://elbadrgroupeg.store/image/cache/catalog/MSI/zF4GrvSag5bzAzYWjt4iR32CJr-250x250.png.webp",
       "specs": {
         "template": "opencart",
@@ -17646,7 +17770,7 @@
       "priceIsPlaceholder": false,
       "originalPriceEgp": null,
       "stockStatus": "out_of_stock",
-      "productUrl": "https://elbadrgroupeg.store/nzxt-h-series-h7-elite-edition-atx-mid-tower-chassis-black-color-cm-h71eb-02?path=25",
+      "productUrl": "https://elbadrgroupeg.store/nzxt-h-series-h7-elite-edition-atx-mid-tower-chassis-black?path=25",
       "imageUrl": "https://elbadrgroupeg.store/image/cache/catalog/NZXT/OEWT8lcJz5ZlqJXyAjLXxsAhlT-250x250.png.webp",
       "specs": {
         "template": "opencart",
@@ -17678,7 +17802,7 @@
       "priceIsPlaceholder": false,
       "originalPriceEgp": null,
       "stockStatus": "out_of_stock",
-      "productUrl": "https://elbadrgroupeg.store/nzxt-h200-mini-itx-pc-gaming-case-tempered-glass-panel-all-steel-construction-enhanced-cable-management-system-water-cooling-ready-black?path=25",
+      "productUrl": "https://elbadrgroupeg.store/nzxt-h200-mini-itx-pc-gaming-case-tempered-glass-panel-all?path=25",
       "imageUrl": "https://elbadrgroupeg.store/image/cache/catalog/large_380e1cdabdd668d2-250x250.jpg.webp",
       "specs": {
         "template": "opencart",
@@ -17694,7 +17818,7 @@
       "priceIsPlaceholder": false,
       "originalPriceEgp": null,
       "stockStatus": "out_of_stock",
-      "productUrl": "https://elbadrgroupeg.store/nzxt-h200-mini-itx-pc-gaming-case-tempered-glass-panel-all-steel-construction-enhanced-cable-management-system-water-cooling-ready-black-blue?path=25",
+      "productUrl": "https://elbadrgroupeg.store/nzxt-h200-mini-itx-pc-gaming-case-tempered-glass-panel-all-1?path=25",
       "imageUrl": "https://elbadrgroupeg.store/image/cache/catalog/large_1d5b81ffc9dab31a-250x250.jpg.webp",
       "specs": {
         "template": "opencart",
@@ -17710,7 +17834,7 @@
       "priceIsPlaceholder": false,
       "originalPriceEgp": null,
       "stockStatus": "out_of_stock",
-      "productUrl": "https://elbadrgroupeg.store/nzxt-h200-mini-itx-pc-gaming-case-tempered-glass-panel-all-steel-construction-enhanced-cable-management-system-water-cooling-ready-black-red?path=25",
+      "productUrl": "https://elbadrgroupeg.store/nzxt-h200-mini-itx-pc-gaming-case-tempered-glass-panel-all-2?path=25",
       "imageUrl": "https://elbadrgroupeg.store/image/cache/catalog/large_4a61a5a579bb0a45-250x250.jpg.webp",
       "specs": {
         "template": "opencart",
@@ -17724,9 +17848,9 @@
       "category": "case",
       "priceEgp": 1950,
       "priceIsPlaceholder": false,
-      "originalPriceEgp": 10400,
+      "originalPriceEgp": null,
       "stockStatus": "out_of_stock",
-      "productUrl": "https://elbadrgroupeg.store/nzxt-h200-mini-itx-pc-gaming-case-tempered-glass-panel-all-steel-construction-enhanced-cable-management-system-water-cooling-ready-white-black?path=25",
+      "productUrl": "https://elbadrgroupeg.store/nzxt-h200-mini-itx-pc-gaming-case-tempered-glass-panel-all-3?path=25",
       "imageUrl": "https://elbadrgroupeg.store/image/cache/catalog/large_5c2fffc8e8cc5bf9-250x250.jpg.webp",
       "specs": {
         "template": "opencart",
@@ -17758,7 +17882,7 @@
       "priceIsPlaceholder": false,
       "originalPriceEgp": 7500,
       "stockStatus": "out_of_stock",
-      "productUrl": "https://elbadrgroupeg.store/nzxt-h5-flow-all-black-cc-h51fb-01-black-sgcc-steel,-tempered-glass-atx,-micro-atx,-mini-itx-computer-cases?path=25",
+      "productUrl": "https://elbadrgroupeg.store/nzxt-h5-flow-all-black-cc-h51fb-01-black-sgcc-steel-tempered?path=25",
       "imageUrl": "https://elbadrgroupeg.store/image/cache/catalog/NZXT/jQxCbLrQASZChsNMmevMcONpEJ-250x250.png.webp",
       "specs": {
         "template": "opencart",
@@ -17822,7 +17946,7 @@
       "priceIsPlaceholder": false,
       "originalPriceEgp": null,
       "stockStatus": "out_of_stock",
-      "productUrl": "https://elbadrgroupeg.store/nzxt-h6-flow-compact-dual-chamber-mid-tower-airflow-case,-black,-cc-h61fb-01?path=25",
+      "productUrl": "https://elbadrgroupeg.store/nzxt-h6-flow-compact-dual-chamber-mid-tower-airflow-case-black?path=25",
       "imageUrl": "https://elbadrgroupeg.store/image/cache/catalog/NZXT/itNFKKLotKcw8F6GqbDeVG7Mu1-250x250.png.webp",
       "specs": {
         "template": "opencart",
@@ -17838,7 +17962,7 @@
       "priceIsPlaceholder": false,
       "originalPriceEgp": null,
       "stockStatus": "out_of_stock",
-      "productUrl": "https://elbadrgroupeg.store/nzxt-h6-flow-compact-dual-chamber-mid-tower-airflow-case,-white,-cc-h61fw-01?path=25",
+      "productUrl": "https://elbadrgroupeg.store/nzxt-h6-flow-compact-dual-chamber-mid-tower-airflow-case-white?path=25",
       "imageUrl": "https://elbadrgroupeg.store/image/cache/catalog/NZXT/hKRlAU4cxfzw4d7i2SgD6j0ASe-250x250.png.webp",
       "specs": {
         "template": "opencart",
@@ -17886,7 +18010,7 @@
       "priceIsPlaceholder": false,
       "originalPriceEgp": null,
       "stockStatus": "out_of_stock",
-      "productUrl": "https://elbadrgroupeg.store/nzxt-h9-elite-all-black-cm-h91eb-01-premium-dual-chamber-mid-tower-rgb-fans-case?path=25",
+      "productUrl": "https://elbadrgroupeg.store/nzxt-h9-elite-all-black-cm-h91eb-01-premium-dual-chamber-mid?path=25",
       "imageUrl": "https://elbadrgroupeg.store/image/cache/catalog/NZXT/lhC1E2BLGxgRaDVMKDIdMJ2VlI-250x250.png.webp",
       "specs": {
         "template": "opencart",
@@ -17998,7 +18122,7 @@
       "priceIsPlaceholder": false,
       "originalPriceEgp": null,
       "stockStatus": "out_of_stock",
-      "productUrl": "https://elbadrgroupeg.store/redragon-gc-f006-computer-case-120mm-pc-cooling-fan-rgb-led-quiet-high-airflow-adjustable-color-led-fan-cpu-cooler-and-radiators-3-packs?path=62",
+      "productUrl": "https://elbadrgroupeg.store/redragon-gc-f006-computer-case-120mm-pc-cooling-fan-rgb-led?path=62",
       "imageUrl": "https://elbadrgroupeg.store/image/cache/catalog/Redragon/rqrQ0YAURd5Iyaz5X1m017CXdXDxGwBv8E5xtZwPoiAClG45tFZN-250x250.png.webp",
       "specs": {
         "template": "opencart",
@@ -18014,7 +18138,7 @@
       "priceIsPlaceholder": false,
       "originalPriceEgp": null,
       "stockStatus": "out_of_stock",
-      "productUrl": "https://elbadrgroupeg.store/redragon-gc-f007-computer-case-120mm-pc-cooling-fan-rgb-led-quiet-high-airflow-adjustable-color-led-fan-cpu-cooler-and-radiators-3-packs?path=62",
+      "productUrl": "https://elbadrgroupeg.store/redragon-gc-f007-computer-case-120mm-pc-cooling-fan-rgb-led?path=62",
       "imageUrl": "https://elbadrgroupeg.store/image/cache/catalog/Redragon/4zHBLMBiXiPYvJ12eWP9jW5fb9CG8Aw6UJGSB7yUsv2k0XTinsgRSWNDGO1uNjE4BJpekmICu-250x250.jpg.webp",
       "specs": {
         "template": "opencart",
@@ -18046,7 +18170,7 @@
       "priceIsPlaceholder": false,
       "originalPriceEgp": null,
       "stockStatus": "out_of_stock",
-      "productUrl": "https://elbadrgroupeg.store/redragon-grindor-gc-510-mid-tower-case-tempered-glass-mini-itx-microatx-and-atx-support-up-to-6-fans?path=25",
+      "productUrl": "https://elbadrgroupeg.store/redragon-grindor-gc-510-mid-tower-case-tempered-glass-mini-itx?path=25",
       "imageUrl": "https://elbadrgroupeg.store/image/cache/catalog/Redragon/1wiwOZzPEeKoFVNAwAJTcrnyf4WBD61aqvSBYyxlw-250x250h.jpg.webp",
       "specs": {
         "template": "opencart",
@@ -18060,9 +18184,9 @@
       "category": "case",
       "priceEgp": 1800,
       "priceIsPlaceholder": false,
-      "originalPriceEgp": 10400,
+      "originalPriceEgp": null,
       "stockStatus": "out_of_stock",
-      "productUrl": "https://elbadrgroupeg.store/redragon-grindor-gc-510-mid-tower-case-support-up-to-6-fans-600w-psu?path=25",
+      "productUrl": "https://elbadrgroupeg.store/redragon-grindor-gc-510-mid-tower-case-support-up-to-6-fans?path=25",
       "imageUrl": "https://elbadrgroupeg.store/image/cache/catalog/Redragon/1wiwOZzPEeKoFVNAwAJTcrnyf4WBD61aqvSBYyxlw-250x250h.jpg.webp",
       "specs": {
         "template": "opencart",
@@ -18094,7 +18218,7 @@
       "priceIsPlaceholder": false,
       "originalPriceEgp": null,
       "stockStatus": "out_of_stock",
-      "productUrl": "https://elbadrgroupeg.store/redragon-rd-gc-601-sideswipe-tempered-glass-black-steel-atx-mid-tower-desktop-chassis?path=25",
+      "productUrl": "https://elbadrgroupeg.store/redragon-rd-gc-601-sideswipe-tempered-glass-black-steel-atx-mid?path=25",
       "imageUrl": "https://elbadrgroupeg.store/image/cache/catalog/GC-601-1__41668.1545305028-250x250.png.webp",
       "specs": {
         "template": "opencart",
@@ -18238,7 +18362,7 @@
       "priceIsPlaceholder": false,
       "originalPriceEgp": null,
       "stockStatus": "out_of_stock",
-      "productUrl": "https://elbadrgroupeg.store/thermaltake-ah-t600-snow-helicopter-styled-open-frame-tempered-glass-swing-door-e-atx-full-tower-case-ca-1q4-00m6wn-00?path=25",
+      "productUrl": "https://elbadrgroupeg.store/thermaltake-ah-t600-snow-helicopter-styled-open-frame-tempered?path=25",
       "imageUrl": "https://elbadrgroupeg.store/image/cache/catalog/thermaltake/OYNfY0hy1PrCR2F8H8LvrQLkztlbi3f6UAt10LO-250x250w.jpg.webp",
       "specs": {
         "template": "opencart",
@@ -18254,7 +18378,7 @@
       "priceIsPlaceholder": false,
       "originalPriceEgp": null,
       "stockStatus": "out_of_stock",
-      "productUrl": "https://elbadrgroupeg.store/thermaltake-level-20-gt-full-tower-argb-e-atx-gaming-computer-case?path=25",
+      "productUrl": "https://elbadrgroupeg.store/thermaltake-level-20-gt-full-tower-argb-e-atx-gaming-computer?path=25",
       "imageUrl": "https://elbadrgroupeg.store/image/cache/catalog/thermaltake/t4cZy5sCQvGYgnoq066tXldTOL7Vz0vomK2SJRn3y8SxAOPu-250x250h.jpg.webp",
       "specs": {
         "template": "opencart",
@@ -18270,7 +18394,7 @@
       "priceIsPlaceholder": false,
       "originalPriceEgp": null,
       "stockStatus": "out_of_stock",
-      "productUrl": "https://elbadrgroupeg.store/thermaltake-level-20-mt-argb-black-spcc-tempered-glass-atx-mid-tower-computer-case?path=25",
+      "productUrl": "https://elbadrgroupeg.store/thermaltake-level-20-mt-argb-black-spcc-tempered-glass-atx-mid?path=25",
       "imageUrl": "https://elbadrgroupeg.store/image/cache/catalog/thermaltake/uxN5TSrEvEPFByZNhBzNTsthY2VdbA3y1uGEDn3-250x250w.jpg.webp",
       "specs": {
         "template": "opencart",
@@ -18286,7 +18410,7 @@
       "priceIsPlaceholder": false,
       "originalPriceEgp": null,
       "stockStatus": "out_of_stock",
-      "productUrl": "https://elbadrgroupeg.store/thermaltake-ca-1i3-00m1wn-05-view-21-tg-tempered-glass-rgb-plus-pc-case-black?path=25",
+      "productUrl": "https://elbadrgroupeg.store/thermaltake-ca-1i3-00m1wn-05-view-21-tg-tempered-glass-rgb-plus?path=25",
       "imageUrl": "https://elbadrgroupeg.store/image/cache/catalog/thermaltake/rFtiL4UlbmHMukWuEBWyrQE6uIylmVls8wv1whpzCmRSzmZOiYI1wKD4z7Z47botR6xZ3BuHrzDdjH-250x250.jpg.webp",
       "specs": {
         "template": "opencart",
@@ -18318,7 +18442,7 @@
       "priceIsPlaceholder": false,
       "originalPriceEgp": null,
       "stockStatus": "out_of_stock",
-      "productUrl": "https://elbadrgroupeg.store/thermaltake-view-32-rgb-tempered-glass-atx-tt-lcs-certified-black-gaming-mid-tower-computer-case?path=25",
+      "productUrl": "https://elbadrgroupeg.store/thermaltake-view-32-rgb-tempered-glass-atx-tt-lcs-certified?path=25",
       "imageUrl": "https://elbadrgroupeg.store/image/cache/catalog/11-133-373-Z01-250x250w.jpg.webp",
       "specs": {
         "template": "opencart",
@@ -18334,7 +18458,7 @@
       "priceIsPlaceholder": false,
       "originalPriceEgp": null,
       "stockStatus": "out_of_stock",
-      "productUrl": "https://elbadrgroupeg.store/thermaltake-view-37-motherboard-sync-argb-e-atx-mid-tower-gaming-computer-case-with-3-argb-5v-motherboard-sync-rgb-fans-pre-installed-ca-1j7-00m1wn-04?path=25",
+      "productUrl": "https://elbadrgroupeg.store/thermaltake-view-37-motherboard-sync-argb-e-atx-mid-tower?path=25",
       "imageUrl": "https://elbadrgroupeg.store/image/cache/catalog/11-133-389-V01-250x250w.jpg.webp",
       "specs": {
         "template": "opencart",
@@ -18350,7 +18474,7 @@
       "priceIsPlaceholder": false,
       "originalPriceEgp": null,
       "stockStatus": "out_of_stock",
-      "productUrl": "https://elbadrgroupeg.store/thermaltake-view-37-rgb-gull-wing-window-e-atx-mb-sync-capable-vertical-gpu-modular-black-gaming-mid-tower-computer-case?path=25",
+      "productUrl": "https://elbadrgroupeg.store/thermaltake-view-37-rgb-gull-wing-window-e-atx-mb-sync-capable?path=25",
       "imageUrl": "https://elbadrgroupeg.store/image/cache/catalog/11-133-370-V18-250x250w.jpg.webp",
       "specs": {
         "template": "opencart",
@@ -18366,7 +18490,7 @@
       "priceIsPlaceholder": false,
       "originalPriceEgp": null,
       "stockStatus": "out_of_stock",
-      "productUrl": "https://elbadrgroupeg.store/thermaltake-view-37-riing-edition-gull-wing-window-e-atx-vertical-gpu-modular-black-gaming-mid-tower-computer-case?path=25",
+      "productUrl": "https://elbadrgroupeg.store/thermaltake-view-37-riing-edition-gull-wing-window-e-atx?path=25",
       "imageUrl": "https://elbadrgroupeg.store/image/cache/catalog/11-133-369-V01-250x250w.jpg.webp",
       "specs": {
         "template": "opencart",
@@ -18382,7 +18506,7 @@
       "priceIsPlaceholder": false,
       "originalPriceEgp": null,
       "stockStatus": "out_of_stock",
-      "productUrl": "https://elbadrgroupeg.store/thermaltake-view-51-motherboard-sync-argb-e-atx-full-tower-gaming-computer-case-with-2-x-200mm-argb-5v-motherboard-sync-rgb-fans-140mm-black-rear-fan-pre-installed?path=25",
+      "productUrl": "https://elbadrgroupeg.store/thermaltake-view-51-motherboard-sync-argb-e-atx-full-tower?path=25",
       "imageUrl": "https://elbadrgroupeg.store/image/cache/catalog/thermaltake/qunInoAye9jQVHaiOQITADtz80vQQHOEjjvAUiM-250x250w.jpg.webp",
       "specs": {
         "template": "opencart",
@@ -18670,7 +18794,7 @@
       "priceIsPlaceholder": false,
       "originalPriceEgp": null,
       "stockStatus": "out_of_stock",
-      "productUrl": "https://elbadrgroupeg.store/xigmatek-blast-black-e-atx-pc-case-x-power-750w-psu-4-argb-fans-tempered-glass?path=25",
+      "productUrl": "https://elbadrgroupeg.store/xigmatek-blast-black-e-atx-pc-case-x-power-750w-psu-4-argb-fans?path=25",
       "imageUrl": "https://elbadrgroupeg.store/image/cache/catalog/XIGMATEK/j36CFLpix9JffzxvViHEFuAyBm-250x250.png.webp",
       "specs": {
         "template": "opencart",
@@ -18798,7 +18922,7 @@
       "priceIsPlaceholder": false,
       "originalPriceEgp": null,
       "stockStatus": "out_of_stock",
-      "productUrl": "https://elbadrgroupeg.store/xigmatek-hero-ii-air-atx-pc-case-x-power-750w-psu-4-argb-fans-tempered-glass-mesh-panel?path=25",
+      "productUrl": "https://elbadrgroupeg.store/xigmatek-hero-ii-air-atx-pc-case-x-power-750w-psu-4-argb-fans?path=25",
       "imageUrl": "https://elbadrgroupeg.store/image/cache/catalog/XIGMATEK/e5JNiRLysUKxpay7bXa5Kjw3vP-250x250.png.webp",
       "specs": {
         "template": "opencart",
@@ -18814,7 +18938,7 @@
       "priceIsPlaceholder": false,
       "originalPriceEgp": null,
       "stockStatus": "out_of_stock",
-      "productUrl": "https://elbadrgroupeg.store/xigmatek-hero-ii-air-atx-pc-case-750w-psu-4-argb-fans-tempered-glass-mesh-panel?path=25",
+      "productUrl": "https://elbadrgroupeg.store/xigmatek-hero-ii-air-atx-pc-case-750w-psu-4-argb-fans-tempered?path=25",
       "imageUrl": "https://elbadrgroupeg.store/image/cache/catalog/XIGMATEK/e5JNiRLysUKxpay7bXa5Kjw3vP-250x250.png.webp",
       "specs": {
         "template": "opencart",
@@ -18830,7 +18954,7 @@
       "priceIsPlaceholder": false,
       "originalPriceEgp": null,
       "stockStatus": "out_of_stock",
-      "productUrl": "https://elbadrgroupeg.store/xigmatek-master-x-gaming-mid-tower-case-rainbow-rgb-fans-600w-psu?path=25",
+      "productUrl": "https://elbadrgroupeg.store/xigmatek-master-x-gaming-mid-tower-case-rainbow-rgb-fans-600w?path=25",
       "imageUrl": "https://elbadrgroupeg.store/image/cache/catalog/XIGMATEK/I009THYd68xL7QBZrnX8GoL1eT1EKdcPjQw8UFgHHpp6RX-250x250.jpg.webp",
       "specs": {
         "template": "opencart",
@@ -18974,7 +19098,7 @@
       "priceIsPlaceholder": false,
       "originalPriceEgp": null,
       "stockStatus": "out_of_stock",
-      "productUrl": "https://elbadrgroupeg.store/xigmatek-zest-eatx-usb3-0x22-0x2-front-left-tg-rainbow-led-bar-front-2xcy200-rear-1xcy120-rainbow-hub-remote?path=25",
+      "productUrl": "https://elbadrgroupeg.store/xigmatek-zest-eatx-usb3-0x22-0x2-front-left-tg-rainbow-led-bar?path=25",
       "imageUrl": "https://elbadrgroupeg.store/image/cache/catalog/XIGMATEK/qUjZrRVdwQ6ny9UedmbUaU7L1NIz34FDoEi4NnyN5XBjkP-250x250h.jpg.webp",
       "specs": {
         "template": "opencart",
@@ -19022,7 +19146,7 @@
       "priceIsPlaceholder": false,
       "originalPriceEgp": null,
       "stockStatus": "out_of_stock",
-      "productUrl": "https://elbadrgroupeg.store/xpg-defender-mid-tower-atx-mesh-front-panel-efficient-airflow-tempered-glass-pc-case-black?path=25",
+      "productUrl": "https://elbadrgroupeg.store/xpg-defender-mid-tower-atx-mesh-front-panel-efficient-airflow-1?path=25",
       "imageUrl": "https://elbadrgroupeg.store/image/cache/catalog/XPG/HCDj41JSWkSNEHMUQD1CyCku9g7pJiC8YwhUu8Sd1-250x250.png.webp",
       "specs": {
         "template": "opencart",
@@ -19038,7 +19162,7 @@
       "priceIsPlaceholder": false,
       "originalPriceEgp": null,
       "stockStatus": "out_of_stock",
-      "productUrl": "https://elbadrgroupeg.store/xpg-defender-mid-tower-atx-mesh-front-panel-efficient-airflow-tempered-glass-pc-case-white?path=25",
+      "productUrl": "https://elbadrgroupeg.store/xpg-defender-mid-tower-atx-mesh-front-panel-efficient-airflow?path=25",
       "imageUrl": "https://elbadrgroupeg.store/image/cache/catalog/XPG/TJk5jjiRfINQE3zprXicxnCKRKrUg5G6iYzg4DTp-250x250.png.webp",
       "specs": {
         "template": "opencart",
@@ -19054,7 +19178,7 @@
       "priceIsPlaceholder": false,
       "originalPriceEgp": null,
       "stockStatus": "out_of_stock",
-      "productUrl": "https://elbadrgroupeg.store/xpg-defender-pro-mid-tower-atx-mesh-front-panel-rgb-effect-efficient-airflow-tempered-glass-pc-case-1?path=25",
+      "productUrl": "https://elbadrgroupeg.store/xpg-defender-pro-mid-tower-atx-mesh-front-panel-rgb-effect-1?path=25",
       "imageUrl": "https://elbadrgroupeg.store/image/cache/catalog/XPG/TkDFF3zaF75Fg3D25iYEDLhbwB86CXmxzOcN0bhbNRzuwML2-250x250h.jpg.webp",
       "specs": {
         "template": "opencart",
@@ -19070,7 +19194,7 @@
       "priceIsPlaceholder": false,
       "originalPriceEgp": 3750,
       "stockStatus": "out_of_stock",
-      "productUrl": "https://elbadrgroupeg.store/xpg-defender-pro-mid-tower-atx-mesh-front-panel-rgb-effect-efficient-airflow-tempered-glass-pc-case?path=25",
+      "productUrl": "https://elbadrgroupeg.store/xpg-defender-pro-mid-tower-atx-mesh-front-panel-rgb-effect?path=25",
       "imageUrl": "https://elbadrgroupeg.store/image/cache/catalog/XPG/pI36kjRy7IFIhVNRVkrnV7IscDyGPHgPm0onwi3I3l3IOvan-250x250h.jpg.webp",
       "specs": {
         "template": "opencart",

@@ -1,5 +1,5 @@
 {
-  "capturedAt": "2026-12-23T09:30:37.166Z",
+  "capturedAt": "2026-12-25T09:50:55.738Z",
   "products": [
     {
       "retailerId": "alfrensia",
@@ -921,7 +921,7 @@
       "externalId": "crucial-bx500-1000gb-internal-soild-state-drive",
       "name": "Crucial Bx500 1000Gb Internal Solid State Drive SSD",
       "category": "storage",
-      "priceEgp": 7028,
+      "priceEgp": 6999,
       "originalPriceEgp": null,
       "stockStatus": "unknown",
       "productUrl": "https://alfrensia.com/en/product/crucial-bx500-1000gb-internal-soild-state-drive/",
@@ -966,7 +966,7 @@
       "externalId": "crucial-bx500-240gb-internal-soild-state-drive",
       "name": "Crucial Bx500 240Gb Internal Solid State Drive SSD",
       "category": "storage",
-      "priceEgp": 3078,
+      "priceEgp": 3375,
       "originalPriceEgp": null,
       "stockStatus": "unknown",
       "productUrl": "https://alfrensia.com/en/product/crucial-bx500-240gb-internal-soild-state-drive/",
@@ -1371,7 +1371,7 @@
       "externalId": "crucial-x9-1tb-external-solid-state-drive-ssd",
       "name": "Crucial X9 1TB External Solid State Drive SSD",
       "category": "storage",
-      "priceEgp": 4200,
+      "priceEgp": 7499,
       "originalPriceEgp": null,
       "stockStatus": "unknown",
       "productUrl": "https://alfrensia.com/en/product/crucial-x9-1tb-external-solid-state-drive-ssd/",
@@ -2485,7 +2485,7 @@
       "originalPriceEgp": null,
       "stockStatus": "unknown",
       "productUrl": "https://alfrensia.com/en/product/kingston-128gb-usb3-2-flash-drive/",
-      "imageUrl": "https://alfrensia.com/wp-content/uploads/2023/03/KINGSTON-128GB-USB3.2-FLASH-Drive1.webp",
+      "imageUrl": "https://alfrensia.com/wp-content/uploads/2025/01/Kingston-Datatraveler-Exodia-128Gb-Usb3.2-Flash-Drive.webp",
       "specs": {
         "template": "woocommerce-store-api",
         "categorySource": "url"
@@ -2793,6 +2793,21 @@
     },
     {
       "retailerId": "alfrensia",
+      "externalId": "kingston-kc600-256gb-2-5-inch-sata-6gbps-ssd",
+      "name": "Kingston KC600 256GB 2.5 Inch SATA 6Gbps Ssd",
+      "category": "storage",
+      "priceEgp": 2775,
+      "originalPriceEgp": null,
+      "stockStatus": "unknown",
+      "productUrl": "https://alfrensia.com/en/product/kingston-kc600-256gb-2-5-inch-sata-6gbps-ssd/",
+      "imageUrl": "https://alfrensia.com/wp-content/uploads/2026/12/Kingston-KC600-256GB-2.5-Inch-SATA-6Gbps-Ssd-2.webp",
+      "specs": {
+        "template": "woocommerce-store-api",
+        "categorySource": "url"
+      }
+    },
+    {
+      "retailerId": "alfrensia",
       "externalId": "kingston-nv1-1tb-m-2-nvme-internal-soild-state-drive",
       "name": "Kingston Nv1 1000Gb M.2 Nvme Internal Solid State Drive SSD",
       "category": "storage",
@@ -2920,7 +2935,7 @@
       "originalPriceEgp": null,
       "stockStatus": "unknown",
       "productUrl": "https://alfrensia.com/en/product/kingston-nv3-1tb-m-2-nvme-internal-solid-state-drive-ssd/",
-      "imageUrl": "https://alfrensia.com/wp-content/uploads/2024/12/Kingston-Nv3-1Tb-M.2-Nvme-Internal-Solid-State-Drive-SSD-1.jpg",
+      "imageUrl": "https://alfrensia.com/wp-content/uploads/2025/01/Kingston-Nv3-1Tb-M.2-Nvme-Internal-Solid-State-Drive-SSD.webp",
       "specs": {
         "template": "woocommerce-store-api",
         "categorySource": "url"
@@ -4188,6 +4203,21 @@
     },
     {
       "retailerId": "alfrensia",
+      "externalId": "lexar-nf100-120gb-2-5-inch-sata-6gbps-ssd",
+      "name": "Lexar NF100 120GB 2.5 Inch SATA 6Gbps Ssd",
+      "category": "storage",
+      "priceEgp": 1399,
+      "originalPriceEgp": null,
+      "stockStatus": "unknown",
+      "productUrl": "https://alfrensia.com/en/product/lexar-nf100-120gb-2-5-inch-sata-6gbps-ssd/",
+      "imageUrl": "https://alfrensia.com/wp-content/uploads/2026/12/Lexar-NF100-120GB-2.5-Inch-SATA-6Gbps-Ssd-1.webp",
+      "specs": {
+        "template": "woocommerce-store-api",
+        "categorySource": "url"
+      }
+    },
+    {
+      "retailerId": "alfrensia",
       "externalId": "lexar-nm100-256gb-soild-state-drive",
       "name": "Lexar Nm100 256Gb M.2 Solid State Drive SSD",
       "category": "storage",
@@ -4570,7 +4600,7 @@
       "originalPriceEgp": null,
       "stockStatus": "unknown",
       "productUrl": "https://alfrensia.com/en/product/lexar-nq780-1tb-6500mb-s-m-2-2280-pcie-gen-4-nvme-internal-solid-state-drive-ssd/",
-      "imageUrl": "https://alfrensia.com/wp-content/uploads/2025/10/Lexar-NQ780-1TB-6500MB_s-M.2-2280-PCIe-Gen-4-NVMe-Internal-Solid-State-Drive-SSD.webp",
+      "imageUrl": "https://alfrensia.com/wp-content/uploads/2025/10/Lexar-NQ780-1TB-6500MB_s-M.2-2280-PCIe-Gen-4-NVMe-Internal-Solid-State-Drive-SSD-1.webp",
       "specs": {
         "template": "woocommerce-store-api",
         "categorySource": "url"
@@ -5005,7 +5035,7 @@
       "originalPriceEgp": null,
       "stockStatus": "unknown",
       "productUrl": "https://alfrensia.com/en/product/msi-spatium-m450-500gb-v1-pcie-gen4-nvme-m-2-2280-internal-solid-state-drive-ssd/",
-      "imageUrl": "https://alfrensia.com/wp-content/uploads/2026/11/MSI-SPATIUM-M450-500GB-V1-PCIe-Gen4-NVMe-M.2-2280-Internal-Solid-State-Drive-SSD.webp",
+      "imageUrl": "https://alfrensia.com/wp-content/uploads/2026/11/MSI-SPATIUM-M450-500GB-V1-PCIe-Gen4-NVMe-M.2-2280-Internal-Solid-State-Drive-SSD-1.webp",
       "specs": {
         "template": "woocommerce-store-api",
         "categorySource": "url"
@@ -5155,7 +5185,7 @@
       "originalPriceEgp": null,
       "stockStatus": "unknown",
       "productUrl": "https://alfrensia.com/en/product/msi-spatium-m560-1tb-pcie-5-nvme-m-2-ssd/",
-      "imageUrl": "https://alfrensia.com/wp-content/uploads/2025/04/Msi-Spatium-M560-1TB-PCIe-5-Nvme-M.2-SSD.webp",
+      "imageUrl": "https://alfrensia.com/wp-content/uploads/2025/04/Msi-Spatium-M560-1TB-PCIe-5-Nvme-M.2-SSD-1.webp",
       "specs": {
         "template": "woocommerce-store-api",
         "categorySource": "url"
@@ -5425,7 +5455,7 @@
       "originalPriceEgp": null,
       "stockStatus": "unknown",
       "productUrl": "https://alfrensia.com/en/product/redragon-32gb-usb3-0-flash-drive/",
-      "imageUrl": "https://alfrensia.com/wp-content/uploads/2025/01/03.jpg",
+      "imageUrl": "https://alfrensia.com/wp-content/uploads/2025/02/Redragon-32Gb-Usb3.0-Flash-Drive.webp",
       "specs": {
         "template": "woocommerce-store-api",
         "categorySource": "url"
@@ -5455,7 +5485,7 @@
       "originalPriceEgp": null,
       "stockStatus": "unknown",
       "productUrl": "https://alfrensia.com/en/product/redragon-64gb-usb3-0-flash-drive/",
-      "imageUrl": "https://alfrensia.com/wp-content/uploads/2025/01/website-1-2.webp",
+      "imageUrl": "https://alfrensia.com/wp-content/uploads/2025/01/Redragon-64Gb-Usb3.0-Flash-Drive.webp",
       "specs": {
         "template": "woocommerce-store-api",
         "categorySource": "url"
@@ -5470,7 +5500,7 @@
       "originalPriceEgp": null,
       "stockStatus": "unknown",
       "productUrl": "https://alfrensia.com/en/product/redragon-64gb-usb3-2-flash-drive/",
-      "imageUrl": "https://alfrensia.com/wp-content/uploads/2025/01/1-154.jpg",
+      "imageUrl": "https://alfrensia.com/wp-content/uploads/2025/03/Redragon-64Gb-Usb3.2-Flash-Drive.webp",
       "specs": {
         "template": "woocommerce-store-api",
         "categorySource": "url"
@@ -5515,7 +5545,7 @@
       "originalPriceEgp": null,
       "stockStatus": "unknown",
       "productUrl": "https://alfrensia.com/en/product/redragon-ru014-16gb-usb-3-0-flash-drive/",
-      "imageUrl": "https://alfrensia.com/wp-content/uploads/2026/01/Redragon-RU014-16GB-USB-3.0-Flash-Drive.webp",
+      "imageUrl": "https://alfrensia.com/wp-content/uploads/2026/01/Redragon-RU014-16GB-USB-3.0-Flash-Drive-1.webp",
       "specs": {
         "template": "woocommerce-store-api",
         "categorySource": "url"
@@ -11811,7 +11841,7 @@
       "externalId": "wd-my-passport-4t-external-hard-drive",
       "name": "Wd My Passport 4Tb External Hard Drive",
       "category": "storage",
-      "priceEgp": 7238,
+      "priceEgp": 9199,
       "originalPriceEgp": null,
       "stockStatus": "unknown",
       "productUrl": "https://alfrensia.com/en/product/wd-my-passport-4t-external-hard-drive/",
@@ -11871,7 +11901,7 @@
       "externalId": "wd-my-passport-6tb-external-hard-drive",
       "name": "Wd My Passport 6Tb External Hard Drive",
       "category": "storage",
-      "priceEgp": 8050,
+      "priceEgp": 12799,
       "originalPriceEgp": null,
       "stockStatus": "unknown",
       "productUrl": "https://alfrensia.com/en/product/wd-my-passport-6tb-external-hard-drive/",
@@ -12865,7 +12895,7 @@
       "priceIsPlaceholder": false,
       "originalPriceEgp": null,
       "stockStatus": "out_of_stock",
-      "productUrl": "https://elbadrgroupeg.store/990-evo-pcie-4.0-nvme-m.2-ssd-1tb?path=108",
+      "productUrl": "https://elbadrgroupeg.store/990-evo-pcie-4-0-nvme-m-2-ssd-1tb?path=108",
       "imageUrl": "https://elbadrgroupeg.store/image/cache/catalog/Samsung/12fSytjYebVyFHha09CxLifAAU-250x250.png.webp",
       "specs": {
         "template": "opencart",
@@ -12993,7 +13023,7 @@
       "priceIsPlaceholder": false,
       "originalPriceEgp": null,
       "stockStatus": "out_of_stock",
-      "productUrl": "https://elbadrgroupeg.store/corsair-force-mp600-m-2-2280-1tb-pci-express-gen-4-0-x4-nvme-3d-tlc-internal-solid-state-drive?path=108",
+      "productUrl": "https://elbadrgroupeg.store/corsair-force-mp600-m-2-2280-1tb-pci-express-gen-4-0-x4-nvme-3d?path=108",
       "imageUrl": "https://elbadrgroupeg.store/image/cache/catalog/Corsair/caWxofj5UY2YSQr18aKcfD60XqFrvBdxDdjEqlM-250x250w.jpg.webp",
       "specs": {
         "template": "opencart",
@@ -13009,7 +13039,7 @@
       "priceIsPlaceholder": false,
       "originalPriceEgp": null,
       "stockStatus": "out_of_stock",
-      "productUrl": "https://elbadrgroupeg.store/corsair-force-mp600-m-2-2280-1tb-pci-express-gen-4-0-x4-nvme-3d-tlc-internal-solid-state-drive-1?path=108",
+      "productUrl": "https://elbadrgroupeg.store/corsair-force-mp600-m-2-2280-1tb-pci-express-gen-4-0-x4-3607?path=108",
       "imageUrl": "https://elbadrgroupeg.store/image/cache/catalog/Corsair/rSaIzhDy9VoNSRqupiSbnCGITN3sPqGEnK0Zmlr-250x250w.jpg.webp",
       "specs": {
         "template": "opencart",
@@ -13025,7 +13055,7 @@
       "priceIsPlaceholder": false,
       "originalPriceEgp": null,
       "stockStatus": "out_of_stock",
-      "productUrl": "https://elbadrgroupeg.store/corsair-force-series-mp510-240gb-nvme-pcie-gen3-x4-m-2-ssd-solid-state-storage-up-to-3-480mb-s?path=108",
+      "productUrl": "https://elbadrgroupeg.store/corsair-force-series-mp510-240gb-nvme-pcie-gen3-x4-m-2-ssd?path=108",
       "imageUrl": "https://elbadrgroupeg.store/image/cache/catalog/71ymSBi0wlL._SL1500_-250x250w.jpg.webp",
       "specs": {
         "template": "opencart",
@@ -13041,7 +13071,7 @@
       "priceIsPlaceholder": false,
       "originalPriceEgp": null,
       "stockStatus": "out_of_stock",
-      "productUrl": "https://elbadrgroupeg.store/corsair-force-series-mp510-480gb-nvme-pcie-gen3-x4-m-2-ssd-solid-state-storage-up-to-3-480mb-s?path=108",
+      "productUrl": "https://elbadrgroupeg.store/corsair-force-series-mp510-480gb-nvme-pcie-gen3-x4-m-2-ssd?path=108",
       "imageUrl": "https://elbadrgroupeg.store/image/cache/catalog/20-236-477-V04-250x250w.jpg.webp",
       "specs": {
         "template": "opencart",
@@ -13057,7 +13087,7 @@
       "priceIsPlaceholder": false,
       "originalPriceEgp": null,
       "stockStatus": "out_of_stock",
-      "productUrl": "https://elbadrgroupeg.store/corsair-force-series-mp510-960gb-nvme-pcie-gen3-x4-m-2-ssd-solid-state-storage-up-to-3-480mb-s?path=108",
+      "productUrl": "https://elbadrgroupeg.store/corsair-force-series-mp510-960gb-nvme-pcie-gen3-x4-m-2-ssd?path=108",
       "imageUrl": "https://elbadrgroupeg.store/image/cache/catalog/20-236-477-V04-250x250w.jpg.webp",
       "specs": {
         "template": "opencart",
@@ -13306,6 +13336,22 @@
     },
     {
       "retailerId": "elbadr",
+      "externalId": "8144",
+      "name": "Kingston XS1000 2TB Portable SSD – USB 3.2 Gen 2, up to 1050MB/s Read, 1000MB/s Write, USB-C, Pocket-Sized (SXS1000/2000G)",
+      "category": "storage",
+      "priceEgp": 12499,
+      "priceIsPlaceholder": false,
+      "originalPriceEgp": null,
+      "stockStatus": "in_stock",
+      "productUrl": "https://elbadrgroupeg.store/kingston-xs1000-2tb-portable-ssd-usb-3-2-gen-2?path=108",
+      "imageUrl": "https://elbadrgroupeg.store/image/cache/catalog/kingston/bed5448b1cc2603d-250x250.jpg.webp",
+      "specs": {
+        "template": "opencart",
+        "pageCategory": "storage"
+      }
+    },
+    {
+      "retailerId": "elbadr",
       "externalId": "7741",
       "name": "Kingston XS2000 Portable SSD 4TB – USB 3.2 Gen 2x2 Up to 2,000 MB/s",
       "category": "storage",
@@ -13345,7 +13391,7 @@
       "priceIsPlaceholder": false,
       "originalPriceEgp": null,
       "stockStatus": "out_of_stock",
-      "productUrl": "https://elbadrgroupeg.store/lexar-nm620-m-2-2280-nvme-ssd-256gb-up-to-3300mb-s-read-1300mb-s-write?path=108",
+      "productUrl": "https://elbadrgroupeg.store/lexar-nm620-m-2-2280-nvme-ssd-256gb-up-to-3300mb-s-read-1300mb?path=108",
       "imageUrl": "https://elbadrgroupeg.store/image/cache/catalog/Lexar/HnJ0mlAM3hn29gIu5pUnfMRTFFnQVUg0p4ywJ0IPQICF1NGm-250x250w.jpg.webp",
       "specs": {
         "template": "opencart",
@@ -13361,7 +13407,7 @@
       "priceIsPlaceholder": false,
       "originalPriceEgp": null,
       "stockStatus": "out_of_stock",
-      "productUrl": "https://elbadrgroupeg.store/lexar-nm620-m.2-2280-pcie-gen3-x-4-nvme-ssd-internal-solid-state-drive-512gb-(3500mb-s-read-2400mb-s-write)?path=108",
+      "productUrl": "https://elbadrgroupeg.store/lexar-nm620-m-2-2280-pcie-gen3-x-4-nvme-ssd-internal-solid-1?path=108",
       "imageUrl": "https://elbadrgroupeg.store/image/cache/catalog/Lexar/5DTJtPcYgsfTuelTXt6ykM70oaIpp7Yr0xuZetS8d-250x250.png.webp",
       "specs": {
         "template": "opencart",
@@ -13409,7 +13455,7 @@
       "priceIsPlaceholder": false,
       "originalPriceEgp": null,
       "stockStatus": "out_of_stock",
-      "productUrl": "https://elbadrgroupeg.store/lexar-nm790-m.2-2280-pcie-gen-4-4-nvme-ssd-internal-solid-state-drive-1tb-(7400mb-s-read-6500mb-s-write)?path=108",
+      "productUrl": "https://elbadrgroupeg.store/lexar-nm790-m-2-2280-pcie-gen-4-4-nvme-ssd-internal-solid-5614?path=108",
       "imageUrl": "https://elbadrgroupeg.store/image/cache/catalog/products_2024/rSkw9CW9LvQ7Z3PwzWhHiO5B7YJ9IWI6unwRZeAti-250x250.png.webp",
       "specs": {
         "template": "opencart",
@@ -13425,7 +13471,7 @@
       "priceIsPlaceholder": false,
       "originalPriceEgp": null,
       "stockStatus": "out_of_stock",
-      "productUrl": "https://elbadrgroupeg.store/lexar-nm790-m.2-2280-pcie-gen-4-4-nvme-ssd-internal-solid-state-drive-2tb-(7400mb-s-read-6500mb-s-write)?path=108",
+      "productUrl": "https://elbadrgroupeg.store/lexar-nm790-m-2-2280-pcie-gen-4-4-nvme-ssd-internal-solid-5613?path=108",
       "imageUrl": "https://elbadrgroupeg.store/image/cache/catalog/Lexar/KYhkZg8AYK01hygZRr1qUYhMiIc4CP2N8j1JVMsts-250x250.png.webp",
       "specs": {
         "template": "opencart",
@@ -13441,7 +13487,7 @@
       "priceIsPlaceholder": false,
       "originalPriceEgp": null,
       "stockStatus": "out_of_stock",
-      "productUrl": "https://elbadrgroupeg.store/lexar-nm790-m.2-2280-pcie-gen-4-4-nvme-ssd-internal-solid-state-drive-4tb?path=108",
+      "productUrl": "https://elbadrgroupeg.store/lexar-nm790-m-2-2280-pcie-gen-4-4-nvme-ssd-internal-solid-state?path=108",
       "imageUrl": "https://elbadrgroupeg.store/image/cache/catalog/products_2024/SMz4l7HLwksDxfXZnMufvKrJfJHuV4qRzqI9Z6kfC-250x250.png.webp",
       "specs": {
         "template": "opencart",
@@ -13457,7 +13503,7 @@
       "priceIsPlaceholder": false,
       "originalPriceEgp": 7900,
       "stockStatus": "out_of_stock",
-      "productUrl": "https://elbadrgroupeg.store/lexar-nm790-ssd-1tb-pcie-gen4-nvme-m.2-2280-internal-solid-state-drive,-up-to-7400mb-s,-compatible-with-ps5,-for-gamers-and-creators?path=108",
+      "productUrl": "https://elbadrgroupeg.store/lexar-nm790-ssd-1tb-pcie-gen4-nvme-m-2-2280-internal-solid?path=108",
       "imageUrl": "https://elbadrgroupeg.store/image/cache/catalog/Lexar/PF9KlcM3hOKrq4Br4qoGM7EGTU-250x250.png.webp",
       "specs": {
         "template": "opencart",
@@ -13473,7 +13519,7 @@
       "priceIsPlaceholder": false,
       "originalPriceEgp": 10500,
       "stockStatus": "out_of_stock",
-      "productUrl": "https://elbadrgroupeg.store/lexar-nm790-ssd-2tb-pcie-gen4-nvme-m.2-2280-internal-solid-state-drive,-up-to-7400mb-s,-compatible-with-ps5,-for-gamers-and-creators?path=108",
+      "productUrl": "https://elbadrgroupeg.store/lexar-nm790-ssd-2tb-pcie-gen4-nvme-m-2-2280-internal-solid?path=108",
       "imageUrl": "https://elbadrgroupeg.store/image/cache/catalog/Lexar/PF9KlcM3hOKrq4Br4qoGM7EGTU-250x250.png.webp",
       "specs": {
         "template": "opencart",
@@ -13617,7 +13663,7 @@
       "priceIsPlaceholder": false,
       "originalPriceEgp": null,
       "stockStatus": "out_of_stock",
-      "productUrl": "https://elbadrgroupeg.store/msi-spatium-m371-nvme-m.2-500gb?path=108",
+      "productUrl": "https://elbadrgroupeg.store/msi-spatium-m371-nvme-m-2-500gb?path=108",
       "imageUrl": "https://elbadrgroupeg.store/image/cache/catalog/MSI/fmSNzmy4IW1T8YeXjxiP8XCit90nkeMdAVwU2jlCV7-250x250.png.webp",
       "specs": {
         "template": "opencart",
@@ -13633,7 +13679,7 @@
       "priceIsPlaceholder": false,
       "originalPriceEgp": null,
       "stockStatus": "out_of_stock",
-      "productUrl": "https://elbadrgroupeg.store/msi-spatium-m450-pcie-4.0-nvme-m.2-1tb?path=108",
+      "productUrl": "https://elbadrgroupeg.store/msi-spatium-m450-pcie-4-0-nvme-m-2-1tb?path=108",
       "imageUrl": "https://elbadrgroupeg.store/image/cache/catalog/MSI/JNXsVqvHlZFSm927U53iZyhUoY-250x250.png.webp",
       "specs": {
         "template": "opencart",
@@ -13649,7 +13695,7 @@
       "priceIsPlaceholder": false,
       "originalPriceEgp": null,
       "stockStatus": "out_of_stock",
-      "productUrl": "https://elbadrgroupeg.store/msi-spatium-m450-pcie-4.0-nvme-m.2-500g?path=108",
+      "productUrl": "https://elbadrgroupeg.store/msi-spatium-m450-pcie-4-0-nvme-m-2-500g?path=108",
       "imageUrl": "https://elbadrgroupeg.store/image/cache/catalog/MSI/hxZfh3lShy96NACD6xWVseMoSW-250x250.png.webp",
       "specs": {
         "template": "opencart",
@@ -13695,9 +13741,9 @@
       "category": "storage",
       "priceEgp": 6300,
       "priceIsPlaceholder": false,
-      "originalPriceEgp": null,
+      "originalPriceEgp": 8500,
       "stockStatus": "out_of_stock",
-      "productUrl": "https://elbadrgroupeg.store/msi-spatium-m470-pcie-4.0-nvme-m.2-1tb?path=108",
+      "productUrl": "https://elbadrgroupeg.store/msi-spatium-m470-pcie-4-0-nvme-m-2-1tb?path=108",
       "imageUrl": "https://elbadrgroupeg.store/image/cache/catalog/MSI/vxkusnCjbzXzuAd7nA1Qlf53Sa-250x250.png.webp",
       "specs": {
         "template": "opencart",
@@ -13713,7 +13759,7 @@
       "priceIsPlaceholder": false,
       "originalPriceEgp": null,
       "stockStatus": "out_of_stock",
-      "productUrl": "https://elbadrgroupeg.store/msi-spatium-m470-pcie-4.0-nvme-m.2-2tb?path=108",
+      "productUrl": "https://elbadrgroupeg.store/msi-spatium-m470-pcie-4-0-nvme-m-2-2tb?path=108",
       "imageUrl": "https://elbadrgroupeg.store/image/cache/catalog/MSI/Ev8FtJXRtNcfF9gb7Hswhd8I78-250x250.png.webp",
       "specs": {
         "template": "opencart",
@@ -13855,7 +13901,7 @@
       "category": "storage",
       "priceEgp": 3000,
       "priceIsPlaceholder": false,
-      "originalPriceEgp": 10400,
+      "originalPriceEgp": null,
       "stockStatus": "out_of_stock",
       "productUrl": "https://elbadrgroupeg.store/msi-spatium-s270-960gb-sata-1?path=108",
       "imageUrl": "https://elbadrgroupeg.store/image/cache/catalog/MSI/0ywuKiVTzh0CdNP7t04aclenYnTFEMgKvoRmRZglI1-250x250.png.webp",
@@ -13873,7 +13919,7 @@
       "priceIsPlaceholder": false,
       "originalPriceEgp": null,
       "stockStatus": "out_of_stock",
-      "productUrl": "https://elbadrgroupeg.store/patriot-burst-2-5-120gb-sata-iii-internal-solid-state-drive-ssd-pbu120gs25ssdr-1?path=108",
+      "productUrl": "https://elbadrgroupeg.store/patriot-burst-2-5-120gb-sata-iii-internal-solid-state-drive-ssd?path=108",
       "imageUrl": "https://elbadrgroupeg.store/image/cache/catalog/20-225-081-Z01-250x250w.jpg.webp",
       "specs": {
         "template": "opencart",
@@ -13889,7 +13935,7 @@
       "priceIsPlaceholder": false,
       "originalPriceEgp": null,
       "stockStatus": "out_of_stock",
-      "productUrl": "https://elbadrgroupeg.store/patriot-burst-2-5-240gb-sata-iii-internal-solid-state-drive-ssd-pbu240gs25ssdr?path=108",
+      "productUrl": "https://elbadrgroupeg.store/patriot-burst-2-5-240gb-sata-iii-internal-solid-state-drive-ssd?path=108",
       "imageUrl": "https://elbadrgroupeg.store/image/cache/catalog/61irxwd06WL._AC_SL1200_-250x250h.jpg.webp",
       "specs": {
         "template": "opencart",
@@ -13905,7 +13951,7 @@
       "priceIsPlaceholder": false,
       "originalPriceEgp": 2150,
       "stockStatus": "out_of_stock",
-      "productUrl": "https://elbadrgroupeg.store/patriot-p210-2-5-1tb-sata-iii-internal-solid-state-drive-ssd-p210s1tb25?path=108",
+      "productUrl": "https://elbadrgroupeg.store/patriot-p210-2-5-1tb-sata-iii-internal-solid-state-drive-ssd?path=108",
       "imageUrl": "https://elbadrgroupeg.store/image/cache/catalog/Patriot/vQWYS5BXo8L2iYMtGqsy2Z70YFoVBciq94XrOc0t109s21r-250x250.jpg.webp",
       "specs": {
         "template": "opencart",
@@ -13921,7 +13967,7 @@
       "priceIsPlaceholder": false,
       "originalPriceEgp": null,
       "stockStatus": "out_of_stock",
-      "productUrl": "https://elbadrgroupeg.store/patriot-p210-2-5-256gb-sata-iii-internal-solid-state-drive-ssd-p210s256g25?path=108",
+      "productUrl": "https://elbadrgroupeg.store/patriot-p210-2-5-256gb-sata-iii-internal-solid-state-drive-ssd?path=108",
       "imageUrl": "https://elbadrgroupeg.store/image/cache/catalog/Patriot/rXByohH6gwEB8qtaJ6Zdu4bUTaLIstFH211uGHB-250x250w.jpg.webp",
       "specs": {
         "template": "opencart",
@@ -13937,7 +13983,7 @@
       "priceIsPlaceholder": false,
       "originalPriceEgp": null,
       "stockStatus": "out_of_stock",
-      "productUrl": "https://elbadrgroupeg.store/patriot-p210-2-5-2tb-sata-iii-internal-solid-state-drive-ssd-p210s2tb25?path=108",
+      "productUrl": "https://elbadrgroupeg.store/patriot-p210-2-5-2tb-sata-iii-internal-solid-state-drive-ssd?path=108",
       "imageUrl": "https://elbadrgroupeg.store/image/cache/catalog/Patriot/4qR5XmwxNstPQ8zztCakiZSHXJWI5lXjV3fcZHgiFO1gUIWh-250x250w.jpg.webp",
       "specs": {
         "template": "opencart",
@@ -13969,7 +14015,7 @@
       "priceIsPlaceholder": false,
       "originalPriceEgp": null,
       "stockStatus": "out_of_stock",
-      "productUrl": "https://elbadrgroupeg.store/patriot-p300-m-2-2280-1tb-pcie-gen3-x4-nvme-1-3-internal-solid-state-drive-ssd-p300p1tbm28?path=108",
+      "productUrl": "https://elbadrgroupeg.store/patriot-p300-m-2-2280-1tb-pcie-gen3-x4-nvme-1-3-internal-solid?path=108",
       "imageUrl": "https://elbadrgroupeg.store/image/cache/catalog/Patriot/AdBVNgBcjUn7Mz3LvgzKTQO3Xz6RK5VwrblZC5b-250x250w.jpg.webp",
       "specs": {
         "template": "opencart",
@@ -13985,7 +14031,7 @@
       "priceIsPlaceholder": false,
       "originalPriceEgp": null,
       "stockStatus": "out_of_stock",
-      "productUrl": "https://elbadrgroupeg.store/patriot-p300-m-2-2280-256gb-pcie-gen3-x4-nvme-1-3-internal-solid-state-drive-ssd-p300p256gm28?path=108",
+      "productUrl": "https://elbadrgroupeg.store/patriot-p300-m-2-2280-256gb-pcie-gen3-x4-nvme-1-3-internal?path=108",
       "imageUrl": "https://elbadrgroupeg.store/image/cache/catalog/Patriot/lMdoPCWSyamYRTZCMmVV6YunYSTusKOxM9uhTHe-250x250w.jpg.webp",
       "specs": {
         "template": "opencart",
@@ -14001,7 +14047,7 @@
       "priceIsPlaceholder": false,
       "originalPriceEgp": null,
       "stockStatus": "out_of_stock",
-      "productUrl": "https://elbadrgroupeg.store/patriot-p300-m-2-2280-2tb-pcie-gen3-x4-nvme-1-3-internal-solid-state-drive-ssd-p300p2tbm28?path=108",
+      "productUrl": "https://elbadrgroupeg.store/patriot-p300-m-2-2280-2tb-pcie-gen3-x4-nvme-1-3-internal-solid?path=108",
       "imageUrl": "https://elbadrgroupeg.store/image/cache/catalog/Patriot/FywEn6FevX0F3CW67SxZih6piIkjt1klMlsuRbxy4LgzXItV-250x250w.jpg.webp",
       "specs": {
         "template": "opencart",
@@ -14017,7 +14063,7 @@
       "priceIsPlaceholder": false,
       "originalPriceEgp": null,
       "stockStatus": "out_of_stock",
-      "productUrl": "https://elbadrgroupeg.store/patriot-p300-m-2-2280-512gb-pcie-gen3-x4-nvme-1-3-internal-solid-state-drive-ssd-p300p512gm28?path=108",
+      "productUrl": "https://elbadrgroupeg.store/patriot-p300-m-2-2280-512gb-pcie-gen3-x4-nvme-1-3-internal?path=108",
       "imageUrl": "https://elbadrgroupeg.store/image/cache/catalog/Patriot/cMZzmeTkA2hTHVkZ4j29v9rIvPIGampEDRNcxe7-250x250w.jpg.webp",
       "specs": {
         "template": "opencart",
@@ -14033,7 +14079,7 @@
       "priceIsPlaceholder": false,
       "originalPriceEgp": null,
       "stockStatus": "out_of_stock",
-      "productUrl": "https://elbadrgroupeg.store/patriot-viper-gaming-vp4100-m-2-2280-1tb-pcie-gen4-x4-nvme-1-3-internal-solid-state-drive-ssd-vp4100-1tbm28h?path=108",
+      "productUrl": "https://elbadrgroupeg.store/patriot-viper-gaming-vp4100-m-2-2280-1tb-pcie-gen4-x4-nvme-1-3?path=108",
       "imageUrl": "https://elbadrgroupeg.store/image/cache/catalog/Patriot/kGSgsyKiVqjUC0xRiQTL4Oll0bmh2WHsUuGBCB4-250x250w.jpg.webp",
       "specs": {
         "template": "opencart",
@@ -14049,7 +14095,7 @@
       "priceIsPlaceholder": false,
       "originalPriceEgp": null,
       "stockStatus": "out_of_stock",
-      "productUrl": "https://elbadrgroupeg.store/patriot-viper-vp4300-2tb-m-2-2280-pcie-gen4-x-4-solid-state-drive?path=108",
+      "productUrl": "https://elbadrgroupeg.store/patriot-viper-vp4300-2tb-m-2-2280-pcie-gen4-x-4-solid-state?path=108",
       "imageUrl": "https://elbadrgroupeg.store/image/cache/catalog/Patriot/zL1j1XkJhajkkFLQkJJxu40Zy6Fvj0T9gkRKLLor80QobmxI-250x250w.jpg.webp",
       "specs": {
         "template": "opencart",
@@ -14065,7 +14111,7 @@
       "priceIsPlaceholder": false,
       "originalPriceEgp": null,
       "stockStatus": "out_of_stock",
-      "productUrl": "https://elbadrgroupeg.store/patriot-viper-vp4300-m-2-2280-1tb-pcie-gen4-x4-nvme-2d-nand-internal-solid-state-drive-ssd-vp4300-1tbm28h?path=108",
+      "productUrl": "https://elbadrgroupeg.store/patriot-viper-vp4300-m-2-2280-1tb-pcie-gen4-x4-nvme-2d-nand?path=108",
       "imageUrl": "https://elbadrgroupeg.store/image/cache/catalog/Patriot/GeLR0YYgCJeAlZtEcDGzG7Rq5L6RGQrVT0U9nOr-250x250w.jpg.webp",
       "specs": {
         "template": "opencart",
@@ -14081,7 +14127,7 @@
       "priceIsPlaceholder": false,
       "originalPriceEgp": null,
       "stockStatus": "out_of_stock",
-      "productUrl": "https://elbadrgroupeg.store/patriot-viper-vpn100-1tb-m-2-2280-pcie-gen3-x-4-solid-state-drive?path=108",
+      "productUrl": "https://elbadrgroupeg.store/patriot-viper-vpn100-1tb-m-2-2280-pcie-gen3-x-4-solid-state?path=108",
       "imageUrl": "https://elbadrgroupeg.store/image/cache/catalog/Patriot/EWR7tmFyxOp6pSZgDYuPYlVX4IWs1HtdqeX7BMvOei2y931r-250x250w.jpg.webp",
       "specs": {
         "template": "opencart",
@@ -14145,7 +14191,7 @@
       "priceIsPlaceholder": false,
       "originalPriceEgp": null,
       "stockStatus": "out_of_stock",
-      "productUrl": "https://elbadrgroupeg.store/pny-cs1311-240gb-2-5-sata-iii-internal-solid-state-drive-ssd-ssd7cs1311-240-rb?path=108",
+      "productUrl": "https://elbadrgroupeg.store/pny-cs1311-240gb-2-5-sata-iii-internal-solid-state-drive-ssd?path=108",
       "imageUrl": "https://elbadrgroupeg.store/image/cache/catalog/51gvc83auzL-250x250.jpg.webp",
       "specs": {
         "template": "opencart",
@@ -14161,7 +14207,7 @@
       "priceIsPlaceholder": false,
       "originalPriceEgp": null,
       "stockStatus": "out_of_stock",
-      "productUrl": "https://elbadrgroupeg.store/pny-cs900-120gb-2-5-sata-iii-internal-solid-state-drive-ssd-ssd7cs900-120-rb?path=108",
+      "productUrl": "https://elbadrgroupeg.store/pny-cs900-120gb-2-5-sata-iii-internal-solid-state-drive-ssd?path=108",
       "imageUrl": "https://elbadrgroupeg.store/image/cache/catalog/PNY/j8VKApRhw2tJS46xaCsFbQb1T29JheMSyMuCQTLLcXMwIINq2-250x250.png.webp",
       "specs": {
         "template": "opencart",
@@ -14273,7 +14319,7 @@
       "priceIsPlaceholder": false,
       "originalPriceEgp": null,
       "stockStatus": "out_of_stock",
-      "productUrl": "https://elbadrgroupeg.store/samsung-990-pro-1tb-pcie-gen4.-x4-nvme-2.0c-m.2-internal-ssd?path=108",
+      "productUrl": "https://elbadrgroupeg.store/samsung-990-pro-1tb-pcie-gen4-x4-nvme-2-0c-m-2-internal-ssd?path=108",
       "imageUrl": "https://elbadrgroupeg.store/image/cache/catalog/Samsung/UPih6yBt6YqXQrAUvMwtzz9UJs-250x250.png.webp",
       "specs": {
         "template": "opencart",
@@ -14289,7 +14335,7 @@
       "priceIsPlaceholder": false,
       "originalPriceEgp": null,
       "stockStatus": "out_of_stock",
-      "productUrl": "https://elbadrgroupeg.store/samsung-990-pro-with-heatsink-nvme-m.2-ssd-2tb?path=108",
+      "productUrl": "https://elbadrgroupeg.store/samsung-990-pro-with-heatsink-nvme-m-2-ssd-2tb?path=108",
       "imageUrl": "https://elbadrgroupeg.store/image/cache/catalog/Samsung/aNp5ClCZjfvFtxiDeZ1ncnlacn-250x250.png.webp",
       "specs": {
         "template": "opencart",
@@ -14801,7 +14847,7 @@
       "priceIsPlaceholder": false,
       "originalPriceEgp": null,
       "stockStatus": "out_of_stock",
-      "productUrl": "https://elbadrgroupeg.store/twinmos-xtreme-nv1tbg42280v-1tb-m.2-2280?path=108",
+      "productUrl": "https://elbadrgroupeg.store/twinmos-xtreme-nv1tbg42280v-1tb-m-2-2280?path=108",
       "imageUrl": "https://elbadrgroupeg.store/image/cache/catalog/TwinMos/XVbvMt7mvApl1I59oMdfQJsxXLjKl7sN5m9eYxSogQ-250x250.png.webp",
       "specs": {
         "template": "opencart",
@@ -14817,7 +14863,7 @@
       "priceIsPlaceholder": false,
       "originalPriceEgp": null,
       "stockStatus": "out_of_stock",
-      "productUrl": "https://elbadrgroupeg.store/wd-black-1tb-sn850p-nvme-m.2-ssd?path=108",
+      "productUrl": "https://elbadrgroupeg.store/wd-black-1tb-sn850p-nvme-m-2-ssd?path=108",
       "imageUrl": "https://elbadrgroupeg.store/image/cache/catalog/WD/nTAK7FDVvfgao5sNbeKHwl4ojj-250x250.png.webp",
       "specs": {
         "template": "opencart",
@@ -14833,7 +14879,7 @@
       "priceIsPlaceholder": false,
       "originalPriceEgp": null,
       "stockStatus": "out_of_stock",
-      "productUrl": "https://elbadrgroupeg.store/wd-black-6tb-performance-desktop-hard-disk-drive-7200-rpm-sata-6gb-s-256mb-cache-3-5-inch?path=108",
+      "productUrl": "https://elbadrgroupeg.store/wd-black-6tb-performance-desktop-hard-disk-drive-7200-rpm-sata?path=108",
       "imageUrl": "https://elbadrgroupeg.store/image/cache/catalog/WD/HpnyNkprViIcvajLh5oZP0CxShFJmoF4FOIp7MF8ndE-250x250w.jpg.webp",
       "specs": {
         "template": "opencart",
@@ -14915,6 +14961,38 @@
       "stockStatus": "in_stock",
       "productUrl": "https://elbadrgroupeg.store/wd-blue-sn5100-nvme-ssd-500gb-m2-2280?path=108",
       "imageUrl": "https://elbadrgroupeg.store/image/cache/catalog/WD/lDUfFL5kqqH7gbnppSFFHbkKrm-250x250.png.webp",
+      "specs": {
+        "template": "opencart",
+        "pageCategory": "storage"
+      }
+    },
+    {
+      "retailerId": "elbadr",
+      "externalId": "8145",
+      "name": "WD Green SN3000 1TB NVMe SSD – M.2 2280, PCIe Gen4 x4, up to 5000MB/s Read, 4200MB/s Write (WDS100T4G0E-00CPS0)",
+      "category": "storage",
+      "priceEgp": 6999,
+      "priceIsPlaceholder": false,
+      "originalPriceEgp": null,
+      "stockStatus": "in_stock",
+      "productUrl": "https://elbadrgroupeg.store/wd-green-sn3000-1tb-nvme-ssd-m2-pcie-gen4?path=108",
+      "imageUrl": "https://elbadrgroupeg.store/image/cache/catalog/wd/3fca61d70e2bcc7e-250x250.png.webp",
+      "specs": {
+        "template": "opencart",
+        "pageCategory": "storage"
+      }
+    },
+    {
+      "retailerId": "elbadr",
+      "externalId": "8146",
+      "name": "WD Green SN3000 2TB NVMe SSD – M.2 2280, PCIe Gen4 x4, up to 5000MB/s Read, 4200MB/s Write (WDS200T4G0E-00CPS0)",
+      "category": "storage",
+      "priceEgp": 11899,
+      "priceIsPlaceholder": false,
+      "originalPriceEgp": null,
+      "stockStatus": "in_stock",
+      "productUrl": "https://elbadrgroupeg.store/wd-green-sn3000-2tb-nvme-ssd-m2-pcie-gen4?path=108",
+      "imageUrl": "https://elbadrgroupeg.store/image/cache/catalog/wd/cc5f14891706027b-250x250.png.webp",
       "specs": {
         "template": "opencart",
         "pageCategory": "storage"
@@ -15297,7 +15375,7 @@
       "priceIsPlaceholder": false,
       "originalPriceEgp": null,
       "stockStatus": "out_of_stock",
-      "productUrl": "https://elbadrgroupeg.store/xpg-gammix-s11-240gb-3d-nand-nvme-gen3x4-m-2-2280-solid-state-drive?path=108",
+      "productUrl": "https://elbadrgroupeg.store/xpg-gammix-s11-240gb-3d-nand-nvme-gen3x4-m-2-2280-solid-state?path=108",
       "imageUrl": "https://elbadrgroupeg.store/image/cache/catalog/600-250x250.jpg.webp",
       "specs": {
         "template": "opencart",
@@ -15311,9 +15389,9 @@
       "category": "storage",
       "priceEgp": 1499,
       "priceIsPlaceholder": false,
-      "originalPriceEgp": 10400,
+      "originalPriceEgp": 8500,
       "stockStatus": "out_of_stock",
-      "productUrl": "https://elbadrgroupeg.store/xpg-gammix-s11-480gb-3d-nand-nvme-gen3x4-m-2-2280-solid-state-drive?path=108",
+      "productUrl": "https://elbadrgroupeg.store/xpg-gammix-s11-480gb-3d-nand-nvme-gen3x4-m-2-2280-solid-state?path=108",
       "imageUrl": "https://elbadrgroupeg.store/image/cache/catalog/71PIWB+-PKL._SL1500_-250x250.jpg.webp",
       "specs": {
         "template": "opencart",

@@ -1,5 +1,5 @@
 {
-  "capturedAt": "2026-12-23T09:30:37.166Z",
+  "capturedAt": "2026-12-25T09:50:55.738Z",
   "products": [
     {
       "retailerId": "alfrensia",
@@ -26,6 +26,21 @@
       "stockStatus": "unknown",
       "productUrl": "https://alfrensia.com/en/product/aerocool-aero-bronze-750w-80plus-bronze-power-supply/",
       "imageUrl": "https://alfrensia.com/wp-content/uploads/2026/07/Aerocool-AERO-BRONZE-750W-80Plus-Bronze-Power-Supply.webp",
+      "specs": {
+        "template": "woocommerce-store-api",
+        "categorySource": "url"
+      }
+    },
+    {
+      "retailerId": "alfrensia",
+      "externalId": "aerocool-b312f-flow-tempered-glass-black-mini-tower-case-with-lux-550w-80-plus-bronze-power-supply-combo",
+      "name": "Aerocool B312F Flow Tempered Glass Black Mini Tower Case With LUX 550W 80 Plus Bronze Power Supply Combo",
+      "category": "psu",
+      "priceEgp": 2749,
+      "originalPriceEgp": null,
+      "stockStatus": "unknown",
+      "productUrl": "https://alfrensia.com/en/product/aerocool-b312f-flow-tempered-glass-black-mini-tower-case-with-lux-550w-80-plus-bronze-power-supply-combo/",
+      "imageUrl": "https://alfrensia.com/wp-content/uploads/2026/07/Aerocool-B312F-Flow-Tempered-Glass-Black-Mini-Tower-Case.webp",
       "specs": {
         "template": "woocommerce-store-api",
         "categorySource": "url"
@@ -686,21 +701,6 @@
       "stockStatus": "unknown",
       "productUrl": "https://alfrensia.com/en/product/cooler-master-550w-v2-80-plus-bronze-power-supply/",
       "imageUrl": "https://alfrensia.com/wp-content/uploads/2022/10/COOLER-MASTER-550W-V2-550W-80-PLUS-BRONZE-POWER-Supply-2.jpg",
-      "specs": {
-        "template": "woocommerce-store-api",
-        "categorySource": "url"
-      }
-    },
-    {
-      "retailerId": "alfrensia",
-      "externalId": "cooler-master-elite-461-black-mid-tower-case-with-850w-gold-psu",
-      "name": "Cooler Master Elite 461 Black Mid Tower Case With 850W Gold PSU",
-      "category": "psu",
-      "priceEgp": 5700,
-      "originalPriceEgp": null,
-      "stockStatus": "unknown",
-      "productUrl": "https://alfrensia.com/en/product/cooler-master-elite-461-black-mid-tower-case-with-850w-gold-psu/",
-      "imageUrl": "https://alfrensia.com/wp-content/uploads/2026/11/Cooler-Master-Elite-461-Black-Mid-Tower-Case-With-850W-Gold-PSU.webp",
       "specs": {
         "template": "woocommerce-store-api",
         "categorySource": "url"
@@ -1938,6 +1938,21 @@
     },
     {
       "retailerId": "alfrensia",
+      "externalId": "darkflash-c365-dual-glass-black-mid-tower-case",
+      "name": "DarkFlash C365 E-ATX 330mm GPU 240mm Radiator 270 Degree Dual Glass Mid Tower Case With GP650 650W 80 Plus Bronze Power Supply And 3x CL70 ARGB Fans Combo",
+      "category": "psu",
+      "priceEgp": 3448,
+      "originalPriceEgp": null,
+      "stockStatus": "unknown",
+      "productUrl": "https://alfrensia.com/en/product/darkflash-c365-dual-glass-black-mid-tower-case/",
+      "imageUrl": "https://alfrensia.com/wp-content/uploads/2026/07/darkFlash-C365-Dual-Glass-Black-Mid-Tower-Case.webp",
+      "specs": {
+        "template": "woocommerce-store-api",
+        "categorySource": "url"
+      }
+    },
+    {
+      "retailerId": "alfrensia",
       "externalId": "deepcool-pf500-500w-80-plus-white-power-supply",
       "name": "Deepcool PF500 500W 80 Plus White Power Supply",
       "category": "psu",
@@ -2126,21 +2141,6 @@
       "stockStatus": "unknown",
       "productUrl": "https://alfrensia.com/en/product/fsp-vita-gm-850w-80-plus-gold-pcie-5-1-atx-3-1-fully-modular-white-power-supply/",
       "imageUrl": "https://alfrensia.com/wp-content/uploads/2025/06/FSP-Vita-GM-850W-80-Plus-Gold-Pcie-5.1-Atx-3.1-Fully-Modular-White-Power-Supply-6.webp",
-      "specs": {
-        "template": "woocommerce-store-api",
-        "categorySource": "url"
-      }
-    },
-    {
-      "retailerId": "alfrensia",
-      "externalId": "gamdias-aura-gc1-elite-fixed-rgb-tempered-glass-white-mid-tower-case-combo-with-650w-80-plus-bronze-power-supply",
-      "name": "Gamdias Aura GC1 Elite Fixed RGB Tempered Glass White Mid Tower Case Combo with 650W 80 Plus Bronze Power Supply",
-      "category": "psu",
-      "priceEgp": 3338,
-      "originalPriceEgp": null,
-      "stockStatus": "unknown",
-      "productUrl": "https://alfrensia.com/en/product/gamdias-aura-gc1-elite-fixed-rgb-tempered-glass-white-mid-tower-case-combo-with-650w-80-plus-bronze-power-supply/",
-      "imageUrl": "https://alfrensia.com/wp-content/uploads/2026/09/Gamdias-Aura-GC1-Elite-Fixed-RGB-Tempered-Glass-White-Mid-Tower-Case-Combo-with-650W-80-Plus-Bronze-Power-Supply.webp",
       "specs": {
         "template": "woocommerce-store-api",
         "categorySource": "url"
@@ -2797,7 +2797,7 @@
       "name": "Lian Li RS1000G 1000W 80 Plus Gold Cybenetics Platinum ATX 3.1 standard and side installation options With RS Hub rotatable AC inlet rotates 90 Full Modular White Power Supply",
       "category": "psu",
       "priceEgp": 7099,
-      "originalPriceEgp": 7585,
+      "originalPriceEgp": null,
       "stockStatus": "unknown",
       "productUrl": "https://alfrensia.com/en/product/lian-li-rs1000g-1000w-80-plus-gold-cybenetics-platinum-atx-3-1-standard-and-side-installation-options-with-rs-hub-rotatable-ac-inlet-rotates-90-full-modular-white-power-supply/",
       "imageUrl": "https://alfrensia.com/wp-content/uploads/2026/07/Lian-Li-RS1000G-1000W-80-Plus-Gold-Cybenetics-Platinum-ATX-3.1-standard-and-side-installation-options-With-RS-Hub-rotatable-AC-inlet-rotates-90-Full-Modular-White-Power-Supply.webp",
@@ -2871,8 +2871,8 @@
       "externalId": "lian-li-sx1000p-1000w-80-plus-platinum-pplp-platinum-atx-3-1-full-modular-power-supply",
       "name": "Lian Li SX1000P 1000W 80 Plus Platinum PPLP Platinum ATX 3.1 Full Modular Power Supply",
       "category": "psu",
-      "priceEgp": 6999,
-      "originalPriceEgp": 7500,
+      "priceEgp": 7499,
+      "originalPriceEgp": null,
       "stockStatus": "unknown",
       "productUrl": "https://alfrensia.com/en/product/lian-li-sx1000p-1000w-80-plus-platinum-pplp-platinum-atx-3-1-full-modular-power-supply/",
       "imageUrl": "https://alfrensia.com/wp-content/uploads/2026/07/Lian-Li-SX1000P-1000W-80-Plus-Platinum-PPLP-Platinum-ATX-3.1-Full-Modular-Power-Supply.webp",
@@ -2887,7 +2887,7 @@
       "name": "Lian Li SX1000P 1000W 80 Plus Platinum PPLP Platinum ATX 3.1 Full Modular White Power Supply",
       "category": "psu",
       "priceEgp": 7099,
-      "originalPriceEgp": 7897,
+      "originalPriceEgp": null,
       "stockStatus": "unknown",
       "productUrl": "https://alfrensia.com/en/product/lian-li-sx1000p-1000w-80-plus-platinum-pplp-platinum-atx-3-1-full-modular-white-power-supply/",
       "imageUrl": "https://alfrensia.com/wp-content/uploads/2026/07/Lian-Li-SX1000P-1000W-80-Plus-Platinum-PPLP-Platinum-ATX-3.1-Full-Modular-White-Power-Supply-1.webp",
@@ -4098,51 +4098,6 @@
     },
     {
       "retailerId": "alfrensia",
-      "externalId": "xigmatek-blast-ii-mid-tower-case-with-4x-argb-pwm-fans-and-valkyrie-750w-80-plus-bronze-atx-3-1-power-supply-combo",
-      "name": "Xigmatek Blast II Mid Tower Case With 4x ARGB PWM Fans And Valkyrie 750W 80 Plus Bronze ATX 3.1 Power Supply Combo",
-      "category": "psu",
-      "priceEgp": 4500,
-      "originalPriceEgp": null,
-      "stockStatus": "unknown",
-      "productUrl": "https://alfrensia.com/en/product/xigmatek-blast-ii-mid-tower-case-with-4x-argb-pwm-fans-and-valkyrie-750w-80-plus-bronze-atx-3-1-power-supply-combo/",
-      "imageUrl": "https://alfrensia.com/wp-content/uploads/2026/11/Xigmatek-Blast-II-Mid-Tower-Case-With-4x-ARGB-PWM-Fans-And-Valkyrie-750W-80-Plus-Bronze-ATX-3.1-Power-Supply-Combo.webp",
-      "specs": {
-        "template": "woocommerce-store-api",
-        "categorySource": "url"
-      }
-    },
-    {
-      "retailerId": "alfrensia",
-      "externalId": "xigmatek-crystal-storm-arctic-v2-e-atx-420mm-gpu-360mm-radiator-mid-tower-case-with-750w-80-plus-power-supply-combo",
-      "name": "Xigmatek Crystal Storm Arctic V2 E-ATX 420mm GPU 360mm Radiator Mid Tower Case With Valkyrie 750W 80 Plus Bronze ATX 3.1 Power Supply Combo",
-      "category": "psu",
-      "priceEgp": 5250,
-      "originalPriceEgp": null,
-      "stockStatus": "unknown",
-      "productUrl": "https://alfrensia.com/en/product/xigmatek-crystal-storm-arctic-v2-e-atx-420mm-gpu-360mm-radiator-mid-tower-case-with-750w-80-plus-power-supply-combo/",
-      "imageUrl": "https://alfrensia.com/wp-content/uploads/2026/10/Xigmatek-Crystal-Storm-Arctic-V2-E-ATX-420mm-GPU-360mm-Radiator-Mid-Tower-Case-With-750W-80-Plus-Power-Supply-Combo.webp",
-      "specs": {
-        "template": "woocommerce-store-api",
-        "categorySource": "url"
-      }
-    },
-    {
-      "retailerId": "alfrensia",
-      "externalId": "xigmatek-crystal-storm-v2-e-atx-420mm-gpu-360mm-radiator-mid-tower-case-with-850w-80-plus-bronze-power-supply-combo",
-      "name": "Xigmatek Crystal Storm V2 E-ATX 420mm GPU 360mm Radiator Mid Tower Case With Valkyrie 850W 80 Plus Bronze ATX 3.1 Power Supply Combo",
-      "category": "psu",
-      "priceEgp": 5699,
-      "originalPriceEgp": null,
-      "stockStatus": "unknown",
-      "productUrl": "https://alfrensia.com/en/product/xigmatek-crystal-storm-v2-e-atx-420mm-gpu-360mm-radiator-mid-tower-case-with-850w-80-plus-bronze-power-supply-combo/",
-      "imageUrl": "https://alfrensia.com/wp-content/uploads/2026/10/Xigmatek-Crystal-Storm-V2-E-ATX-420mm-GPU-360mm-Radiator-Mid-Tower-Case-With-850W-80-Plus-Bronze-Power-Supply-Combo.webp",
-      "specs": {
-        "template": "woocommerce-store-api",
-        "categorySource": "url"
-      }
-    },
-    {
-      "retailerId": "alfrensia",
       "externalId": "xigmatek-fury-1100w-80-gold-full-modular-power-supply",
       "name": "Xigmatek Fury 1100W 80+ Gold Full Modular Power Supply",
       "category": "psu",
@@ -4181,21 +4136,6 @@
       "stockStatus": "unknown",
       "productUrl": "https://alfrensia.com/en/product/xigmatek-fury-850w-80-gold-gen-5-full-modular-power-supply/",
       "imageUrl": "https://alfrensia.com/wp-content/uploads/2023/08/6-22.webp",
-      "specs": {
-        "template": "woocommerce-store-api",
-        "categorySource": "url"
-      }
-    },
-    {
-      "retailerId": "alfrensia",
-      "externalId": "xigmatek-hero-ii-air-4-fan-argb-mid-tower-case-with-valkyrie-750w-atx-3-1-80-plus-bronze-power-supply-combo",
-      "name": "Xigmatek Hero II Air 4 Fan ARGB Mid Tower Case With Valkyrie 750W ATX 3.1 80 Plus Bronze Power Supply Combo",
-      "category": "psu",
-      "priceEgp": 3699,
-      "originalPriceEgp": null,
-      "stockStatus": "unknown",
-      "productUrl": "https://alfrensia.com/en/product/xigmatek-hero-ii-air-4-fan-argb-mid-tower-case-with-valkyrie-750w-atx-3-1-80-plus-bronze-power-supply-combo/",
-      "imageUrl": "https://alfrensia.com/wp-content/uploads/2026/10/Xigmatek-Hero-II-Air-4-Fan-ARGB-Mid-Tower-Case-With-Valkyrie-750W-ATX-3.1-80-Plus-Bronze-Power-Supply-Combo-6.webp",
       "specs": {
         "template": "woocommerce-store-api",
         "categorySource": "url"
@@ -4323,36 +4263,6 @@
     },
     {
       "retailerId": "alfrensia",
-      "externalId": "xigmatek-osiris-ii-super-tower-case-with-4x-140mm-argb-btf-fans-and-valkyrie-750w-80-plus-bronze-atx-3-1-power-supply-combo",
-      "name": "Xigmatek Osiris II Super Tower Case With 4x 140mm ARGB BTF Fans And Valkyrie 750W 80 Plus Bronze ATX 3.1 Power Supply Combo",
-      "category": "psu",
-      "priceEgp": 4500,
-      "originalPriceEgp": null,
-      "stockStatus": "unknown",
-      "productUrl": "https://alfrensia.com/en/product/xigmatek-osiris-ii-super-tower-case-with-4x-140mm-argb-btf-fans-and-valkyrie-750w-80-plus-bronze-atx-3-1-power-supply-combo/",
-      "imageUrl": "https://alfrensia.com/wp-content/uploads/2026/11/Xigmatek-Osiris-II-Super-Tower-Case-With-4x-140mm-ARGB-BTF-Fans-And-Valkyrie-750W-80-Plus-Bronze-ATX-3.1-Power-Supply-Combo.webp",
-      "specs": {
-        "template": "woocommerce-store-api",
-        "categorySource": "url"
-      }
-    },
-    {
-      "retailerId": "alfrensia",
-      "externalId": "xigmatek-osiris-ii-super-tower-case-with-4x-140mm-argb-btf-fans-and-valkyrie-850w-80-plus-bronze-atx-3-1-power-supply-combo",
-      "name": "Xigmatek Osiris II Super Tower Case With 4x 140mm ARGB BTF Fans And Valkyrie 850W 80 Plus Bronze ATX 3.1 Power Supply Combo",
-      "category": "psu",
-      "priceEgp": 5250,
-      "originalPriceEgp": null,
-      "stockStatus": "unknown",
-      "productUrl": "https://alfrensia.com/en/product/xigmatek-osiris-ii-super-tower-case-with-4x-140mm-argb-btf-fans-and-valkyrie-850w-80-plus-bronze-atx-3-1-power-supply-combo/",
-      "imageUrl": "https://alfrensia.com/wp-content/uploads/2026/11/Osiris_Main-13-1-1.png",
-      "specs": {
-        "template": "woocommerce-store-api",
-        "categorySource": "url"
-      }
-    },
-    {
-      "retailerId": "alfrensia",
       "externalId": "xigmatek-prime-m-1000w-80-plus-gold-atx-3-1-full-modular-power-supply",
       "name": "Xigmatek Prime M 1000W 80 Plus Gold ATX 3.1 Full Modular Power Supply",
       "category": "psu",
@@ -4376,6 +4286,21 @@
       "stockStatus": "unknown",
       "productUrl": "https://alfrensia.com/en/product/xigmatek-prime-m-850w-80-plus-gold-atx-3-1-full-modular-power-supply/",
       "imageUrl": "https://alfrensia.com/wp-content/uploads/2026/02/Xigmatek-Prime-M-850W-80-Plus-Gold-ATX-3.1-Full-Modular-Power-Supply.webp",
+      "specs": {
+        "template": "woocommerce-store-api",
+        "categorySource": "url"
+      }
+    },
+    {
+      "retailerId": "alfrensia",
+      "externalId": "xigmatek-sky-m-ii-4-fan-frgb-micro-tower-case-with-x-power-600w-80-plus-white-power-supply-combo",
+      "name": "Xigmatek Sky M II 4 Fan FRGB Micro Tower Case With X-Power 600W 80 Plus White Power Supply Combo",
+      "category": "psu",
+      "priceEgp": 2199,
+      "originalPriceEgp": null,
+      "stockStatus": "unknown",
+      "productUrl": "https://alfrensia.com/en/product/xigmatek-sky-m-ii-4-fan-frgb-micro-tower-case-with-x-power-600w-80-plus-white-power-supply-combo/",
+      "imageUrl": "https://alfrensia.com/wp-content/uploads/2026/10/Xigmatek-Sky-M-II-4-Fan-FRGB-Micro-Tower-Case-With-X-Power-600W-80-Plus-White-Power-Supply-Combo.webp",
       "specs": {
         "template": "woocommerce-store-api",
         "categorySource": "url"
@@ -4596,8 +4521,8 @@
       "externalId": "xpg-core-reactor-ii-1000w-80-plus-gold-fully-modular-power-supply",
       "name": "Xpg Core Reactor II 1000W 80 Plus Gold ATX3.1 Fully Modular Power Supply",
       "category": "psu",
-      "priceEgp": 6800,
-      "originalPriceEgp": 7339,
+      "priceEgp": 6799,
+      "originalPriceEgp": 7350,
       "stockStatus": "unknown",
       "productUrl": "https://alfrensia.com/en/product/xpg-core-reactor-ii-1000w-80-plus-gold-fully-modular-power-supply/",
       "imageUrl": "https://alfrensia.com/wp-content/uploads/2024/09/Xpg-Core-Reactor-II-1000W-80-Plus-Gold-Fully-Modular-Power-Supply.jpg",
@@ -4626,8 +4551,8 @@
       "externalId": "xpg-core-reactor-ii-850w-80-plus-gold-white-fully-modular-power-supply",
       "name": "Xpg Core Reactor II 850W 80 Plus Gold White ATX3.1 Fully Modular Power Supply",
       "category": "psu",
-      "priceEgp": 5700,
-      "originalPriceEgp": null,
+      "priceEgp": 5699,
+      "originalPriceEgp": 6450,
       "stockStatus": "unknown",
       "productUrl": "https://alfrensia.com/en/product/xpg-core-reactor-ii-850w-80-plus-gold-white-fully-modular-power-supply/",
       "imageUrl": "https://alfrensia.com/wp-content/uploads/2024/09/Xpg-Core-Reactor-II-850W-80-Plus-Gold-White-Fully-Modular-Power-Supply1.jpg",
@@ -4657,10 +4582,10 @@
       "name": "Xpg Core Reactor II VE 850W 80 Plus Gold ATX3.1 Fully Modular Power Supply",
       "category": "psu",
       "priceEgp": 4950,
-      "originalPriceEgp": null,
+      "originalPriceEgp": 5500,
       "stockStatus": "unknown",
       "productUrl": "https://alfrensia.com/en/product/xpg-core-reactor-ii-ve-850w-80-plus-gold-fully-modular-power-supply/",
-      "imageUrl": "https://alfrensia.com/wp-content/uploads/2024/09/Xpg-Core-Reactor-II-VE-850W-80-Plus-Gold-Fully-Modular-Power-Supply3.jpg",
+      "imageUrl": "https://alfrensia.com/wp-content/uploads/2025/02/Xpg-Core-Reactor-II-VE-850W-80-Plus-Gold-ATX3.1-Fully-Modular-Power-Supply-3.webp",
       "specs": {
         "template": "woocommerce-store-api",
         "categorySource": "url"
@@ -4701,7 +4626,7 @@
       "externalId": "xpg-cybercore-ii-1300-platinum-power-supply",
       "name": "Xpg Cybercore II 1300W 80 Plus Platinum ATX3.1 Fully Modular Power Supply",
       "category": "psu",
-      "priceEgp": 10500,
+      "priceEgp": 10499,
       "originalPriceEgp": null,
       "stockStatus": "unknown",
       "productUrl": "https://alfrensia.com/en/product/xpg-cybercore-ii-1300-platinum-power-supply/",
@@ -4721,6 +4646,21 @@
       "stockStatus": "unknown",
       "productUrl": "https://alfrensia.com/en/product/xpg-fusion-1600w-80-plus-titanium-atx3-1-digital-power-supply/",
       "imageUrl": "https://alfrensia.com/wp-content/uploads/2025/05/Xpg-Fusion-1600w-80-Plus-Titanium-ATX3.1-Digital-Power-Supply-4.webp",
+      "specs": {
+        "template": "woocommerce-store-api",
+        "categorySource": "url"
+      }
+    },
+    {
+      "retailerId": "alfrensia",
+      "externalId": "xpg-invader-xe-4x-120mm-argb-tempered-glass-with-core-shift-ii-ve-850w-80-plus-gold-black-mid-tower-case",
+      "name": "XPG Invader XE 4x 120mm ARGB Tempered Glass With Core Shift II VE 850W 80+ Gold Black Mid Tower Case",
+      "category": "psu",
+      "priceEgp": 5499,
+      "originalPriceEgp": 6500,
+      "stockStatus": "unknown",
+      "productUrl": "https://alfrensia.com/en/product/xpg-invader-xe-4x-120mm-argb-tempered-glass-with-core-shift-ii-ve-850w-80-plus-gold-black-mid-tower-case/",
+      "imageUrl": "https://alfrensia.com/wp-content/uploads/2026/12/6_XPG-INVADER-XE-01-Front-interior-RGB.webp",
       "specs": {
         "template": "woocommerce-store-api",
         "categorySource": "url"
@@ -4918,7 +4858,7 @@
       "priceIsPlaceholder": false,
       "originalPriceEgp": null,
       "stockStatus": "out_of_stock",
-      "productUrl": "https://elbadrgroupeg.store/antec-b650-bronze-650-watt-80-plus-certified-power-supply-with-active-power-factor-correction-apfc?path=57",
+      "productUrl": "https://elbadrgroupeg.store/antec-b650-bronze-650-watt-80-plus-certified-power-supply-with?path=57",
       "imageUrl": "https://elbadrgroupeg.store/image/cache/catalog/Antec/LkwTo7oAoMKOpJOLioVi3REiTKaR1uTPHGFSXFXxctma2-250x250.jpg.webp",
       "specs": {
         "template": "opencart",
@@ -4930,9 +4870,9 @@
       "externalId": "7193",
       "name": "Antec CSK1000 PRO ATX3.1 1000W 80+ Bronze Semi-Modular Power Supply – Native 12V-2x6 (12VHPWR) PCIe 5.1 Connector, 120mm Silent Fan, ATX 3.1 Compliant, 5-Year Warranty",
       "category": "psu",
-      "priceEgp": 4250,
+      "priceEgp": 4599,
       "priceIsPlaceholder": false,
-      "originalPriceEgp": 4599,
+      "originalPriceEgp": null,
       "stockStatus": "in_stock",
       "productUrl": "https://elbadrgroupeg.store/antec-csk1000-pro-atx3-1-1000w-bronze-psu?path=57",
       "imageUrl": "https://elbadrgroupeg.store/image/cache/catalog/Antec/s1QlDTfkwD30BoZqJqyUTEWYQm-250x250.png.webp",
@@ -4982,7 +4922,7 @@
       "priceIsPlaceholder": false,
       "originalPriceEgp": null,
       "stockStatus": "out_of_stock",
-      "productUrl": "https://elbadrgroupeg.store/antec-high-current-gamer-series-hcg1000-extreme-1000w-fully-modular-full-bridge-llc-and-dc-to-dc-converter-design-full-japanese-caps-phasewave-design?path=57",
+      "productUrl": "https://elbadrgroupeg.store/antec-high-current-gamer-series-hcg1000-extreme-1000w-fully?path=57",
       "imageUrl": "https://elbadrgroupeg.store/image/cache/catalog/Antec/RqO2TwDas5ZYlc6GNdgTljPiuHktMFTmFobt72z-250x250w.jpg.webp",
       "specs": {
         "template": "opencart",
@@ -4998,7 +4938,7 @@
       "priceIsPlaceholder": false,
       "originalPriceEgp": null,
       "stockStatus": "out_of_stock",
-      "productUrl": "https://elbadrgroupeg.store/antec-high-current-gamer-series-hcg750-gold-750w-fully-modular-full-bridge-llc-and-dc-to-dc-converter-design-full-japanese-caps-zero-rpm-manager-compacted-size-140mm?path=57",
+      "productUrl": "https://elbadrgroupeg.store/antec-high-current-gamer-series-hcg750-gold-750w-fully-modular?path=57",
       "imageUrl": "https://elbadrgroupeg.store/image/cache/catalog/Antec/PBCAQygoVhFozmVEGVHRJsK3HXXdXnRqenRTKmc-250x250w.jpg.webp",
       "specs": {
         "template": "opencart",
@@ -5014,7 +4954,7 @@
       "priceIsPlaceholder": false,
       "originalPriceEgp": null,
       "stockStatus": "out_of_stock",
-      "productUrl": "https://elbadrgroupeg.store/antec-high-current-gamer-series-hcg850-gold-850w-fully-modular-full-bridge-llc-and-dc-to-dc-converter-design-full-japanese-caps-zero-rpm-manager-compacted-size-140mm-10-year-warranty?path=57",
+      "productUrl": "https://elbadrgroupeg.store/antec-high-current-gamer-series-hcg850-gold-850w-fully-modular?path=57",
       "imageUrl": "https://elbadrgroupeg.store/image/cache/catalog/Antec/VP5cO0suAiPLNYUlGFOaSFDbwlegWrFlWTJ9brA-250x250w.jpg.webp",
       "specs": {
         "template": "opencart",
@@ -5030,7 +4970,7 @@
       "priceIsPlaceholder": false,
       "originalPriceEgp": null,
       "stockStatus": "out_of_stock",
-      "productUrl": "https://elbadrgroupeg.store/antec-neoeco-gold-zen-ne700g-zen-power-supply-700w-80-plus-gold-certified-with-120mm-silent-fan-llc-dc-to-dc-design-japanese-caps-circuitshield-protection?path=57",
+      "productUrl": "https://elbadrgroupeg.store/antec-neoeco-gold-zen-ne700g-zen-power-supply-700w-80-plus-gold?path=57",
       "imageUrl": "https://elbadrgroupeg.store/image/cache/catalog/Antec/sXUM6BHj3ZOp3wwctVdLeZoGzYCRxWH0rkYIlnG-250x250w.jpg.webp",
       "specs": {
         "template": "opencart",
@@ -5062,7 +5002,7 @@
       "priceIsPlaceholder": false,
       "originalPriceEgp": null,
       "stockStatus": "out_of_stock",
-      "productUrl": "https://elbadrgroupeg.store/antec-signature-series-sp1300-80-plus-platinum-certified-1300w-full-modular-with-oc-link-feature-phasewave-design-full-top-grade-japanese-caps-zero-rpm-mode-135-mm-fdb-silence-1?path=57",
+      "productUrl": "https://elbadrgroupeg.store/antec-signature-series-sp1300-80-plus-platinum-certified-1300w?path=57",
       "imageUrl": "https://elbadrgroupeg.store/image/cache/catalog/Antec/XYkeXLWif7ZlbIQMQPz7MZlrF65PvgBL8A4Mugh-250x250w.jpg.webp",
       "specs": {
         "template": "opencart",
@@ -5286,7 +5226,7 @@
       "priceIsPlaceholder": false,
       "originalPriceEgp": null,
       "stockStatus": "out_of_stock",
-      "productUrl": "https://elbadrgroupeg.store/asus-rog-thor-1200w-platinum-iii-fully-modular-atx-3.1?path=57",
+      "productUrl": "https://elbadrgroupeg.store/asus-rog-thor-1200w-platinum-iii-fully-modular-atx-3-1?path=57",
       "imageUrl": "https://elbadrgroupeg.store/image/cache/catalog/Asus/cbAu8TQgqPIKcjeHk9F4S8vMKg-250x250.png.webp",
       "specs": {
         "template": "opencart",
@@ -5462,40 +5402,8 @@
       "priceIsPlaceholder": false,
       "originalPriceEgp": null,
       "stockStatus": "out_of_stock",
-      "productUrl": "https://elbadrgroupeg.store/cooler-master-m2000-platinum-fully-modular-2000w-power-supply-80-plus-platinum-full-japanese-capacitor-135mm-lower-noise-fan-voltage-200-240v-desktop-host-power-supply?path=57",
+      "productUrl": "https://elbadrgroupeg.store/cooler-master-m2000-platinum-fully-modular-2000w-power-supply?path=57",
       "imageUrl": "https://elbadrgroupeg.store/image/cache/catalog/coolermaster/vv6juGfVZ4czCJHNmHeIuz7B87YwjusYkaCnd0MMeAPS3Vwk0LzkDy-250x250.png.webp",
-      "specs": {
-        "template": "opencart",
-        "pageCategory": "psu"
-      }
-    },
-    {
-      "retailerId": "elbadr",
-      "externalId": "3570",
-      "name": "Cooler Master Master Watt 750 Watt Semi-Fanless Silencio Fan, Semi-Modular 80 PLUS Bronze Power Supply",
-      "category": "psu",
-      "priceEgp": 1750,
-      "priceIsPlaceholder": false,
-      "originalPriceEgp": null,
-      "stockStatus": "out_of_stock",
-      "productUrl": "https://elbadrgroupeg.store/cooler-master-master-watt-750-watt-semi-fanless-silencio-fan-semi-modular-80-plus-bronze-power-supply?path=57",
-      "imageUrl": "https://elbadrgroupeg.store/image/cache/catalog/coolermaster/SWIxBxQQhOx0FpjwwPVWwLIJBYleBhhoC1UQmAs-250x250w.jpg.webp",
-      "specs": {
-        "template": "opencart",
-        "pageCategory": "psu"
-      }
-    },
-    {
-      "retailerId": "elbadr",
-      "externalId": "1810",
-      "name": "Cooler Master MasterWatt 750 Watt Semi-fanless Modular 80 PLUS Bronze Certified Power Supply",
-      "category": "psu",
-      "priceEgp": 1650,
-      "priceIsPlaceholder": false,
-      "originalPriceEgp": null,
-      "stockStatus": "out_of_stock",
-      "productUrl": "https://elbadrgroupeg.store/cooler-master-masterwatt-750-watt-semi-fanless-modular-80-plus-bronze-certified-power-supply?path=57",
-      "imageUrl": "https://elbadrgroupeg.store/image/cache/catalog/17-171-114-V04-250x250w.jpg.webp",
       "specs": {
         "template": "opencart",
         "pageCategory": "psu"
@@ -5524,7 +5432,7 @@
       "category": "psu",
       "priceEgp": 14500,
       "priceIsPlaceholder": false,
-      "originalPriceEgp": 10400,
+      "originalPriceEgp": 8500,
       "stockStatus": "out_of_stock",
       "productUrl": "https://elbadrgroupeg.store/corsair-ax1500i-digital-atx-psu?path=57",
       "imageUrl": "https://elbadrgroupeg.store/image/cache/catalog/17-139-079-Z98-250x250w.jpg.webp",
@@ -5542,7 +5450,7 @@
       "priceIsPlaceholder": false,
       "originalPriceEgp": null,
       "stockStatus": "out_of_stock",
-      "productUrl": "https://elbadrgroupeg.store/corsair-ax1600i-cp-9020087-na-1600w-atx-80-plus-titanium-certified-full-modular-digital-atx-power-supply?path=57",
+      "productUrl": "https://elbadrgroupeg.store/corsair-ax1600i-cp-9020087-na-1600w-atx-80-plus-titanium?path=57",
       "imageUrl": "https://elbadrgroupeg.store/image/cache/catalog/17-139-226-V03-250x250w.jpg.webp",
       "specs": {
         "template": "opencart",
@@ -5558,7 +5466,7 @@
       "priceIsPlaceholder": false,
       "originalPriceEgp": null,
       "stockStatus": "out_of_stock",
-      "productUrl": "https://elbadrgroupeg.store/corsair-axi-series-ax1200i-digital-1200w-80-plus-platinum-haswell-ready-full-modular-atx12v-eps12v-sli-and-crossfire-ready-power-supply-with-c-link-monitoring-and-control-1?path=57",
+      "productUrl": "https://elbadrgroupeg.store/corsair-axi-series-ax1200i-digital-1200w-80-plus-platinum?path=57",
       "imageUrl": "https://elbadrgroupeg.store/image/cache/catalog/17-139-039-02-250x250w.jpg.webp",
       "specs": {
         "template": "opencart",
@@ -5590,7 +5498,7 @@
       "priceIsPlaceholder": false,
       "originalPriceEgp": null,
       "stockStatus": "out_of_stock",
-      "productUrl": "https://elbadrgroupeg.store/corsair-cv-series-cv550-550w-atx12v-80-plus-bronze-certified-non-modular-power-supply?path=57",
+      "productUrl": "https://elbadrgroupeg.store/corsair-cv-series-cv550-550w-atx12v-80-plus-bronze-certified?path=57",
       "imageUrl": "https://elbadrgroupeg.store/image/cache/catalog/Corsair/gfCSEvVZEZPLh6DxyuToHHQ9WDuyvHoG7Zps308vkw7YwKLLiPWRraa-250x250w.jpg.webp",
       "specs": {
         "template": "opencart",
@@ -5606,7 +5514,7 @@
       "priceIsPlaceholder": false,
       "originalPriceEgp": null,
       "stockStatus": "out_of_stock",
-      "productUrl": "https://elbadrgroupeg.store/corsair-cv550-cv-series-80-plus-bronze-certified-550-watt-non-modular-power-supply-black?path=57",
+      "productUrl": "https://elbadrgroupeg.store/corsair-cv550-cv-series-80-plus-bronze-certified-550-watt-non?path=57",
       "imageUrl": "https://elbadrgroupeg.store/image/cache/catalog/Corsair/P26h3FoaMc5PUZqRbfhHu2G7CnmQwcpWNr1Gai8DzWzROmJa-250x250w.jpg.webp",
       "specs": {
         "template": "opencart",
@@ -5670,7 +5578,7 @@
       "priceIsPlaceholder": false,
       "originalPriceEgp": 8500,
       "stockStatus": "out_of_stock",
-      "productUrl": "https://elbadrgroupeg.store/corsair-hx-series-hx850-cp-9020138-na-850w-atx12v-v2-4-eps12v-2-92-80-plus-platinum-certified-full-modular-power-supply?path=57",
+      "productUrl": "https://elbadrgroupeg.store/corsair-hx-series-hx850-cp-9020138-na-850w-atx12v-v2-4-eps12v-2?path=57",
       "imageUrl": "https://elbadrgroupeg.store/image/cache/catalog/17-139-203-V08-250x250w.jpg.webp",
       "specs": {
         "template": "opencart",
@@ -5686,7 +5594,7 @@
       "priceIsPlaceholder": false,
       "originalPriceEgp": null,
       "stockStatus": "out_of_stock",
-      "productUrl": "https://elbadrgroupeg.store/corsair-hx1000-%E2%80%94-1000-watt-80-plus-platinum-certified-fully-modular-psu-uk?path=57",
+      "productUrl": "https://elbadrgroupeg.store/corsair-hx1000-1000-watt-80-plus-platinum-certified-fully?path=57",
       "imageUrl": "https://elbadrgroupeg.store/image/cache/catalog/Corsair/MVK4sefGyoWkQX7kjQ3WXyhklYATJTXQH6-250x250.png.webp",
       "specs": {
         "template": "opencart",
@@ -5702,7 +5610,7 @@
       "priceIsPlaceholder": false,
       "originalPriceEgp": null,
       "stockStatus": "out_of_stock",
-      "productUrl": "https://elbadrgroupeg.store/corsair-hx1200-%E2%80%94-1200-watt-80-plus-platinum-certified-fully-modular-psu-uk?path=57",
+      "productUrl": "https://elbadrgroupeg.store/corsair-hx1200-1200-watt-80-plus-platinum-certified-fully?path=57",
       "imageUrl": "https://elbadrgroupeg.store/image/cache/catalog/Corsair/wxB8gA0ymaRDJzjwJWyd2D0P0I3qW2JGN-250x250.png.webp",
       "specs": {
         "template": "opencart",
@@ -5718,7 +5626,7 @@
       "priceIsPlaceholder": false,
       "originalPriceEgp": null,
       "stockStatus": "out_of_stock",
-      "productUrl": "https://elbadrgroupeg.store/corsair-hx850-%E2%80%94-850-watt-80-plus-platinum-certified-fully-modular-psu-uk?path=57",
+      "productUrl": "https://elbadrgroupeg.store/corsair-hx850-850-watt-80-plus-platinum-certified-fully-modular?path=57",
       "imageUrl": "https://elbadrgroupeg.store/image/cache/catalog/Corsair/VoDCJIIKZHp6oR0TjnqU5wAFUozixQy-250x250.png.webp",
       "specs": {
         "template": "opencart",
@@ -5766,7 +5674,7 @@
       "priceIsPlaceholder": false,
       "originalPriceEgp": null,
       "stockStatus": "out_of_stock",
-      "productUrl": "https://elbadrgroupeg.store/corsair-rm750-750-watt-80-plus-gold-fully-modular-atx-psu-cp-9020234uk?path=57",
+      "productUrl": "https://elbadrgroupeg.store/corsair-rm750-750-watt-80-plus-gold-fully-modular-atx-psu-cp?path=57",
       "imageUrl": "https://elbadrgroupeg.store/image/cache/catalog/Corsair/GVzFTb7MTWrsruoP5ZJwbBQz6O-250x250.png.webp",
       "specs": {
         "template": "opencart",
@@ -5782,7 +5690,7 @@
       "priceIsPlaceholder": false,
       "originalPriceEgp": null,
       "stockStatus": "out_of_stock",
-      "productUrl": "https://elbadrgroupeg.store/corsair-rm750-white-750-watt-80-plus-gold-fully-modular-atx-psu-cp-9020231-uk?path=57",
+      "productUrl": "https://elbadrgroupeg.store/corsair-rm750-white-750-watt-80-plus-gold-fully-modular-atx-psu?path=57",
       "imageUrl": "https://elbadrgroupeg.store/image/cache/catalog/Corsair/C2zrPcIIbzJwJRaJJCNlwgEhrg-250x250.png.webp",
       "specs": {
         "template": "opencart",
@@ -5830,7 +5738,7 @@
       "priceIsPlaceholder": false,
       "originalPriceEgp": null,
       "stockStatus": "out_of_stock",
-      "productUrl": "https://elbadrgroupeg.store/corsair-rm850-%E2%80%94-850-watt-80-plus-gold-fully-modular-atx-psu-uk-white?path=57",
+      "productUrl": "https://elbadrgroupeg.store/corsair-rm850-850-watt-80-plus-gold-fully-modular-atx-psu-uk?path=57",
       "imageUrl": "https://elbadrgroupeg.store/image/cache/catalog/Corsair/nb26O99jZYQH4ByWc7h100lICY99IxdEXVIrik-250x250.png.webp",
       "specs": {
         "template": "opencart",
@@ -5862,7 +5770,7 @@
       "priceIsPlaceholder": false,
       "originalPriceEgp": null,
       "stockStatus": "out_of_stock",
-      "productUrl": "https://elbadrgroupeg.store/corsair-rm850x-850w-80-plus-gold-certified-full-modular-power-supply-1?path=57",
+      "productUrl": "https://elbadrgroupeg.store/corsair-rm850x-850w-80-plus-gold-certified-full-modular-power?path=57",
       "imageUrl": "https://elbadrgroupeg.store/image/cache/catalog/17-139-214-V01-250x250w.jpg.webp",
       "specs": {
         "template": "opencart",
@@ -5878,7 +5786,7 @@
       "priceIsPlaceholder": false,
       "originalPriceEgp": null,
       "stockStatus": "out_of_stock",
-      "productUrl": "https://elbadrgroupeg.store/corsair-rmi-series-rm850i-850w-80-plus-gold-haswell-ready-full-modular-atx12v-eps12v-sli-and-crossfire-ready-power-supply-with-c-link-monitoring-and-control?path=57",
+      "productUrl": "https://elbadrgroupeg.store/corsair-rmi-series-rm850i-850w-80-plus-gold-haswell-ready-full?path=57",
       "imageUrl": "https://elbadrgroupeg.store/image/cache/catalog/17-139-138-08-250x250w.jpg.webp",
       "specs": {
         "template": "opencart",
@@ -5926,7 +5834,7 @@
       "priceIsPlaceholder": false,
       "originalPriceEgp": null,
       "stockStatus": "out_of_stock",
-      "productUrl": "https://elbadrgroupeg.store/corsair-rmx-white-series-rm750x-white-cp-9020187-na-750w-80-plus-gold-certified-fully-modular-power-supply-10-year-warranty?path=57",
+      "productUrl": "https://elbadrgroupeg.store/corsair-rmx-white-series-rm750x-white-cp-9020187-na-750w-80?path=57",
       "imageUrl": "https://elbadrgroupeg.store/image/cache/catalog/17-139-246-Z01-250x250w.jpg.webp",
       "specs": {
         "template": "opencart",
@@ -5958,7 +5866,7 @@
       "priceIsPlaceholder": false,
       "originalPriceEgp": null,
       "stockStatus": "out_of_stock",
-      "productUrl": "https://elbadrgroupeg.store/corsair-sf750-80-plus-platinum-certified-power-supply-unit-sf-series-750w-fully-modular-black-(uk)-1?path=57",
+      "productUrl": "https://elbadrgroupeg.store/corsair-sf750-80-plus-platinum-certified-power-supply-unit-sf?path=57",
       "imageUrl": "https://elbadrgroupeg.store/image/cache/catalog/Corsair/TXkFoUx7ERcTThfJNmZojyjNPo9PepJC9Hj1awqNW21Tuasz-250x250w.jpg.webp",
       "specs": {
         "template": "opencart",
@@ -5974,7 +5882,7 @@
       "priceIsPlaceholder": false,
       "originalPriceEgp": null,
       "stockStatus": "out_of_stock",
-      "productUrl": "https://elbadrgroupeg.store/corsair-tx-m-series-cp-9020130-na-850w-atx12v-v2-4-eps-2-92-80-plus-gold-certified-semi-modular-power-supply-1?path=57",
+      "productUrl": "https://elbadrgroupeg.store/corsair-tx-m-series-cp-9020130-na-850w-atx12v-v2-4-eps-2-92-80?path=57",
       "imageUrl": "https://elbadrgroupeg.store/image/cache/catalog/17-139-209-Z90-250x250w.jpg.webp",
       "specs": {
         "template": "opencart",
@@ -5990,7 +5898,7 @@
       "priceIsPlaceholder": false,
       "originalPriceEgp": null,
       "stockStatus": "out_of_stock",
-      "productUrl": "https://elbadrgroupeg.store/corsair-tx-m-series-tx750m-cp-9020131-na-750w-atx12v-v2-4-eps-2-92-80-plus-gold-certified-semi-modular-active-pfc-power-supply?path=57",
+      "productUrl": "https://elbadrgroupeg.store/corsair-tx-m-series-tx750m-cp-9020131-na-750w-atx12v-v2-4-eps-2?path=57",
       "imageUrl": "https://elbadrgroupeg.store/image/cache/catalog/17-139-208-Z01-250x250w.jpg.webp",
       "specs": {
         "template": "opencart",
@@ -6006,7 +5914,7 @@
       "priceIsPlaceholder": false,
       "originalPriceEgp": null,
       "stockStatus": "out_of_stock",
-      "productUrl": "https://elbadrgroupeg.store/corsair-tx650m-650-watt-80-plus-gold-semi-modular-atx-psu-cp-9020229-uk?path=57",
+      "productUrl": "https://elbadrgroupeg.store/corsair-tx650m-650-watt-80-plus-gold-semi-modular-atx-psu-cp?path=57",
       "imageUrl": "https://elbadrgroupeg.store/image/cache/catalog/Corsair/IjrgCZAetSGTbS8MNysvNebeYe-250x250.png.webp",
       "specs": {
         "template": "opencart",
@@ -6022,7 +5930,7 @@
       "priceIsPlaceholder": false,
       "originalPriceEgp": null,
       "stockStatus": "out_of_stock",
-      "productUrl": "https://elbadrgroupeg.store/corsair-tx750m-750-watt-80-plus-gold-semi-modular-atx-psu-cp-9020230-uk?path=57",
+      "productUrl": "https://elbadrgroupeg.store/corsair-tx750m-750-watt-80-plus-gold-semi-modular-atx-psu-cp?path=57",
       "imageUrl": "https://elbadrgroupeg.store/image/cache/catalog/Corsair/HHDLrlor9LC3WdEdKOa6d7pk2X-250x250.png.webp",
       "specs": {
         "template": "opencart",
@@ -6038,7 +5946,7 @@
       "priceIsPlaceholder": false,
       "originalPriceEgp": null,
       "stockStatus": "out_of_stock",
-      "productUrl": "https://elbadrgroupeg.store/cougar-gex-x2-850w-80-plus-gold-certified-fully-modular-psu-pcie-5.0?path=57",
+      "productUrl": "https://elbadrgroupeg.store/cougar-gex-x2-850w-80-plus-gold-certified-fully-modular-psu?path=57",
       "imageUrl": "https://elbadrgroupeg.store/image/cache/catalog/Cougar/GehwJ3egnVELu9FkAB7gtTcv1s-250x250.png.webp",
       "specs": {
         "template": "opencart",
@@ -6054,7 +5962,7 @@
       "priceIsPlaceholder": false,
       "originalPriceEgp": null,
       "stockStatus": "out_of_stock",
-      "productUrl": "https://elbadrgroupeg.store/cougar-polar-1050w-atx12v-80-platinum-certified-full-modular-power-supplies?path=57",
+      "productUrl": "https://elbadrgroupeg.store/cougar-polar-1050w-atx12v-80-platinum-certified-full-modular?path=57",
       "imageUrl": "https://elbadrgroupeg.store/image/cache/catalog/Cougar/eMD5Ajd3C4lNFn7iWtWnuwNTlZ-250x250.png.webp",
       "specs": {
         "template": "opencart",
@@ -6070,7 +5978,7 @@
       "priceIsPlaceholder": false,
       "originalPriceEgp": null,
       "stockStatus": "out_of_stock",
-      "productUrl": "https://elbadrgroupeg.store/cougar-vte-series-vte500-500w-atx12v-80-plus-bronze-certified-active-pfc-power-supply-1?path=57",
+      "productUrl": "https://elbadrgroupeg.store/cougar-vte-series-vte500-500w-atx12v-80-plus-bronze-certified?path=57",
       "imageUrl": "https://elbadrgroupeg.store/image/cache/catalog/17-553-037-Z01-250x250w.jpg.webp",
       "specs": {
         "template": "opencart",
@@ -6132,7 +6040,7 @@
       "category": "psu",
       "priceEgp": 3999,
       "priceIsPlaceholder": false,
-      "originalPriceEgp": 10400,
+      "originalPriceEgp": 8500,
       "stockStatus": "out_of_stock",
       "productUrl": "https://elbadrgroupeg.store/evga-700-gd-100-gd-0700-v2?path=57",
       "imageUrl": "https://elbadrgroupeg.store/image/cache/catalog/EVGA/gMh5zP0VKjfXCTGPEHycD3N7oj-250x250.png.webp",
@@ -6422,7 +6330,7 @@
       "priceIsPlaceholder": false,
       "originalPriceEgp": 7000,
       "stockStatus": "out_of_stock",
-      "productUrl": "https://elbadrgroupeg.store/gigabyte-aorus-elite-p850w-80plus-platinum-modular-power-supply-atx3-pcie5?path=57",
+      "productUrl": "https://elbadrgroupeg.store/gigabyte-aorus-elite-p850w-80plus-platinum-modular-power-supply?path=57",
       "imageUrl": "https://elbadrgroupeg.store/image/cache/catalog/Gigabyte/PVoxqzOymCuhOHWlnVH6sXUFMp-250x250.png.webp",
       "specs": {
         "template": "opencart",
@@ -6486,7 +6394,7 @@
       "priceIsPlaceholder": false,
       "originalPriceEgp": null,
       "stockStatus": "out_of_stock",
-      "productUrl": "https://elbadrgroupeg.store/gigabyte-gp-g750h-750w-atx12v-sli-crossfire-certified-80-plus-gold-certified-modular-active-pfc-power-supply?path=57",
+      "productUrl": "https://elbadrgroupeg.store/gigabyte-gp-g750h-750w-atx12v-sli-crossfire-certified-80-plus?path=57",
       "imageUrl": "https://elbadrgroupeg.store/image/cache/catalog/17-233-015-01-250x250w.jpg.webp",
       "specs": {
         "template": "opencart",
@@ -6518,7 +6426,7 @@
       "priceIsPlaceholder": false,
       "originalPriceEgp": null,
       "stockStatus": "out_of_stock",
-      "productUrl": "https://elbadrgroupeg.store/gigabyte-gp-p550b-550w-atx-12v-v2-31-80-plus-bronze-certified-non-modular-active-pfc-power-supply?path=57",
+      "productUrl": "https://elbadrgroupeg.store/gigabyte-gp-p550b-550w-atx-12v-v2-31-80-plus-bronze-certified?path=57",
       "imageUrl": "https://elbadrgroupeg.store/image/cache/catalog/Gigabyte/1i0XwJHReQpYbM2KTiTLR4jGGucITv3dXq9FOk-250x250w.jpg.webp",
       "specs": {
         "template": "opencart",
@@ -6550,7 +6458,7 @@
       "priceIsPlaceholder": false,
       "originalPriceEgp": null,
       "stockStatus": "out_of_stock",
-      "productUrl": "https://elbadrgroupeg.store/gigabyte-gp-p850gm-80-plus-gold-850w-modular-smart-fan-smart-power-protection-power-supply?path=57",
+      "productUrl": "https://elbadrgroupeg.store/gigabyte-gp-p850gm-80-plus-gold-850w-modular-smart-fan-smart?path=57",
       "imageUrl": "https://elbadrgroupeg.store/image/cache/catalog/Gigabyte/hN62wUrWcSXWQ6W8cpfNGoMkC0vQkouU9RaIKlJ2q-250x250w.jpg.webp",
       "specs": {
         "template": "opencart",
@@ -6630,7 +6538,7 @@
       "priceIsPlaceholder": false,
       "originalPriceEgp": 12500,
       "stockStatus": "out_of_stock",
-      "productUrl": "https://elbadrgroupeg.store/gigabyte-pg5-1300w-80-gold-certified-fully-modular-power-supply-atx3.0-pcie-gen-5.0?path=57",
+      "productUrl": "https://elbadrgroupeg.store/gigabyte-pg5-1300w-80-gold-certified-fully-modular-power-supply?path=57",
       "imageUrl": "https://elbadrgroupeg.store/image/cache/catalog/Gigabyte/SYwN8Jke4DUEXpKaxQhfyHmz78sFrw7VVBuGmbQY-250x250.jpg.webp",
       "specs": {
         "template": "opencart",
@@ -6662,7 +6570,7 @@
       "priceIsPlaceholder": false,
       "originalPriceEgp": null,
       "stockStatus": "out_of_stock",
-      "productUrl": "https://elbadrgroupeg.store/gigabyte-ud750gm-750w-atx-12v-v2.31-80-gold-certified-full-modular-active-pfc-power-supply?path=57",
+      "productUrl": "https://elbadrgroupeg.store/gigabyte-ud750gm-750w-atx-12v-v2-31-80-gold-certified-full?path=57",
       "imageUrl": "https://elbadrgroupeg.store/image/cache/catalog/Gigabyte/xGA0zJxftF78q3LSbv9kTnsd1413vTkCrma-250x250.jpg.webp",
       "specs": {
         "template": "opencart",
@@ -6758,7 +6666,7 @@
       "priceIsPlaceholder": false,
       "originalPriceEgp": null,
       "stockStatus": "out_of_stock",
-      "productUrl": "https://elbadrgroupeg.store/msi-mag-a850gl-pcie5-850w-atx-3.1-fully-modular-psu?path=57",
+      "productUrl": "https://elbadrgroupeg.store/msi-mag-a850gl-pcie5-850w-atx-3-1-fully-modular-psu?path=57",
       "imageUrl": "https://elbadrgroupeg.store/image/cache/catalog/MSI/TpRJalz0QkWAmc5tigc7EkR8Ln-250x250.png.webp",
       "specs": {
         "template": "opencart",
@@ -6886,7 +6794,7 @@
       "priceIsPlaceholder": false,
       "originalPriceEgp": null,
       "stockStatus": "out_of_stock",
-      "productUrl": "https://elbadrgroupeg.store/redragon-psu007-80-gold-850-watt-atx-fully-modular-power-supply-compact-160mm-size-rgb-low-noise-smart-eco-0-rpm-fan-100-japanese-capacitors-full-mod-cables?path=57",
+      "productUrl": "https://elbadrgroupeg.store/redragon-psu007-80-gold-850-watt-atx-fully-modular-power-supply?path=57",
       "imageUrl": "https://elbadrgroupeg.store/image/cache/catalog/Redragon/Q8yGQuvtBCDIbF8DvFhemP5VrLNv4r-250x250.png.webp",
       "specs": {
         "template": "opencart",
@@ -6934,7 +6842,7 @@
       "priceIsPlaceholder": false,
       "originalPriceEgp": null,
       "stockStatus": "out_of_stock",
-      "productUrl": "https://elbadrgroupeg.store/redragon-rgps-gc-ps011-800w-80-plus-bronze-gaming-pc-power-supply?path=57",
+      "productUrl": "https://elbadrgroupeg.store/redragon-rgps-gc-ps011-800w-80-plus-bronze-gaming-pc-power?path=57",
       "imageUrl": "https://elbadrgroupeg.store/image/cache/catalog/Redragon/7jQRxgurEyys5qYGb0FLMf8amgkx60C-250x250.png.webp",
       "specs": {
         "template": "opencart",
@@ -6966,7 +6874,7 @@
       "priceIsPlaceholder": false,
       "originalPriceEgp": null,
       "stockStatus": "out_of_stock",
-      "productUrl": "https://elbadrgroupeg.store/seasonic-core-gc-650-650w-80-gold-direct-output-smart-silent-fan-control-140mm-compact-size-silent-temperature-control-perfect-power-supply-for-gaming-and-various-application-ssr-650lc?path=57",
+      "productUrl": "https://elbadrgroupeg.store/seasonic-core-gc-650-650w-80-gold-direct-output-smart-silent?path=57",
       "imageUrl": "https://elbadrgroupeg.store/image/cache/catalog/Seasonic/6FqBh4sgzoOhesEeg6FZJkTAegkuHAZOczkn4aXevB8pGBs4-250x250w.jpg.webp",
       "specs": {
         "template": "opencart",
@@ -6982,7 +6890,7 @@
       "priceIsPlaceholder": false,
       "originalPriceEgp": null,
       "stockStatus": "out_of_stock",
-      "productUrl": "https://elbadrgroupeg.store/seasonic-core-gm-650-650w-80-gold-semi-modular-fan-control-in-silent-and-cooling-mode-perfect-power-supply-for-gaming-and-various-application-ssr-650lm?path=57",
+      "productUrl": "https://elbadrgroupeg.store/seasonic-core-gm-650-650w-80-gold-semi-modular-fan-control-in?path=57",
       "imageUrl": "https://elbadrgroupeg.store/image/cache/catalog/Seasonic/nfdW3VzLGIRcg0oj4f8jqwXZwlUKJ7sSI2Atcbb-250x250w.jpg.webp",
       "specs": {
         "template": "opencart",
@@ -6998,7 +6906,7 @@
       "priceIsPlaceholder": false,
       "originalPriceEgp": null,
       "stockStatus": "out_of_stock",
-      "productUrl": "https://elbadrgroupeg.store/seasonic-core-gx-650-650w-80-gold-full-modular-fan-control-in-silent-and-cooling-mode-perfect-power-supply-for-gaming-and-various-application-ssr-650lx?path=57",
+      "productUrl": "https://elbadrgroupeg.store/seasonic-core-gx-650-650w-80-gold-full-modular-fan-control-in?path=57",
       "imageUrl": "https://elbadrgroupeg.store/image/cache/catalog/Seasonic/WX9En9p7IvcsA1IzZWpKty8UXnxjEI6LWNb2yHc-250x250w.jpg.webp",
       "specs": {
         "template": "opencart",
@@ -7014,7 +6922,7 @@
       "priceIsPlaceholder": false,
       "originalPriceEgp": null,
       "stockStatus": "out_of_stock",
-      "productUrl": "https://elbadrgroupeg.store/seasonic-focus-gm-850-850w-80-gold-semi-modular-fits-all-atx-systems-fan-control-in-silent-and-cooling-mode-7-year-warranty-perfect-power-supply-for-gaming-and-various-application?path=57",
+      "productUrl": "https://elbadrgroupeg.store/seasonic-focus-gm-850-850w-80-gold-semi-modular-fits-all-atx?path=57",
       "imageUrl": "https://elbadrgroupeg.store/image/cache/catalog/Seasonic/28wbvFqlVOcQGusZE5t4MRYb9m8x4LnSoaZJaph-250x250w.jpg.webp",
       "specs": {
         "template": "opencart",
@@ -7030,7 +6938,7 @@
       "priceIsPlaceholder": false,
       "originalPriceEgp": null,
       "stockStatus": "out_of_stock",
-      "productUrl": "https://elbadrgroupeg.store/seasonic-focus-gx-750-750w-80-gold-full-modular-fan-control-in-fanless-silent-and-cooling-mode-perfect-power-supply-for-gaming-and-various-application?path=57",
+      "productUrl": "https://elbadrgroupeg.store/seasonic-focus-gx-750-750w-80-gold-full-modular-fan-control-in?path=57",
       "imageUrl": "https://elbadrgroupeg.store/image/cache/catalog/Seasonic/BCd0R2rNq1BXSTPneNRGZCKSR8PYhRGeiKMYyk3wfzXojQUs-250x250w.jpg.webp",
       "specs": {
         "template": "opencart",
@@ -7046,7 +6954,7 @@
       "priceIsPlaceholder": false,
       "originalPriceEgp": null,
       "stockStatus": "out_of_stock",
-      "productUrl": "https://elbadrgroupeg.store/seasonic-focus-gx-850-850w-80-gold-full-modular-fan-control-in-fanless-silent-and-cooling-mode-perfect-power-supply-for-gaming-and-various-application-ssr-850fx?path=57",
+      "productUrl": "https://elbadrgroupeg.store/seasonic-focus-gx-850-850w-80-gold-full-modular-fan-control-in?path=57",
       "imageUrl": "https://elbadrgroupeg.store/image/cache/catalog/Seasonic/aqEqO9ay0oJ4nBZVbZ264vQ9JcrO8MWL3zGilEacBBjyS6V-250x250.jpg.webp",
       "specs": {
         "template": "opencart",
@@ -7062,7 +6970,7 @@
       "priceIsPlaceholder": false,
       "originalPriceEgp": null,
       "stockStatus": "out_of_stock",
-      "productUrl": "https://elbadrgroupeg.store/seasonic-focus-plus-series-ssr-750px-750w-80-platinum-atx12v-eps12v-full-modular-120mm-fdb-fan-10-years-warranty-compact-140-mm-size-power-supply?path=57",
+      "productUrl": "https://elbadrgroupeg.store/seasonic-focus-plus-series-ssr-750px-750w-80-platinum-atx12v?path=57",
       "imageUrl": "https://elbadrgroupeg.store/image/cache/catalog/17-151-191-Z01-250x250w.jpg.webp",
       "specs": {
         "template": "opencart",
@@ -7078,7 +6986,7 @@
       "priceIsPlaceholder": false,
       "originalPriceEgp": null,
       "stockStatus": "out_of_stock",
-      "productUrl": "https://elbadrgroupeg.store/seasonic-prime-px-850-850w-80-platinum-full-modular-fan-control-in-fanless-silent-and-cooling-mode-perfect-power-supply-for-gaming-and-high-performance-systems?path=57",
+      "productUrl": "https://elbadrgroupeg.store/seasonic-prime-px-850-850w-80-platinum-full-modular-fan-control?path=57",
       "imageUrl": "https://elbadrgroupeg.store/image/cache/catalog/Seasonic/gZZh7qVSQLqcWjNV6x3OpA88lZEVBW0E6NhxqrbflkTBPzR9-250x250h.jpg.webp",
       "specs": {
         "template": "opencart",
@@ -7094,7 +7002,7 @@
       "priceIsPlaceholder": false,
       "originalPriceEgp": null,
       "stockStatus": "out_of_stock",
-      "productUrl": "https://elbadrgroupeg.store/seasonic-prime-tx-750-750w-80-titanium-full-modular-fan-control-in-fanless-silent-and-cooling-mode-12-year-warranty-perfect-power-supply-for-gaming-and-high-performance-systems-ssr-750tr?path=57",
+      "productUrl": "https://elbadrgroupeg.store/seasonic-prime-tx-750-750w-80-titanium-full-modular-fan-control?path=57",
       "imageUrl": "https://elbadrgroupeg.store/image/cache/catalog/Seasonic/FHOAfHL8wYLyRhMJK7iKbd8xzGkR4wP6zxf2-250x250.jpg.webp",
       "specs": {
         "template": "opencart",
@@ -7110,7 +7018,7 @@
       "priceIsPlaceholder": false,
       "originalPriceEgp": null,
       "stockStatus": "out_of_stock",
-      "productUrl": "https://elbadrgroupeg.store/seasonic-prime-tx-850-850w-80-titanium-full-modular-fan-control-in-fanless-silent-and-cooling-mode-12-year-warranty-perfect-power-supply-for-gaming-and-high-performance-systems-ssr-850tr?path=57",
+      "productUrl": "https://elbadrgroupeg.store/seasonic-prime-tx-850-850w-80-titanium-full-modular-fan-control?path=57",
       "imageUrl": "https://elbadrgroupeg.store/image/cache/catalog/Seasonic/SsdwqAgyDZTmQfLVOiL7l4c7COtZZEV8gDlm5nIUqPyAJAcv-250x250w.jpg.webp",
       "specs": {
         "template": "opencart",
@@ -7126,7 +7034,7 @@
       "priceIsPlaceholder": false,
       "originalPriceEgp": null,
       "stockStatus": "out_of_stock",
-      "productUrl": "https://elbadrgroupeg.store/seasonic-s12iii-550-ssr-550gb3-550w-80-bronze-atx12v-eps12v-direct-output-smart-silent-fan-control-5-yr-warranty-power-supply?path=57",
+      "productUrl": "https://elbadrgroupeg.store/seasonic-s12iii-550-ssr-550gb3-550w-80-bronze-atx12v-eps12v?path=57",
       "imageUrl": "https://elbadrgroupeg.store/image/cache/catalog/Seasonic/QCH0nS3GhuzbA3sl8bz39K9nXVrExUbxwPe6e23-250x250w.jpg.webp",
       "specs": {
         "template": "opencart",
@@ -7142,7 +7050,7 @@
       "priceIsPlaceholder": false,
       "originalPriceEgp": null,
       "stockStatus": "out_of_stock",
-      "productUrl": "https://elbadrgroupeg.store/seasonic-s12iii-650-ssr-650gb3-650w-80-bronze-atx12v-eps12v-direct-output-smart-silent-fan-control-power-supply?path=57",
+      "productUrl": "https://elbadrgroupeg.store/seasonic-s12iii-650-ssr-650gb3-650w-80-bronze-atx12v-eps12v?path=57",
       "imageUrl": "https://elbadrgroupeg.store/image/cache/catalog/Seasonic/3ZJ2rMbwHhr2MrspEd0OuiopfyxqRF8Bxpx0Cwv-250x250w.jpg.webp",
       "specs": {
         "template": "opencart",
@@ -7174,7 +7082,7 @@
       "priceIsPlaceholder": false,
       "originalPriceEgp": null,
       "stockStatus": "out_of_stock",
-      "productUrl": "https://elbadrgroupeg.store/silverstone-da850-gold-80-plus-gold-850w-fully-modular-atx-power-supply?path=57",
+      "productUrl": "https://elbadrgroupeg.store/silverstone-da850-gold-80-plus-gold-850w-fully-modular-atx?path=57",
       "imageUrl": "https://elbadrgroupeg.store/image/cache/catalog/ieqQ8kRqX3Lt6deTfgGYycSt7PzvjXqfhqpIrYdUrB-250x250.jpg.webp",
       "specs": {
         "template": "opencart",
@@ -7252,7 +7160,7 @@
       "category": "psu",
       "priceEgp": 1550,
       "priceIsPlaceholder": false,
-      "originalPriceEgp": 10400,
+      "originalPriceEgp": 8500,
       "stockStatus": "out_of_stock",
       "productUrl": "https://elbadrgroupeg.store/thermaltake-power-supply-atx-650w-12cm-lite-power-black?path=57",
       "imageUrl": "https://elbadrgroupeg.store/image/cache/catalog/51M-OPjzNhL-250x250.jpg.webp",
@@ -7318,7 +7226,7 @@
       "priceIsPlaceholder": false,
       "originalPriceEgp": null,
       "stockStatus": "out_of_stock",
-      "productUrl": "https://elbadrgroupeg.store/thermaltake-toughpower-grand-rgb-1050w-sli-crossfire-ready-continuous-power-rgb-led-smart-zero-fan-atx12v-v2-4-eps-v2-92-80-plus-platinum-certified-10-year-warranty-full-modular-power-supply-ps-tpg-1050f1fapu-1?path=57",
+      "productUrl": "https://elbadrgroupeg.store/thermaltake-toughpower-grand-rgb-1050w-sli-crossfire-ready?path=57",
       "imageUrl": "https://elbadrgroupeg.store/image/cache/catalog/17-153-362-V10-250x250w.jpg.webp",
       "specs": {
         "template": "opencart",
@@ -7334,7 +7242,7 @@
       "priceIsPlaceholder": false,
       "originalPriceEgp": null,
       "stockStatus": "out_of_stock",
-      "productUrl": "https://elbadrgroupeg.store/thermaltake-toughpower-gx1-80-gold-700w-sli-crossfire-ready-continuous-power-atx-12v-v2-4-eps-v2-92-non-modular-power-supply-5-year-warranty-ps-tpd-0700nnfagu-1?path=57",
+      "productUrl": "https://elbadrgroupeg.store/thermaltake-toughpower-gx1-80-gold-700w-sli-crossfire-ready?path=57",
       "imageUrl": "https://elbadrgroupeg.store/image/cache/catalog/71kZNVT01HL._AC_SL1436_-250x250w.jpg.webp",
       "specs": {
         "template": "opencart",
@@ -7526,7 +7434,7 @@
       "priceIsPlaceholder": false,
       "originalPriceEgp": null,
       "stockStatus": "out_of_stock",
-      "productUrl": "https://elbadrgroupeg.store/xigmatek-hydra-m-750-full-modular-750w-apfc-dc-to-dc-ac-230v-80-plus-bronze-eu-power-cord-color-box?path=57",
+      "productUrl": "https://elbadrgroupeg.store/xigmatek-hydra-m-750-full-modular-750w-apfc-dc-to-dc-ac-230v-80?path=57",
       "imageUrl": "https://elbadrgroupeg.store/image/cache/catalog/XIGMATEK/LRZpZEfilcsHJJWlqwXIXa0jEfZbWLCjNQu6Mk1Bhc69zD-250x250.jpg.webp",
       "specs": {
         "template": "opencart",
@@ -7558,7 +7466,7 @@
       "priceIsPlaceholder": false,
       "originalPriceEgp": null,
       "stockStatus": "out_of_stock",
-      "productUrl": "https://elbadrgroupeg.store/xigmatek-master-x-pro-with-4-argb-fans-hydra-750w-atx,-u3x1-u2x2,-meshed-grill-fp-left-tg?path=25",
+      "productUrl": "https://elbadrgroupeg.store/xigmatek-master-x-pro-with-4-argb-fans-hydra-750w-atx-u3x1-u2x2?path=25",
       "imageUrl": "https://elbadrgroupeg.store/image/cache/catalog/XIGMATEK/F78nbijjpclrCL2ugcwzbQBrK9-250x250.png.webp",
       "specs": {
         "template": "opencart",
@@ -7574,7 +7482,7 @@
       "priceIsPlaceholder": false,
       "originalPriceEgp": 5500,
       "stockStatus": "out_of_stock",
-      "productUrl": "https://elbadrgroupeg.store/xigmatek-master-x-pro-with-4-argb-fans-x-power-700w-atx,-u3x1-u2x2,-meshed-grill-fp-left-tg?path=25",
+      "productUrl": "https://elbadrgroupeg.store/xigmatek-master-x-pro-with-4-argb-fans-x-power-700w-atx-u3x1?path=25",
       "imageUrl": "https://elbadrgroupeg.store/image/cache/catalog/XIGMATEK/F78nbijjpclrCL2ugcwzbQBrK9-250x250.png.webp",
       "specs": {
         "template": "opencart",
@@ -7606,7 +7514,7 @@
       "priceIsPlaceholder": false,
       "originalPriceEgp": null,
       "stockStatus": "out_of_stock",
-      "productUrl": "https://elbadrgroupeg.store/xigmatek-minotaur-750w-full-range-llc-dc-to-dc-80plus-gold-full-modular-color-box?path=57",
+      "productUrl": "https://elbadrgroupeg.store/xigmatek-minotaur-750w-full-range-llc-dc-to-dc-80plus-gold-full?path=57",
       "imageUrl": "https://elbadrgroupeg.store/image/cache/catalog/XIGMATEK/UBrGbTVCbU9hgTBQ6vIf7qBPxA7jxIwxfWjx90A5BbCKOW-250x250.jpg.webp",
       "specs": {
         "template": "opencart",
@@ -7622,7 +7530,7 @@
       "priceIsPlaceholder": false,
       "originalPriceEgp": null,
       "stockStatus": "out_of_stock",
-      "productUrl": "https://elbadrgroupeg.store/xigmatek-minotaur-850w-full-range-llc-dc-to-dc-80plus-gold-full-modular-color-box?path=57",
+      "productUrl": "https://elbadrgroupeg.store/xigmatek-minotaur-850w-full-range-llc-dc-to-dc-80plus-gold-full?path=57",
       "imageUrl": "https://elbadrgroupeg.store/image/cache/catalog/XIGMATEK/nC6uXWUzsUiQt97HQ37nOdqRTgqlAoAxOZhvHnWPZ8iO0-250x250.jpg.webp",
       "specs": {
         "template": "opencart",
@@ -7717,7 +7625,7 @@
       "priceEgp": 9350,
       "priceIsPlaceholder": false,
       "originalPriceEgp": null,
-      "stockStatus": "in_stock",
+      "stockStatus": "out_of_stock",
       "productUrl": "https://elbadrgroupeg.store/core-reactor-ii-1200w-atx-3-0?path=57",
       "imageUrl": "https://elbadrgroupeg.store/image/cache/catalog/XPG/UMxGrv40WNzdkzZIe0irNrrdOK-250x250.png.webp",
       "specs": {
@@ -7846,7 +7754,7 @@
       "priceIsPlaceholder": false,
       "originalPriceEgp": 10500,
       "stockStatus": "out_of_stock",
-      "productUrl": "https://elbadrgroupeg.store/xpg-cybercore-atx-modular-power-supply-1000-watt-80-plus-platinum-certified-26-total-connectors-intex-atx-12v-v2-52-nidec-fan-w-low-noise-fan-curve-psu?path=57",
+      "productUrl": "https://elbadrgroupeg.store/xpg-cybercore-atx-modular-power-supply-1000-watt-80-plus?path=57",
       "imageUrl": "https://elbadrgroupeg.store/image/cache/catalog/XPG/k1Ez3Cv49EXUhnM3n3XX4y7yDCYMGvbJmkGpmGNO0syP1XQy1shvGJiq1dOpX-250x250.jpg.webp",
       "specs": {
         "template": "opencart",
@@ -7862,7 +7770,7 @@
       "priceIsPlaceholder": false,
       "originalPriceEgp": null,
       "stockStatus": "out_of_stock",
-      "productUrl": "https://elbadrgroupeg.store/xpg-cybercore-atx-modular-power-supply-1300-watt-80-plus-platinum-certified-26-total-connectors-intex-atx-12v-v2-52-nidec-fan-w-low-noise-fan-curve-psu-1?path=57",
+      "productUrl": "https://elbadrgroupeg.store/xpg-cybercore-atx-modular-power-supply-1300-watt-80-plus?path=57",
       "imageUrl": "https://elbadrgroupeg.store/image/cache/catalog/XPG/lDQjqrBX1vkLXiuhFBfoTmV4K2cblEK9qdKSNnYPER4TLQJ8agQYsXw9eU0pf-250x250.png.webp",
       "specs": {
         "template": "opencart",
@@ -7878,7 +7786,7 @@
       "priceIsPlaceholder": false,
       "originalPriceEgp": null,
       "stockStatus": "out_of_stock",
-      "productUrl": "https://elbadrgroupeg.store/xpg-cybercore-ii-1300w-atx-3.0?path=57",
+      "productUrl": "https://elbadrgroupeg.store/xpg-cybercore-ii-1300w-atx-3-0?path=57",
       "imageUrl": "https://elbadrgroupeg.store/image/cache/catalog/XPG/QrvdOm8QdUbBOlyHF5ukCxjnjJ-250x250.png.webp",
       "specs": {
         "template": "opencart",

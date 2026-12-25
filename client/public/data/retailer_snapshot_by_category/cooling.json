@@ -1,5 +1,5 @@
 {
-  "capturedAt": "2026-12-23T09:30:37.166Z",
+  "capturedAt": "2026-12-25T09:50:55.738Z",
   "products": [
     {
       "retailerId": "alfrensia",
@@ -531,7 +531,7 @@
       "externalId": "apnx-lc1-d-360-320w-tdp-ips-lcd-argb-black-aio-liquid-cpu-cooler",
       "name": "Apnx LC1 D 360 320W TDP IPS LCD ARGB Black AIO Liquid CPU Cooler",
       "category": "cooling",
-      "priceEgp": 6368,
+      "priceEgp": 5999,
       "originalPriceEgp": null,
       "stockStatus": "unknown",
       "productUrl": "https://alfrensia.com/en/product/apnx-lc1-d-360-320w-tdp-ips-lcd-argb-black-aio-liquid-cpu-cooler/",
@@ -2751,8 +2751,8 @@
       "externalId": "corsair-icue-h100i-rgb-elite-cabellix-xt-aio-liquid-cpu-cooler",
       "name": "Corsair Icue H100I RGB Elite Cabellix XT AIO Liquid Cpu Cooler",
       "category": "cooling",
-      "priceEgp": 9548,
-      "originalPriceEgp": null,
+      "priceEgp": 7999,
+      "originalPriceEgp": 9548,
       "stockStatus": "unknown",
       "productUrl": "https://alfrensia.com/en/product/corsair-icue-h100i-rgb-elite-cabellix-xt-aio-liquid-cpu-cooler/",
       "imageUrl": "https://alfrensia.com/wp-content/uploads/2024/01/1-69.jpg",
@@ -2767,7 +2767,7 @@
       "name": "Corsair Icue H100I RGB Elite Cabellix XT White AIO Liquid Cpu Cooler",
       "category": "cooling",
       "priceEgp": 8799,
-      "originalPriceEgp": null,
+      "originalPriceEgp": 9548,
       "stockStatus": "unknown",
       "productUrl": "https://alfrensia.com/en/product/corsair-icue-h100i-rgb-elite-cabellix-xt-white-aio-liquid-cpu-cooler/",
       "imageUrl": "https://alfrensia.com/wp-content/uploads/2024/01/1-70.jpg",
@@ -5511,7 +5511,7 @@
       "externalId": "lian-li-hydroshift-ii-lcd-c-360tl-360mm-black-with-uni-fan-tl-wireles-aio-liquid-cpu-cooler",
       "name": "Lian Li HydroShift II LCD-C 360TL 360MM Black with UNI FAN TL Wireles AIO Liquid Cpu Cooler",
       "category": "cooling",
-      "priceEgp": 10199,
+      "priceEgp": 10200,
       "originalPriceEgp": null,
       "stockStatus": "unknown",
       "productUrl": "https://alfrensia.com/en/product/lian-li-hydroshift-ii-lcd-c-360tl-360mm-black-with-uni-fan-tl-wireles-aio-liquid-cpu-cooler/",
@@ -5691,8 +5691,8 @@
       "externalId": "lian-li-hydroshift-ii-oled-curved-360mm-white-with-uni-fan-tl-flex-aio-liquid-cpu-cooler",
       "name": "Lian Li HydroShift II Oled Curved 360MM White with UNI FAN TL Flex AIO Liquid Cpu Cooler",
       "category": "cooling",
-      "priceEgp": 16999,
-      "originalPriceEgp": 18717,
+      "priceEgp": 18000,
+      "originalPriceEgp": null,
       "stockStatus": "unknown",
       "productUrl": "https://alfrensia.com/en/product/lian-li-hydroshift-ii-oled-curved-360mm-white-with-uni-fan-tl-flex-aio-liquid-cpu-cooler/",
       "imageUrl": "https://alfrensia.com/wp-content/uploads/2026/08/Lian-Li-HydroShift-II-Oled-Curved-360MM-White-with-UNI-FAN-TL-Flex-AIO-Liquid-Cpu-Cooler.webp",
@@ -10311,8 +10311,8 @@
       "externalId": "xpg-levante-ii-360mm-aio-liquid-cpu-cooler",
       "name": "Xpg Levante II 360mm AIO Liquid Cpu Cooler",
       "category": "cooling",
-      "priceEgp": 4800,
-      "originalPriceEgp": null,
+      "priceEgp": 3899,
+      "originalPriceEgp": 4750,
       "stockStatus": "unknown",
       "productUrl": "https://alfrensia.com/en/product/xpg-levante-ii-360mm-aio-liquid-cpu-cooler/",
       "imageUrl": "https://alfrensia.com/wp-content/uploads/2025/05/Xpg-Levante-II-360mm-AIO-Liquid-Cpu-Cooler.webp",
@@ -10372,7 +10372,7 @@
       "name": "Xpg Maestro Plus 42SA Air CPU Cooler",
       "category": "cooling",
       "priceEgp": 1450,
-      "originalPriceEgp": null,
+      "originalPriceEgp": 1750,
       "stockStatus": "unknown",
       "productUrl": "https://alfrensia.com/en/product/xpg-maestro-plus-42sa-air-cpu-cooler/",
       "imageUrl": "https://alfrensia.com/wp-content/uploads/2025/08/Xpg-Maestro-Plus-42SA-Air-CPU-Cooler-1.webp",
@@ -10387,7 +10387,7 @@
       "name": "Xpg Maestro Plus 62DA Dual Tower Digital Air CPU Cooler",
       "category": "cooling",
       "priceEgp": 2299,
-      "originalPriceEgp": null,
+      "originalPriceEgp": 2650,
       "stockStatus": "unknown",
       "productUrl": "https://alfrensia.com/en/product/xpg-maestro-plus-62da-dual-tower-digital-air-cpu-cooler/",
       "imageUrl": "https://alfrensia.com/wp-content/uploads/2026/01/Xpg-Maestro-Plus-62DA-Dual-Tower-Digital-Air-CPU-Cooler.webp",
@@ -10485,7 +10485,7 @@
       "priceIsPlaceholder": false,
       "originalPriceEgp": null,
       "stockStatus": "out_of_stock",
-      "productUrl": "https://elbadrgroupeg.store/antec-1300w-neoeco-ne1300g-m-atx3.0?path=57",
+      "productUrl": "https://elbadrgroupeg.store/antec-1300w-neoeco-ne1300g-m-atx3-0?path=57",
       "imageUrl": "https://elbadrgroupeg.store/image/cache/catalog/Antec/uaDX3HxObYMwYNsvoptXumLNXpagxdx46dkG39StuvGcVoUOALipSGqq4N9XL-250x250.jpg.webp",
       "specs": {
         "template": "opencart",
@@ -10501,7 +10501,7 @@
       "priceIsPlaceholder": false,
       "originalPriceEgp": null,
       "stockStatus": "out_of_stock",
-      "productUrl": "https://elbadrgroupeg.store/antec-850w-neoeco-ne850g-m-atx3.0?path=57",
+      "productUrl": "https://elbadrgroupeg.store/antec-850w-neoeco-ne850g-m-atx3-0?path=57",
       "imageUrl": "https://elbadrgroupeg.store/image/cache/catalog/Antec/cZ4Wrvrcz8Vipcn8Odva9Gdxohs-250x250.png.webp",
       "specs": {
         "template": "opencart",
@@ -10675,7 +10675,7 @@
       "category": "cooling",
       "priceEgp": 3299,
       "priceIsPlaceholder": false,
-      "originalPriceEgp": 10400,
+      "originalPriceEgp": 8500,
       "stockStatus": "out_of_stock",
       "productUrl": "https://elbadrgroupeg.store/antec-skeleton-360-argb-all-in-one-liquid-cooler?path=62",
       "imageUrl": "https://elbadrgroupeg.store/image/cache/catalog/Antec/TQ6I826nbLqzoBsGuWgcvC3Z3YV4xWdFB5JpgPCKDFZilOjB78R5Js3DnnDx-250x250.jpg.webp",
@@ -10853,7 +10853,7 @@
       "priceIsPlaceholder": false,
       "originalPriceEgp": null,
       "stockStatus": "out_of_stock",
-      "productUrl": "https://elbadrgroupeg.store/aorus-rgb-aio-liquid-cooler-240-240mm-radiator-dual-120mm-windforce-pwm-fans-customizable-full-color-lcd-display-advanced-rgb-lighting-and-control-intel-115x-2066-amd-am4-tr4?path=62",
+      "productUrl": "https://elbadrgroupeg.store/aorus-rgb-aio-liquid-cooler-240-240mm-radiator-dual-120mm?path=62",
       "imageUrl": "https://elbadrgroupeg.store/image/cache/catalog/61C3zOMoXSL._SL1500_-250x250w.jpg.webp",
       "specs": {
         "template": "opencart",
@@ -10869,7 +10869,7 @@
       "priceIsPlaceholder": false,
       "originalPriceEgp": null,
       "stockStatus": "out_of_stock",
-      "productUrl": "https://elbadrgroupeg.store/aorus-rgb-aio-liquid-cooler-360-360mm-radiator-triple-120mm-windforce-pwm-fans-customizable-full-color-lcd-display-advanced-rgb-lighting-and-control-intel-115x-2066-amd-am4-tr4?path=62",
+      "productUrl": "https://elbadrgroupeg.store/aorus-rgb-aio-liquid-cooler-360-360mm-radiator-triple-120mm?path=62",
       "imageUrl": "https://elbadrgroupeg.store/image/cache/catalog/614KVsZl-PL._SL1500_-250x250w.jpg.webp",
       "specs": {
         "template": "opencart",
@@ -10885,7 +10885,7 @@
       "priceIsPlaceholder": false,
       "originalPriceEgp": null,
       "stockStatus": "out_of_stock",
-      "productUrl": "https://elbadrgroupeg.store/aorus-rgb-liquid-cooler-280-280mm-radiator-dual-140mm-windforce-pwm-fans-customizable-full-color-lcd-display-advanced-rgb-lighting-and-control-intel-115x-2066-amd-am4-tr4?path=62",
+      "productUrl": "https://elbadrgroupeg.store/aorus-rgb-liquid-cooler-280-280mm-radiator-dual-140mm-windforce?path=62",
       "imageUrl": "https://elbadrgroupeg.store/image/cache/catalog/35-128-026-V02-250x250w.jpg.webp",
       "specs": {
         "template": "opencart",
@@ -10917,7 +10917,7 @@
       "priceIsPlaceholder": false,
       "originalPriceEgp": null,
       "stockStatus": "out_of_stock",
-      "productUrl": "https://elbadrgroupeg.store/aorus-waterforce-x-240-all-in-one-liquid-cooler-with-circular-lcd-display-rgb-fusion-2-0-120mm-argb-fans?path=62",
+      "productUrl": "https://elbadrgroupeg.store/aorus-waterforce-x-240-all-in-one-liquid-cooler-with-circular?path=62",
       "imageUrl": "https://elbadrgroupeg.store/image/cache/catalog/products_2021/HXozt7dasvcZagzHyuqUDZpBHhrEbGowP8-250x250w.png.webp",
       "specs": {
         "template": "opencart",
@@ -10933,7 +10933,7 @@
       "priceIsPlaceholder": false,
       "originalPriceEgp": null,
       "stockStatus": "out_of_stock",
-      "productUrl": "https://elbadrgroupeg.store/aorus-waterforce-x-280-all-in-one-liquid-cooler-with-circular-lcd-display-rgb-fusion-2-0-140mm-argb-fans?path=62",
+      "productUrl": "https://elbadrgroupeg.store/aorus-waterforce-x-280-all-in-one-liquid-cooler-with-circular?path=62",
       "imageUrl": "https://elbadrgroupeg.store/image/cache/catalog/Gigabyte/vWDOZXKAQAfYt3SZqO9aOT8DZzcrfiZ1kA-250x250w.png.webp",
       "specs": {
         "template": "opencart",
@@ -10949,7 +10949,7 @@
       "priceIsPlaceholder": false,
       "originalPriceEgp": null,
       "stockStatus": "out_of_stock",
-      "productUrl": "https://elbadrgroupeg.store/aorus-waterforce-x-360-all-in-one-liquid-cooler-with-circular-lcd-display-rgb-fusion-2-0-120mm-argb-fans?path=62",
+      "productUrl": "https://elbadrgroupeg.store/aorus-waterforce-x-360-all-in-one-liquid-cooler-with-circular?path=62",
       "imageUrl": "https://elbadrgroupeg.store/image/cache/catalog/Gigabyte/81kJCnOO3vrorzsYK3Od4u94o5rCJENWly-250x250w.png.webp",
       "specs": {
         "template": "opencart",
@@ -10997,7 +10997,7 @@
       "priceIsPlaceholder": false,
       "originalPriceEgp": null,
       "stockStatus": "out_of_stock",
-      "productUrl": "https://elbadrgroupeg.store/arctic-freezer-36-co-tower-cpu-cooler-dual-120mm-fans-intel-amd-compatible?path=62",
+      "productUrl": "https://elbadrgroupeg.store/arctic-freezer-36-co-tower-cpu-cooler-dual-120mm-fans-intel-amd?path=62",
       "imageUrl": "https://elbadrgroupeg.store/image/cache/catalog/ARCTIC/nbRjFvHp5ZqPA8WU21QwaO8iev-250x250.png.webp",
       "specs": {
         "template": "opencart",
@@ -11013,7 +11013,7 @@
       "priceIsPlaceholder": false,
       "originalPriceEgp": null,
       "stockStatus": "out_of_stock",
-      "productUrl": "https://elbadrgroupeg.store/arctic-freezer-8i-compact-intel-cpu-cooler-100mm-pwm-fan-mx4-thermal-paste-1?path=62",
+      "productUrl": "https://elbadrgroupeg.store/arctic-freezer-8i-compact-intel-cpu-cooler-100mm-pwm-fan-mx4-1?path=62",
       "imageUrl": "https://elbadrgroupeg.store/image/cache/catalog/ARCTIC/GHGIQops9p5L0jpQSpsw9loaaR-250x250.png.webp",
       "specs": {
         "template": "opencart",
@@ -11029,7 +11029,7 @@
       "priceIsPlaceholder": false,
       "originalPriceEgp": null,
       "stockStatus": "out_of_stock",
-      "productUrl": "https://elbadrgroupeg.store/arctic-liquid-freezer-iii-pro-240-a-rgb-white-aio-cpu-cooler-240mm-radiator-intel-amd?path=62",
+      "productUrl": "https://elbadrgroupeg.store/arctic-liquid-freezer-iii-pro-240-a-rgb-white-aio-cpu-cooler?path=62",
       "imageUrl": "https://elbadrgroupeg.store/image/cache/catalog/ARCTIC/nBweWteVHSBGF4W0jGy8TtUM0W-250x250.png.webp",
       "specs": {
         "template": "opencart",
@@ -11045,7 +11045,7 @@
       "priceIsPlaceholder": false,
       "originalPriceEgp": null,
       "stockStatus": "out_of_stock",
-      "productUrl": "https://elbadrgroupeg.store/arctic-liquid-freezer-iii-pro-240-a-rgb-aio-cpu-cooler-240mm-radiator-intel-amd?path=62",
+      "productUrl": "https://elbadrgroupeg.store/arctic-liquid-freezer-iii-pro-240-a-rgb-aio-cpu-cooler-240mm?path=62",
       "imageUrl": "https://elbadrgroupeg.store/image/cache/catalog/ARCTIC/GyTG8MgtZg28O8s39xLWAiyGc9-250x250.png.webp",
       "specs": {
         "template": "opencart",
@@ -11061,7 +11061,7 @@
       "priceIsPlaceholder": false,
       "originalPriceEgp": null,
       "stockStatus": "out_of_stock",
-      "productUrl": "https://elbadrgroupeg.store/arctic-liquid-freezer-iii-pro-240-aio-cpu-cooler-240mm-radiator-intel-amd?path=62",
+      "productUrl": "https://elbadrgroupeg.store/arctic-liquid-freezer-iii-pro-240-aio-cpu-cooler-240mm-radiator?path=62",
       "imageUrl": "https://elbadrgroupeg.store/image/cache/catalog/ARCTIC/tXJ0sAJtXBUIv7BxzwBCVhQfKM-250x250.png.webp",
       "specs": {
         "template": "opencart",
@@ -11077,7 +11077,7 @@
       "priceIsPlaceholder": false,
       "originalPriceEgp": null,
       "stockStatus": "out_of_stock",
-      "productUrl": "https://elbadrgroupeg.store/arctic-liquid-freezer-iii-pro-280-a-rgb-aio-cpu-cooler-280mm-radiator-intel-amd?path=62",
+      "productUrl": "https://elbadrgroupeg.store/arctic-liquid-freezer-iii-pro-280-a-rgb-aio-cpu-cooler-280mm?path=62",
       "imageUrl": "https://elbadrgroupeg.store/image/cache/catalog/ARCTIC/V3bdBHtbZKMoEkVsvfHDubjHfy-250x250.png.webp",
       "specs": {
         "template": "opencart",
@@ -11093,7 +11093,7 @@
       "priceIsPlaceholder": false,
       "originalPriceEgp": null,
       "stockStatus": "out_of_stock",
-      "productUrl": "https://elbadrgroupeg.store/arctic-liquid-freezer-iii-pro-360-a-rgb-white-aio-cpu-cooler-360mm-radiator-intel-amd?path=62",
+      "productUrl": "https://elbadrgroupeg.store/arctic-liquid-freezer-iii-pro-360-a-rgb-white-aio-cpu-cooler?path=62",
       "imageUrl": "https://elbadrgroupeg.store/image/cache/catalog/ARCTIC/ghSUMr4opj3TxgR2z0aNXjhuaT-250x250.png.webp",
       "specs": {
         "template": "opencart",
@@ -11109,7 +11109,7 @@
       "priceIsPlaceholder": false,
       "originalPriceEgp": null,
       "stockStatus": "out_of_stock",
-      "productUrl": "https://elbadrgroupeg.store/arctic-liquid-freezer-iii-pro-280-a-rgb-aio-cpu-cooler-280mm-radiator-intel-amd-1?path=62",
+      "productUrl": "https://elbadrgroupeg.store/arctic-liquid-freezer-iii-pro-280-a-rgb-aio-cpu-cooler-280mm-1?path=62",
       "imageUrl": "https://elbadrgroupeg.store/image/cache/catalog/ARCTIC/91lbDNGtZGhS2Hwx0E51BXAKUG-250x250.png.webp",
       "specs": {
         "template": "opencart",
@@ -11125,7 +11125,7 @@
       "priceIsPlaceholder": false,
       "originalPriceEgp": null,
       "stockStatus": "out_of_stock",
-      "productUrl": "https://elbadrgroupeg.store/arctic-liquid-freezer-iii-pro-360-aio-cpu-cooler-360mm-radiator-intel-amd?path=62",
+      "productUrl": "https://elbadrgroupeg.store/arctic-liquid-freezer-iii-pro-360-aio-cpu-cooler-360mm-radiator?path=62",
       "imageUrl": "https://elbadrgroupeg.store/image/cache/catalog/ARCTIC/J3PpM6Kx5tShkiyIX3PSX1FA8u-250x250.png.webp",
       "specs": {
         "template": "opencart",
@@ -11141,7 +11141,7 @@
       "priceIsPlaceholder": false,
       "originalPriceEgp": null,
       "stockStatus": "out_of_stock",
-      "productUrl": "https://elbadrgroupeg.store/arctic-liquid-freezer-iii-pro-420-a-rgb-white-aio-cpu-cooler-420mm-radiator-intel-amd?path=62",
+      "productUrl": "https://elbadrgroupeg.store/arctic-liquid-freezer-iii-pro-420-a-rgb-white-aio-cpu-cooler?path=62",
       "imageUrl": "https://elbadrgroupeg.store/image/cache/catalog/ARCTIC/WAmC5e45Di3lSs1aBSHvP0LQHs-250x250.png.webp",
       "specs": {
         "template": "opencart",
@@ -11157,7 +11157,7 @@
       "priceIsPlaceholder": false,
       "originalPriceEgp": null,
       "stockStatus": "out_of_stock",
-      "productUrl": "https://elbadrgroupeg.store/arctic-liquid-freezer-iii-pro-420-a-rgb-aio-cpu-cooler-420mm-radiator-intel-amd?path=62",
+      "productUrl": "https://elbadrgroupeg.store/arctic-liquid-freezer-iii-pro-420-a-rgb-aio-cpu-cooler-420mm?path=62",
       "imageUrl": "https://elbadrgroupeg.store/image/cache/catalog/ARCTIC/hOBK0Haj46vKZRNlbCS4l9Ss3W-250x250.png.webp",
       "specs": {
         "template": "opencart",
@@ -11173,7 +11173,7 @@
       "priceIsPlaceholder": false,
       "originalPriceEgp": null,
       "stockStatus": "out_of_stock",
-      "productUrl": "https://elbadrgroupeg.store/arctic-liquid-freezer-iii-pro-420-aio-cpu-cooler-420mm-radiator-intel-amd?path=62",
+      "productUrl": "https://elbadrgroupeg.store/arctic-liquid-freezer-iii-pro-420-aio-cpu-cooler-420mm-radiator?path=62",
       "imageUrl": "https://elbadrgroupeg.store/image/cache/catalog/ARCTIC/LvcmS9EhjlVDbvO1JYO0R2JP4S-250x250.png.webp",
       "specs": {
         "template": "opencart",
@@ -11285,7 +11285,7 @@
       "priceIsPlaceholder": false,
       "originalPriceEgp": null,
       "stockStatus": "out_of_stock",
-      "productUrl": "https://elbadrgroupeg.store/asus-rog-ryujin-360-rgb-aio-liquid-cpu-cooler-360mm-radiator-three-120mm-4-pin-noctua-ippc-pwm-fans-with-livedash-oled-panel-and-fanxpert-controls?path=62",
+      "productUrl": "https://elbadrgroupeg.store/asus-rog-ryujin-360-rgb-aio-liquid-cpu-cooler-360mm-radiator?path=62",
       "imageUrl": "https://elbadrgroupeg.store/image/cache/catalog/35-101-038-V01-250x250w.jpg.webp",
       "specs": {
         "template": "opencart",
@@ -11333,7 +11333,7 @@
       "priceIsPlaceholder": false,
       "originalPriceEgp": null,
       "stockStatus": "out_of_stock",
-      "productUrl": "https://elbadrgroupeg.store/asus-rog-ryujin-iii-360-argb-liquid-cpu-cooler-asetek-8th-gen-pump,-3x-magnetic-120mm-argb-fans-(daisy-chain-design),-3.5-lcd-display?path=62",
+      "productUrl": "https://elbadrgroupeg.store/asus-rog-ryujin-iii-360-argb-liquid-cpu-cooler-asetek-8th-gen?path=62",
       "imageUrl": "https://elbadrgroupeg.store/image/cache/catalog/Asus/XCL78TTnMkc94vMmp2t3cmj86k-250x250.png.webp",
       "specs": {
         "template": "opencart",
@@ -11445,7 +11445,7 @@
       "priceIsPlaceholder": false,
       "originalPriceEgp": null,
       "stockStatus": "out_of_stock",
-      "productUrl": "https://elbadrgroupeg.store/asus-rog-strix-lc-ii-360-all-in-one-aio-liquid-cpu-cooler-360mm-radiator-intel-lga1700-115x-2066-and-amd-am4-tr4-support-triple-120mm-4-pin-pwm-fans?path=62",
+      "productUrl": "https://elbadrgroupeg.store/asus-rog-strix-lc-ii-360-all-in-one-aio-liquid-cpu-cooler-360mm?path=62",
       "imageUrl": "https://elbadrgroupeg.store/image/cache/catalog/Asus/E54NjF7pnSa0NQd3OEvXGPl2tD3eGFom-250x250.png.webp",
       "specs": {
         "template": "opencart",
@@ -11621,7 +11621,7 @@
       "priceIsPlaceholder": false,
       "originalPriceEgp": null,
       "stockStatus": "out_of_stock",
-      "productUrl": "https://elbadrgroupeg.store/asus-tuf-gaming-lc-iii-360-argb-white-edition-aio-cpu-cooler-360mm-radiator?path=62",
+      "productUrl": "https://elbadrgroupeg.store/asus-tuf-gaming-lc-iii-360-argb-white-edition-aio-cpu-cooler?path=62",
       "imageUrl": "https://elbadrgroupeg.store/image/cache/catalog/Asus/x637cay1TkFyte18KnTYh1rZ3g-250x250.png.webp",
       "specs": {
         "template": "opencart",
@@ -11717,7 +11717,7 @@
       "priceIsPlaceholder": false,
       "originalPriceEgp": null,
       "stockStatus": "out_of_stock",
-      "productUrl": "https://elbadrgroupeg.store/cooler-master-cmp-520-4x-120mm-argb-fans-mesh-geode-front-panel-versatile-cooling-options-full-black-coating-psu-cover-breathable-power-supply-shroud-1-1?path=25",
+      "productUrl": "https://elbadrgroupeg.store/cooler-master-cmp-520-4x-120mm-argb-fans-mesh-geode-front-4819?path=25",
       "imageUrl": "https://elbadrgroupeg.store/image/cache/catalog/coolermaster/fan0VjZU5cEqwspj335lPTkxCDA6pUZzMAArkZ2jjWknFJsZ2AxVJFk4Hg-250x250.jpg.webp",
       "specs": {
         "template": "opencart",
@@ -11733,7 +11733,7 @@
       "priceIsPlaceholder": false,
       "originalPriceEgp": null,
       "stockStatus": "out_of_stock",
-      "productUrl": "https://elbadrgroupeg.store/cooler-master-cmp-520-4x-120mm-argb-fans-mesh-geode-front-panel-versatile-cooling-options-full-black-coating-psu-cover-breathable-power-supply-shroud?path=25",
+      "productUrl": "https://elbadrgroupeg.store/cooler-master-cmp-520-4x-120mm-argb-fans-mesh-geode-front-panel?path=25",
       "imageUrl": "https://elbadrgroupeg.store/image/cache/catalog/coolermaster/fan0VjZU5cEqwspj335lPTkxCDA6pUZzMAArkZ2jjWknFJsZ2AxVJFk4Hg-250x250.jpg.webp",
       "specs": {
         "template": "opencart",
@@ -11765,7 +11765,7 @@
       "priceIsPlaceholder": false,
       "originalPriceEgp": null,
       "stockStatus": "out_of_stock",
-      "productUrl": "https://elbadrgroupeg.store/cooler-master-elite-600w-v3-active-power-factor-correction-higher-temperature-resistance-peak-power-tolerance-80-average-efficiency-fits-all-environments?path=57",
+      "productUrl": "https://elbadrgroupeg.store/cooler-master-elite-600w-v3-active-power-factor-correction?path=57",
       "imageUrl": "https://elbadrgroupeg.store/image/cache/catalog/coolermaster/c2aK3gQf5tuSS7cIfrdvyleu5lAr0qqxbaYi36jMnGZ0rpEFtRplQ7QEtII-250x250.png.webp",
       "specs": {
         "template": "opencart",
@@ -12133,7 +12133,7 @@
       "priceIsPlaceholder": false,
       "originalPriceEgp": null,
       "stockStatus": "out_of_stock",
-      "productUrl": "https://elbadrgroupeg.store/cooler-master-hyper-t20-cpu-cooler-rr-t20-20fk-r1-lga1200-lga1151-lga1150-lga1155-lga1156-lga775-am4-am3-am3-am2-fm2-fm2-fm1?path=62",
+      "productUrl": "https://elbadrgroupeg.store/cooler-master-hyper-t20-cpu-cooler-rr-t20-20fk-r1-lga1200?path=62",
       "imageUrl": "https://elbadrgroupeg.store/image/cache/catalog/513tayCDLxL._AC_-250x250h.jpg.webp",
       "specs": {
         "template": "opencart",
@@ -12174,6 +12174,22 @@
     },
     {
       "retailerId": "elbadr",
+      "externalId": "3570",
+      "name": "Cooler Master Master Watt 750 Watt Semi-Fanless Silencio Fan, Semi-Modular 80 PLUS Bronze Power Supply",
+      "category": "cooling",
+      "priceEgp": 1750,
+      "priceIsPlaceholder": false,
+      "originalPriceEgp": null,
+      "stockStatus": "out_of_stock",
+      "productUrl": "https://elbadrgroupeg.store/cooler-master-master-watt-750-watt-semi-fanless-silencio-fan?path=57",
+      "imageUrl": "https://elbadrgroupeg.store/image/cache/catalog/coolermaster/SWIxBxQQhOx0FpjwwPVWwLIJBYleBhhoC1UQmAs-250x250w.jpg.webp",
+      "specs": {
+        "template": "opencart",
+        "pageCategory": "psu"
+      }
+    },
+    {
+      "retailerId": "elbadr",
       "externalId": "1811",
       "name": "Cooler Master MasterAir MA610P RGB CPU Air Cooler, 6 CDC Heatpipes, MasterFan 120mm RGB, Intel/AMD AM4 support",
       "category": "cooling",
@@ -12181,7 +12197,7 @@
       "priceIsPlaceholder": false,
       "originalPriceEgp": null,
       "stockStatus": "out_of_stock",
-      "productUrl": "https://elbadrgroupeg.store/cooler-master-masterair-ma610p-rgb-cpu-air-cooler-6-cdc-heatpipes-masterfan-120mm-rgb-intel-amd-am4-support?path=62",
+      "productUrl": "https://elbadrgroupeg.store/cooler-master-masterair-ma610p-rgb-cpu-air-cooler-6-cdc?path=62",
       "imageUrl": "https://elbadrgroupeg.store/image/cache/catalog/35-103-254-V11-250x250w.jpg.webp",
       "specs": {
         "template": "opencart",
@@ -12197,7 +12213,7 @@
       "priceIsPlaceholder": false,
       "originalPriceEgp": null,
       "stockStatus": "out_of_stock",
-      "productUrl": "https://elbadrgroupeg.store/cooler-master-masterair-ma610p-rgb-cpu-tower-cooler-with-rgb-controller?path=62",
+      "productUrl": "https://elbadrgroupeg.store/cooler-master-masterair-ma610p-rgb-cpu-tower-cooler-with-rgb?path=62",
       "imageUrl": "https://elbadrgroupeg.store/image/cache/catalog/coolermaster/7e2bJSsNiPCUCXLojNYrE8Faet8PpF3RfNlEWO-250x250.jpg.webp",
       "specs": {
         "template": "opencart",
@@ -12213,7 +12229,7 @@
       "priceIsPlaceholder": false,
       "originalPriceEgp": null,
       "stockStatus": "out_of_stock",
-      "productUrl": "https://elbadrgroupeg.store/cooler-master-masterair-ma620m-dual-tower-argb-high-performance-cpu-air-cooler-6-cdc-2-0-heatpipes-sf120r-fan-hexagon-strip-addressable-rgb-lighting-for-amd-ryzen-intel-lga1200-1151?path=62",
+      "productUrl": "https://elbadrgroupeg.store/cooler-master-masterair-ma620m-dual-tower-argb-high-performance?path=62",
       "imageUrl": "https://elbadrgroupeg.store/image/cache/catalog/coolermaster/w9tluzL75BsMeyI9rHEQrcND54S5zT89eOveNuyw-250x250.jpg.webp",
       "specs": {
         "template": "opencart",
@@ -12261,7 +12277,7 @@
       "priceIsPlaceholder": false,
       "originalPriceEgp": null,
       "stockStatus": "out_of_stock",
-      "productUrl": "https://elbadrgroupeg.store/cooler-master-masterfan-mf200r-argb-200-mm-addressable-rgb-fan-5v-3-pin?path=62",
+      "productUrl": "https://elbadrgroupeg.store/cooler-master-masterfan-mf200r-argb-200-mm-addressable-rgb-fan?path=62",
       "imageUrl": "https://elbadrgroupeg.store/image/cache/catalog/coolermaster/FUv4MJAD9fWj0t63mTB1HV3SrSX4gOSaF4OIscH0lpx4fEdgVjDN-250x250.jpg.webp",
       "specs": {
         "template": "opencart",
@@ -12277,7 +12293,7 @@
       "priceIsPlaceholder": false,
       "originalPriceEgp": null,
       "stockStatus": "out_of_stock",
-      "productUrl": "https://elbadrgroupeg.store/cooler-master-mastergel-pro-v2-high-thermal-conductivity-compound-for-cpu-coolers-9-w-mk-%E2%80%93-ultra-efficient-cpu-gpu-heat-dissipation-with-zero-electrical-conductivity-applicator-included?path=62",
+      "productUrl": "https://elbadrgroupeg.store/cooler-master-mastergel-pro-v2-high-thermal-conductivity?path=62",
       "imageUrl": "https://elbadrgroupeg.store/image/cache/catalog/coolermaster/dORzWKV6HIgmVkjhHVTaFBf18aLDsBvMAR-250x250.png.webp",
       "specs": {
         "template": "opencart",
@@ -12565,7 +12581,7 @@
       "priceIsPlaceholder": false,
       "originalPriceEgp": null,
       "stockStatus": "out_of_stock",
-      "productUrl": "https://elbadrgroupeg.store/cooler-master-masterliquid-ml240l-argb-v2-white-edition-liquid-cooler?path=62",
+      "productUrl": "https://elbadrgroupeg.store/cooler-master-masterliquid-ml240l-argb-v2-white-edition-liquid?path=62",
       "imageUrl": "https://elbadrgroupeg.store/image/cache/catalog/coolermaster/FrI1Y6BJ9RlgIwdsuK9iJPQTROpJJUPDiqvfFarHq6c6wg5Lt8C2AbTLfXS4k-250x250.jpg.webp",
       "specs": {
         "template": "opencart",
@@ -12581,7 +12597,7 @@
       "priceIsPlaceholder": false,
       "originalPriceEgp": 29500,
       "stockStatus": "out_of_stock",
-      "productUrl": "https://elbadrgroupeg.store/cooler-master-masterliquid-ml360-sub-zero-evo-addressable-gen-2-rgb,-new-mobius-120-argb-fans?path=62",
+      "productUrl": "https://elbadrgroupeg.store/cooler-master-masterliquid-ml360-sub-zero-evo-addressable-gen-2?path=62",
       "imageUrl": "https://elbadrgroupeg.store/image/cache/catalog/coolermaster/Tath7E5bgxmRUTHblLgZXOr8c3-250x250.png.webp",
       "specs": {
         "template": "opencart",
@@ -12613,7 +12629,7 @@
       "priceIsPlaceholder": false,
       "originalPriceEgp": null,
       "stockStatus": "out_of_stock",
-      "productUrl": "https://elbadrgroupeg.store/cooler-master-masterliquid-ml360l-argb-white-edition-v2-liquid-water-cooler?path=62",
+      "productUrl": "https://elbadrgroupeg.store/cooler-master-masterliquid-ml360l-argb-white-edition-v2-liquid?path=62",
       "imageUrl": "https://elbadrgroupeg.store/image/cache/catalog/coolermaster/EThWeZ7zs2tcOKOAe4gmP9ZJu9MFrpIxVrzdkTqdzai8TsxZC6WBUpitFk78-250x250.png.webp",
       "specs": {
         "template": "opencart",
@@ -12629,7 +12645,7 @@
       "priceIsPlaceholder": false,
       "originalPriceEgp": null,
       "stockStatus": "out_of_stock",
-      "productUrl": "https://elbadrgroupeg.store/cooler-master-masterliquid-ml360p-silver-edition-argb-close-loop-aio-cpu-liquid-cooler-360-radiator-sf360r-fan-addressable-rgb-lighting-for-amd-ryzen-threadripper-intel-lga1200-1151?path=62",
+      "productUrl": "https://elbadrgroupeg.store/cooler-master-masterliquid-ml360p-silver-edition-argb-close?path=62",
       "imageUrl": "https://elbadrgroupeg.store/image/cache/catalog/coolermaster/8Jk7skj6283X7BxMU6MF5g8npun5qvhGgv7xtFK-250x250w.jpg.webp",
       "specs": {
         "template": "opencart",
@@ -12645,7 +12661,7 @@
       "priceIsPlaceholder": false,
       "originalPriceEgp": null,
       "stockStatus": "out_of_stock",
-      "productUrl": "https://elbadrgroupeg.store/cooler-master-masterliquid-ml360r-addressable-rgb-aio-cpu-liquid-cooler-36-independently-controlled-leds-robust-sleeved-fep-tubing-triple-120mm-argb-air-balance-mf?path=62",
+      "productUrl": "https://elbadrgroupeg.store/cooler-master-masterliquid-ml360r-addressable-rgb-aio-cpu?path=62",
       "imageUrl": "https://elbadrgroupeg.store/image/cache/catalog/35-103-275-V01-250x250w.jpg.webp",
       "specs": {
         "template": "opencart",
@@ -12686,6 +12702,22 @@
     },
     {
       "retailerId": "elbadr",
+      "externalId": "1810",
+      "name": "Cooler Master MasterWatt 750 Watt Semi-fanless Modular 80 PLUS Bronze Certified Power Supply",
+      "category": "cooling",
+      "priceEgp": 1650,
+      "priceIsPlaceholder": false,
+      "originalPriceEgp": null,
+      "stockStatus": "out_of_stock",
+      "productUrl": "https://elbadrgroupeg.store/cooler-master-masterwatt-750-watt-semi-fanless-modular-80-plus?path=57",
+      "imageUrl": "https://elbadrgroupeg.store/image/cache/catalog/17-171-114-V04-250x250w.jpg.webp",
+      "specs": {
+        "template": "opencart",
+        "pageCategory": "psu"
+      }
+    },
+    {
+      "retailerId": "elbadr",
       "externalId": "4509",
       "name": "Cooler Master MF120 S3, Triple Loop ARGB Lighting, Air Balance Fan Design",
       "category": "cooling",
@@ -12693,7 +12725,7 @@
       "priceIsPlaceholder": false,
       "originalPriceEgp": null,
       "stockStatus": "out_of_stock",
-      "productUrl": "https://elbadrgroupeg.store/cooler-master-mf120-s3-triple-loop-argb-lighting-air-balance-fan-design?path=62",
+      "productUrl": "https://elbadrgroupeg.store/cooler-master-mf120-s3-triple-loop-argb-lighting-air-balance?path=62",
       "imageUrl": "https://elbadrgroupeg.store/image/cache/catalog/coolermaster/NIqU2i5RQ1bWpG2TxpnAAKpK8VkdRmLjS6qZCd1aadJtdxf7qr5XGmWkXgo-250x250.png.webp",
       "specs": {
         "template": "opencart",
@@ -12725,7 +12757,7 @@
       "priceIsPlaceholder": false,
       "originalPriceEgp": null,
       "stockStatus": "out_of_stock",
-      "productUrl": "https://elbadrgroupeg.store/cooler-master-mwe-gold-1050-v2-atx-3.0?path=57",
+      "productUrl": "https://elbadrgroupeg.store/cooler-master-mwe-gold-1050-v2-atx-3-0?path=57",
       "imageUrl": "https://elbadrgroupeg.store/image/cache/catalog/coolermaster/5FFXYDMIjI2nKKJC1W7wadnk5D-250x250.png.webp",
       "specs": {
         "template": "opencart",
@@ -12741,7 +12773,7 @@
       "priceIsPlaceholder": false,
       "originalPriceEgp": 8000,
       "stockStatus": "in_stock",
-      "productUrl": "https://elbadrgroupeg.store/cooler-master-mwe-gold-1050w-v2-full-modular-80-gold-psu-rtx-ready-140mm-silent-fan-high-temperature-resilience-full-modular-cabling?path=57",
+      "productUrl": "https://elbadrgroupeg.store/cooler-master-mwe-gold-1050w-v2-full-modular-80-gold-psu-rtx?path=57",
       "imageUrl": "https://elbadrgroupeg.store/image/cache/catalog/coolermaster/s6HP34OxP2mxs6ZqEM0cHTqNVsxRpnD6vBisB0pCuqvdQzeNo9tunuZ2kOpTevIdZ7V9Mx-250x250.png.webp",
       "specs": {
         "template": "opencart",
@@ -12757,7 +12789,7 @@
       "priceIsPlaceholder": false,
       "originalPriceEgp": 10400,
       "stockStatus": "in_stock",
-      "productUrl": "https://elbadrgroupeg.store/cooler-master-mwe-gold-1250-v2-fully-modular-1250w-80-gold-efficiency-quiet-140mm-fdb-fan-2-eps-connectors-high-temperature-resilience?path=57",
+      "productUrl": "https://elbadrgroupeg.store/cooler-master-mwe-gold-1250-v2-fully-modular-1250w-80-gold?path=57",
       "imageUrl": "https://elbadrgroupeg.store/image/cache/catalog/coolermaster/VfcL7uAJqfAITHv35SSYiNe6YrDQg5FDWjfS8c3OtNQrleKkewlL4Xw3NqazqqLwDjJy18-250x250.jpg.webp",
       "specs": {
         "template": "opencart",
@@ -12773,7 +12805,7 @@
       "priceIsPlaceholder": false,
       "originalPriceEgp": null,
       "stockStatus": "out_of_stock",
-      "productUrl": "https://elbadrgroupeg.store/cooler-master-mwe-gold-750-v2-atx-3.0?path=57",
+      "productUrl": "https://elbadrgroupeg.store/cooler-master-mwe-gold-750-v2-atx-3-0?path=57",
       "imageUrl": "https://elbadrgroupeg.store/image/cache/catalog/coolermaster/7XBUZOnGhQCT2RWSDL2wIBTBMR15FkIMDe3krAGg-250x250.png.webp",
       "specs": {
         "template": "opencart",
@@ -12789,7 +12821,7 @@
       "priceIsPlaceholder": false,
       "originalPriceEgp": null,
       "stockStatus": "out_of_stock",
-      "productUrl": "https://elbadrgroupeg.store/cooler-master-mwe-gold-850-v2-atx-3.0?path=57",
+      "productUrl": "https://elbadrgroupeg.store/cooler-master-mwe-gold-850-v2-atx-3-0?path=57",
       "imageUrl": "https://elbadrgroupeg.store/image/cache/catalog/coolermaster/1gznxszr8VPIo7sHBc9gcx7eBb-250x250.png.webp",
       "specs": {
         "template": "opencart",
@@ -12853,7 +12885,7 @@
       "priceIsPlaceholder": false,
       "originalPriceEgp": null,
       "stockStatus": "out_of_stock",
-      "productUrl": "https://elbadrgroupeg.store/cooler-master-td300-mesh-micro-atx-tower-with-polygonal-mesh-front-ana-removable-top-panel-argb-pwm-hub-tempered-glass-dual-sickleflow-pwm-argb-lighting-fans?path=25",
+      "productUrl": "https://elbadrgroupeg.store/cooler-master-td300-mesh-micro-atx-tower-with-polygonal-mesh?path=25",
       "imageUrl": "https://elbadrgroupeg.store/image/cache/catalog/coolermaster/BmSIC0wCA4OYLTvAR4Y4bCPNFBoA0yx10XG1B3GE06Od8uLUFAq-250x250.png.webp",
       "specs": {
         "template": "opencart",
@@ -12869,7 +12901,7 @@
       "priceIsPlaceholder": false,
       "originalPriceEgp": null,
       "stockStatus": "out_of_stock",
-      "productUrl": "https://elbadrgroupeg.store/cooler-master-td300-mesh-micro-atx-tower-with-polygonal-mesh-front-ana-removable-top-panel-argb-pwm-hub-tempered-glass-dual-sickleflow-pwm-argb-lighting-fans-1?path=25",
+      "productUrl": "https://elbadrgroupeg.store/cooler-master-td300-mesh-micro-atx-tower-with-polygonal-mesh-1?path=25",
       "imageUrl": "https://elbadrgroupeg.store/image/cache/catalog/coolermaster/jpEuiDYiVLpHA1wgCv49bSdj5LjW11SdKDyRZn32X2zmSfhVAZtfgak5gDWDql1BhhomIQEGVdlxBdOfWEB0w-250x250w.png.webp",
       "specs": {
         "template": "opencart",
@@ -12997,7 +13029,7 @@
       "priceIsPlaceholder": false,
       "originalPriceEgp": null,
       "stockStatus": "out_of_stock",
-      "productUrl": "https://elbadrgroupeg.store/coolermaster-masterair-ma612-stealth-argb-cpu-air-cooler,-nickel-plated-base,-aluminum-black-fins,-push-pull-sickleflow-fan,-6-heat-pipes,-amd-ryzen-am4,-intel-lga1700*-1200-115x?path=62",
+      "productUrl": "https://elbadrgroupeg.store/coolermaster-masterair-ma612-stealth-argb-cpu-air-cooler-nickel?path=62",
       "imageUrl": "https://elbadrgroupeg.store/image/cache/catalog/coolermaster/4Jxqc8RorDvW36NVZnFKrI51bU1-250x250.png.webp",
       "specs": {
         "template": "opencart",
@@ -13045,7 +13077,7 @@
       "priceIsPlaceholder": false,
       "originalPriceEgp": null,
       "stockStatus": "out_of_stock",
-      "productUrl": "https://elbadrgroupeg.store/coolermaster-masterliquid-ml360-illusion-translucent-dome-3rd-gen-dual-chamber-pump-240-radiator-dual-mf120-halo-for-amd-ryzen-intel-1200-1151-close-loop-aio-cpu-liquid-cooler?path=62",
+      "productUrl": "https://elbadrgroupeg.store/coolermaster-masterliquid-ml360-illusion-translucent-dome-3rd?path=62",
       "imageUrl": "https://elbadrgroupeg.store/image/cache/catalog/coolermaster/F02dOtsfrGtntv6ZvCr64dbDMSMcx4OvUfustyaXKHTBuqI8YZZutvgB9bk8iYRgshMV-250x250.png.webp",
       "specs": {
         "template": "opencart",
@@ -13061,7 +13093,7 @@
       "priceIsPlaceholder": false,
       "originalPriceEgp": null,
       "stockStatus": "out_of_stock",
-      "productUrl": "https://elbadrgroupeg.store/coolermaster-masterliquid-ml360-sub-zero-thermoelectric-cooling-tec-aio-cpu-liquid-cooler-powered-by-intel-cryo-cooling-technology-2nd-generation-pump-360-radiator-for-intel-lga-1200?path=62",
+      "productUrl": "https://elbadrgroupeg.store/coolermaster-masterliquid-ml360-sub-zero-thermoelectric-cooling?path=62",
       "imageUrl": "https://elbadrgroupeg.store/image/cache/catalog/coolermaster/CU1LwIfcAaoDNz8lNZuCtrhewZuzHR3tlg6LLMga4mAcwCwE7bLdgH-250x250.png.webp",
       "specs": {
         "template": "opencart",
@@ -13077,7 +13109,7 @@
       "priceIsPlaceholder": false,
       "originalPriceEgp": null,
       "stockStatus": "in_stock",
-      "productUrl": "https://elbadrgroupeg.store/coolermaster-masterliquid-pl360-flux-close-loop-aio-cpu-liquid-cooler-dual-chamber-pump-ceramic-bearing-impeller-enlarged-copper-base-argb-pl-flux-120mm-fans-for-amd-ryzen-intel-1700-1200-115x?path=62",
+      "productUrl": "https://elbadrgroupeg.store/coolermaster-masterliquid-pl360-flux-close-loop-aio-cpu-liquid?path=62",
       "imageUrl": "https://elbadrgroupeg.store/image/cache/catalog/coolermaster/ZOWr7Xk7dLFhxFInKqsVv31BFeEsqfcQLhMnWjsWWSJFCSORFz8q2uvi0QmLoTga-250x250.png.webp",
       "specs": {
         "template": "opencart",
@@ -13157,7 +13189,7 @@
       "priceIsPlaceholder": false,
       "originalPriceEgp": null,
       "stockStatus": "out_of_stock",
-      "productUrl": "https://elbadrgroupeg.store/corsair-hx-series-hx750-750-w-80-plus-platinum-full-modular-1-x-135-mm-fan-atx-power-supply-unit-black?path=57",
+      "productUrl": "https://elbadrgroupeg.store/corsair-hx-series-hx750-750-w-80-plus-platinum-full-modular-1-x?path=57",
       "imageUrl": "https://elbadrgroupeg.store/image/cache/catalog/Corsair/ojjDIwJceKaMbMV5QRSqL6jspNsHDrBAxNJY8jxD7CkcWbAg-250x250w.jpg.webp",
       "specs": {
         "template": "opencart",
@@ -13397,7 +13429,7 @@
       "priceIsPlaceholder": false,
       "originalPriceEgp": null,
       "stockStatus": "out_of_stock",
-      "productUrl": "https://elbadrgroupeg.store/corsair-icue-sp140-rgb-elite-performance-140mm-pwm-fan-single-pack?path=62",
+      "productUrl": "https://elbadrgroupeg.store/corsair-icue-sp140-rgb-elite-performance-140mm-pwm-fan-single?path=62",
       "imageUrl": "https://elbadrgroupeg.store/image/cache/catalog/Corsair/KuN92TQ60dI4efMuAakxYbYl1W-250x250.png.webp",
       "specs": {
         "template": "opencart",
@@ -13813,7 +13845,7 @@
       "priceIsPlaceholder": false,
       "originalPriceEgp": null,
       "stockStatus": "out_of_stock",
-      "productUrl": "https://elbadrgroupeg.store/cougar-forza-135-superior-dual-tower-air-cooler-with-7-heat-pipes-paired-with-2-high-performance-fans?path=62",
+      "productUrl": "https://elbadrgroupeg.store/cougar-forza-135-superior-dual-tower-air-cooler-with-7-heat?path=62",
       "imageUrl": "https://elbadrgroupeg.store/image/cache/catalog/Cougar/szVvKH11pUbHYJq3Li1X50bVvA-250x250.png.webp",
       "specs": {
         "template": "opencart",
@@ -13861,7 +13893,7 @@
       "priceIsPlaceholder": false,
       "originalPriceEgp": null,
       "stockStatus": "out_of_stock",
-      "productUrl": "https://elbadrgroupeg.store/cougar-helor-240-rl-hlr240-v1-liquid-cpu-cooler-240-mm-with-2-vortex-omega-120-mm-fans-addressable-rgb-core-box-v2-and-a-remote-controller?path=62",
+      "productUrl": "https://elbadrgroupeg.store/cougar-helor-240-rl-hlr240-v1-liquid-cpu-cooler-240-mm-with-2?path=62",
       "imageUrl": "https://elbadrgroupeg.store/image/cache/catalog/35-553-025-V03-250x250w.jpg.webp",
       "specs": {
         "template": "opencart",
@@ -14005,7 +14037,7 @@
       "priceIsPlaceholder": false,
       "originalPriceEgp": null,
       "stockStatus": "out_of_stock",
-      "productUrl": "https://elbadrgroupeg.store/darkflash-radiant-dcs360-360mm-aio-liquid-cpu-cooler-black,-285w-tdp,-3x-120mm-rgb-fans,-2700-rpm-pump,-compatible-with-intel-lga-1700-amd-am5?path=62",
+      "productUrl": "https://elbadrgroupeg.store/darkflash-radiant-dcs360-360mm-aio-liquid-cpu-cooler-black-285w?path=62",
       "imageUrl": "https://elbadrgroupeg.store/image/cache/catalog/darkFlash/j0oZCSWZcWmgrQDqRUUxlmK09C-250x250.png.webp",
       "specs": {
         "template": "opencart",
@@ -14069,7 +14101,7 @@
       "priceIsPlaceholder": false,
       "originalPriceEgp": null,
       "stockStatus": "out_of_stock",
-      "productUrl": "https://elbadrgroupeg.store/galaxy-ii-pro-argb-fan-series-3x-at120-argb-fans-control-box-remote-controller?path=62",
+      "productUrl": "https://elbadrgroupeg.store/galaxy-ii-pro-argb-fan-series-3x-at120-argb-fans-control-box?path=62",
       "imageUrl": "https://elbadrgroupeg.store/image/cache/catalog/XIGMATEK/RKJDhfRBfcGs5wPbsEZI5X9nyFzc85xqiIA9CefswoqMJ8-250x250w.png.webp",
       "specs": {
         "template": "opencart",
@@ -14309,7 +14341,7 @@
       "priceIsPlaceholder": false,
       "originalPriceEgp": null,
       "stockStatus": "out_of_stock",
-      "productUrl": "https://elbadrgroupeg.store/gigabyte-aorus-waterforce-ii-360-liquid-cpu-cooler-360mm-argb-intel-amd?path=62",
+      "productUrl": "https://elbadrgroupeg.store/gigabyte-aorus-waterforce-ii-360-liquid-cpu-cooler-360mm-argb?path=62",
       "imageUrl": "https://elbadrgroupeg.store/image/cache/catalog/Gigabyte/ZaFL3Braw59ciCv1GilxDl9Bgl-250x250.png.webp",
       "specs": {
         "template": "opencart",
@@ -14517,7 +14549,7 @@
       "priceIsPlaceholder": false,
       "originalPriceEgp": null,
       "stockStatus": "in_stock",
-      "productUrl": "https://elbadrgroupeg.store/jungle-leopard-chill-arc-360-aio-white-6-67-inch-2k-curved-amoled?path=62",
+      "productUrl": "https://elbadrgroupeg.store/jungle-leopard-chill-arc-360-aio-white-6-67-inch-2k-curved?path=62",
       "imageUrl": "https://elbadrgroupeg.store/image/cache/catalog/Jungle-Leopard/qne8TKGSiv3YbTS8GTr0FickjZ-250x250.png.webp",
       "specs": {
         "template": "opencart",
@@ -14805,7 +14837,7 @@
       "priceIsPlaceholder": false,
       "originalPriceEgp": null,
       "stockStatus": "out_of_stock",
-      "productUrl": "https://elbadrgroupeg.store/lian-li-galahad-aio240-rgb-black-dual-120mm-addressable-rgb-fans-aio-cpu-liquid-cooler?path=62",
+      "productUrl": "https://elbadrgroupeg.store/lian-li-galahad-aio240-rgb-black-dual-120mm-addressable-rgb?path=62",
       "imageUrl": "https://elbadrgroupeg.store/image/cache/catalog/Lian-Li/gVweNYA038ZeRrEOVnndce9IG6FnP3tMA1575xmaL-250x250.jpg.webp",
       "specs": {
         "template": "opencart",
@@ -14821,7 +14853,7 @@
       "priceIsPlaceholder": false,
       "originalPriceEgp": null,
       "stockStatus": "out_of_stock",
-      "productUrl": "https://elbadrgroupeg.store/lian-li-galahad-aio-240-rgb-uni-fan-sl120-edition-black-dual-120mm-addressable-rgb-fans-aio-cpu-liquid-coole%D9%82?path=62",
+      "productUrl": "https://elbadrgroupeg.store/lian-li-galahad-aio-240-rgb-uni-fan-sl120-edition-black-dual?path=62",
       "imageUrl": "https://elbadrgroupeg.store/image/cache/catalog/Lian-Li/aPohKHf2rMw3S8FAjs024HqqeGU9Rh1gAIFsEO8rX-250x250.jpg.webp",
       "specs": {
         "template": "opencart",
@@ -14837,7 +14869,7 @@
       "priceIsPlaceholder": false,
       "originalPriceEgp": null,
       "stockStatus": "out_of_stock",
-      "productUrl": "https://elbadrgroupeg.store/lian-li-galahad-aio-360-rgb-black-triple-120mm-addressable-rgb-fans-aio-cpu-liquid-cooler?path=62",
+      "productUrl": "https://elbadrgroupeg.store/lian-li-galahad-aio-360-rgb-black-triple-120mm-addressable-rgb?path=62",
       "imageUrl": "https://elbadrgroupeg.store/image/cache/catalog/Lian-Li/OGU9kpH9U9nM6zzLNt5rAOZmsbrATp5AOQHFLKiNDvv-250x250.jpg.webp",
       "specs": {
         "template": "opencart",
@@ -14853,7 +14885,7 @@
       "priceIsPlaceholder": false,
       "originalPriceEgp": null,
       "stockStatus": "out_of_stock",
-      "productUrl": "https://elbadrgroupeg.store/lian-li-galahad-aio-360-rgb-uni-fan-sl120-edition-black-dual-120mm-addressable-rgb-fans-aio-cpu-liquid-cooler?path=62",
+      "productUrl": "https://elbadrgroupeg.store/lian-li-galahad-aio-360-rgb-uni-fan-sl120-edition-black-dual?path=62",
       "imageUrl": "https://elbadrgroupeg.store/image/cache/catalog/Lian-Li/C5qhxNChbkTSj9P6OVnGa00SZ6U24xTttQyAxN60y-250x250.jpg.webp",
       "specs": {
         "template": "opencart",
@@ -14942,54 +14974,6 @@
     },
     {
       "retailerId": "elbadr",
-      "externalId": "4472",
-      "name": "LIAN LI LANCOOL 205 Black Mid-Tower Chassis ATX",
-      "category": "cooling",
-      "priceEgp": 2650,
-      "priceIsPlaceholder": false,
-      "originalPriceEgp": null,
-      "stockStatus": "out_of_stock",
-      "productUrl": "https://elbadrgroupeg.store/lian-li-lancool-205-black-mid-tower-chassis-atx-tempered-glass-side-panel-magnetic-dust-filter-water-cooling-ready-side-ventilation-and-2x120mm-fan-pre-installed-1?path=25",
-      "imageUrl": "https://elbadrgroupeg.store/image/cache/catalog/Lian-Li/aB6heDePq9hrsSWJ38oOo1GYppY1es1cF1MTni0jCwplbFMGFzYt-250x250.jpg.webp",
-      "specs": {
-        "template": "opencart",
-        "pageCategory": "case"
-      }
-    },
-    {
-      "retailerId": "elbadr",
-      "externalId": "3930",
-      "name": "Lian Li LANCOOL 205 MESH Black Gaming Case",
-      "category": "cooling",
-      "priceEgp": 2350,
-      "priceIsPlaceholder": false,
-      "originalPriceEgp": null,
-      "stockStatus": "out_of_stock",
-      "productUrl": "https://elbadrgroupeg.store/lian-li-mesh-airflow-atx-pc-case-gaming-computer-case-mid-tower-chassis-with-3-argb-pwm-fans-pre-installed-mesh-front-panel-tempered-glass-side-panel-water-cooling-ready-lancool-205-mesh-black?path=25",
-      "imageUrl": "https://elbadrgroupeg.store/image/cache/catalog/Lian-Li/4obgWyHouN38ZOYQfrIQ298HrgrJEnmAD020w4cyv-250x250w.jpg.webp",
-      "specs": {
-        "template": "opencart",
-        "pageCategory": "case"
-      }
-    },
-    {
-      "retailerId": "elbadr",
-      "externalId": "4471",
-      "name": "LIAN LI LANCOOL 205 White Mid-Tower Chassis ATX",
-      "category": "cooling",
-      "priceEgp": 3000,
-      "priceIsPlaceholder": false,
-      "originalPriceEgp": null,
-      "stockStatus": "out_of_stock",
-      "productUrl": "https://elbadrgroupeg.store/lian-li-lancool-205-white-mid-tower-chassis-atx-tempered-glass-side-panel-magnetic-dust-filter-water-cooling-ready-side-ventilation-and-2x120mm-fan-pre-installed?path=25",
-      "imageUrl": "https://elbadrgroupeg.store/image/cache/catalog/Lian-Li/pNfhUsB8ZXuHNikxQR2eVpjNAaRbOVdgdeREkby2wUABLOW5LRN5-250x250.jpg.webp",
-      "specs": {
-        "template": "opencart",
-        "pageCategory": "case"
-      }
-    },
-    {
-      "retailerId": "elbadr",
       "externalId": "6640",
       "name": "Lian Li UNI FAN SL-INF120 Reverse Blade Black 120mm ARGB PWM Fan — 200–2100 RPM, 63.6 CFM, 2.02 mmH2O, 32 dB(A), Fluid Dynamic Bearing, No Controller, PBT/PC/Aluminum, 120x122x25mm, 2-Year Warranty",
       "category": "cooling",
@@ -15061,7 +15045,7 @@
       "priceIsPlaceholder": false,
       "originalPriceEgp": 6500,
       "stockStatus": "out_of_stock",
-      "productUrl": "https://elbadrgroupeg.store/liquid-killer-x-360-aio-liquid-cooler,-new-x-logo-argb-pump-head,-3x120mm-argb-fan,-plastic-steel-backpanel?path=62",
+      "productUrl": "https://elbadrgroupeg.store/liquid-killer-x-360-aio-liquid-cooler-new-x-logo-argb-pump-head?path=62",
       "imageUrl": "https://elbadrgroupeg.store/image/cache/catalog/XIGMATEK/WWwInkXHydWWTAn5aQ8VTkRSAVj57W6kupr3GDZukqPrJE-250x250.jpg.webp",
       "specs": {
         "template": "opencart",
@@ -15125,7 +15109,7 @@
       "priceIsPlaceholder": false,
       "originalPriceEgp": null,
       "stockStatus": "out_of_stock",
-      "productUrl": "https://elbadrgroupeg.store/msi-mag-coreliquid-240r-aio-liquid-cpu-cooler-240mm-radiator-dual-120mm-pwn-fans-rgb-lighting-controlled-by-software?path=62",
+      "productUrl": "https://elbadrgroupeg.store/msi-mag-coreliquid-240r-aio-liquid-cpu-cooler-240mm-radiator?path=62",
       "imageUrl": "https://elbadrgroupeg.store/image/cache/catalog/msi/Ng6BJqpMThvBrAqZpLngTVNsAyHiijYH0hHLKh3u4X0GQDvJwQwjHIdJVavNwkl-250x250w.png.webp",
       "specs": {
         "template": "opencart",
@@ -15141,7 +15125,7 @@
       "priceIsPlaceholder": false,
       "originalPriceEgp": null,
       "stockStatus": "out_of_stock",
-      "productUrl": "https://elbadrgroupeg.store/msi-mag-coreliquid-240r-v2-liquid-cpu-cooler-240mm-radiator-2x-120mm-argb-pwm-fan-argb-lighting-msi-center-supported-compatible-with-intel-and-amd-platforms-latest-lga-1700-ready?path=62",
+      "productUrl": "https://elbadrgroupeg.store/msi-mag-coreliquid-240r-v2-liquid-cpu-cooler-240mm-radiator-2x?path=62",
       "imageUrl": "https://elbadrgroupeg.store/image/cache/catalog/msi/efPXYwWIoSCsstBjGYxIGkAe0F5qpph03ToG7H78HmOOjQ3LENLAoiWXzl9p1kDYsV614s78fAL-250x250w.png.webp",
       "specs": {
         "template": "opencart",
@@ -15157,7 +15141,7 @@
       "priceIsPlaceholder": false,
       "originalPriceEgp": null,
       "stockStatus": "out_of_stock",
-      "productUrl": "https://elbadrgroupeg.store/msi-mag-coreliquid-360r-aio-liquid-cpu-cooler-360mm-radiator-triple-120mm-pwm-fans-rgb-lighting-controlled-by-software?path=62",
+      "productUrl": "https://elbadrgroupeg.store/msi-mag-coreliquid-360r-aio-liquid-cpu-cooler-360mm-radiator?path=62",
       "imageUrl": "https://elbadrgroupeg.store/image/cache/catalog/msi/pIfPyitijDHpUwEJX9g9lh0AhAw2DeKnXPndpOdUT03lrjcSHKEdPr6dYt7RkI4-250x250w.png.webp",
       "specs": {
         "template": "opencart",
@@ -15205,7 +15189,7 @@
       "priceIsPlaceholder": false,
       "originalPriceEgp": null,
       "stockStatus": "out_of_stock",
-      "productUrl": "https://elbadrgroupeg.store/msi-mag-coreliquid-c240-aio-argb-cpu-liquid-cooler-240mm-radiator-lga-1700-ready-2x-120mm-argb-pwm-fans-,black?path=62",
+      "productUrl": "https://elbadrgroupeg.store/msi-mag-coreliquid-c240-aio-argb-cpu-liquid-cooler-240mm?path=62",
       "imageUrl": "https://elbadrgroupeg.store/image/cache/catalog/MSI/g13fGtzdpuQBxZuIFAsabBNi6w-250x250.png.webp",
       "specs": {
         "template": "opencart",
@@ -15221,7 +15205,7 @@
       "priceIsPlaceholder": false,
       "originalPriceEgp": null,
       "stockStatus": "out_of_stock",
-      "productUrl": "https://elbadrgroupeg.store/msi-mag-coreliquid-c360-aio-argb-cpu-liquid-cooler-360mm-radiator-lga-1700-ready-triple-120mm-argb-pwm-fans-,black?path=62",
+      "productUrl": "https://elbadrgroupeg.store/msi-mag-coreliquid-c360-aio-argb-cpu-liquid-cooler-360mm?path=62",
       "imageUrl": "https://elbadrgroupeg.store/image/cache/catalog/MSI/iiRx2px8zOlDW6i3o7eWfPwDY2-250x250.png.webp",
       "specs": {
         "template": "opencart",
@@ -15285,7 +15269,7 @@
       "priceIsPlaceholder": false,
       "originalPriceEgp": null,
       "stockStatus": "out_of_stock",
-      "productUrl": "https://elbadrgroupeg.store/msi-mpg-coreliquid-k360-aio-liquid-cpu-cooler-2-4-lcd-display-360mm-radiator-triple-120mm-torx-fan-4-0-w-argb-lighting-controlled-by-msi-center-software?path=62",
+      "productUrl": "https://elbadrgroupeg.store/msi-mpg-coreliquid-k360-aio-liquid-cpu-cooler-2-4-lcd-display?path=62",
       "imageUrl": "https://elbadrgroupeg.store/image/cache/catalog/msi/95wM965maFPs0uVID1mpRyG72dvS9GVDV92aiM-250x250w.jpg.webp",
       "specs": {
         "template": "opencart",
@@ -15301,7 +15285,7 @@
       "priceIsPlaceholder": false,
       "originalPriceEgp": null,
       "stockStatus": "out_of_stock",
-      "productUrl": "https://elbadrgroupeg.store/msi-mpg-coreliquid-p13-360-black-liquid-cpu-cooler-argb-ips-lga1851-am5-1?path=62",
+      "productUrl": "https://elbadrgroupeg.store/msi-mpg-coreliquid-p13-360-black-liquid-cpu-cooler-argb-ips?path=62",
       "imageUrl": "https://elbadrgroupeg.store/image/cache/catalog/MSI/tpqI1BwJ15FznRnNnQMriZLrtP-250x250.png.webp",
       "specs": {
         "template": "opencart",
@@ -15317,7 +15301,7 @@
       "priceIsPlaceholder": false,
       "originalPriceEgp": null,
       "stockStatus": "out_of_stock",
-      "productUrl": "https://elbadrgroupeg.store/msi-mpg-coreliquid-p13-360-white-liquid-cpu-cooler-argb-ips-lga1851-am5?path=62",
+      "productUrl": "https://elbadrgroupeg.store/msi-mpg-coreliquid-p13-360-white-liquid-cpu-cooler-argb-ips?path=62",
       "imageUrl": "https://elbadrgroupeg.store/image/cache/catalog/MSI/EX7c3URZ4xV3aAUS7XsD6zvSZX-250x250.png.webp",
       "specs": {
         "template": "opencart",
@@ -15333,7 +15317,7 @@
       "priceIsPlaceholder": false,
       "originalPriceEgp": null,
       "stockStatus": "out_of_stock",
-      "productUrl": "https://elbadrgroupeg.store/neon-aqua-240-cpu-liquid-cooler-argb-led-pump-head-tube,-2pcs-x22a-fan-galaxy-ii-fan-control-kit?path=62",
+      "productUrl": "https://elbadrgroupeg.store/neon-aqua-240-cpu-liquid-cooler-argb-led-pump-head-tube-2pcs?path=62",
       "imageUrl": "https://elbadrgroupeg.store/image/cache/catalog/XIGMATEK/8N4eYqmF2Sb7Dg5gsO6aQMEL3JZWH1PUJrvPQ8FUksxGGP-250x250.jpg.webp",
       "specs": {
         "template": "opencart",
@@ -15349,7 +15333,7 @@
       "priceIsPlaceholder": false,
       "originalPriceEgp": null,
       "stockStatus": "out_of_stock",
-      "productUrl": "https://elbadrgroupeg.store/noctua-nh-d12l-chromax.black-cpu-cooler-dual-tower?path=62",
+      "productUrl": "https://elbadrgroupeg.store/noctua-nh-d12l-chromax-black-cpu-cooler-dual-tower?path=62",
       "imageUrl": "https://elbadrgroupeg.store/image/cache/catalog/Noctua-/1IaKtos7oC5a7dO2hdW1YXWgNI-250x250.png.webp",
       "specs": {
         "template": "opencart",
@@ -15365,7 +15349,7 @@
       "priceIsPlaceholder": false,
       "originalPriceEgp": null,
       "stockStatus": "out_of_stock",
-      "productUrl": "https://elbadrgroupeg.store/noctua-nh-d15-chromax.black?path=62",
+      "productUrl": "https://elbadrgroupeg.store/noctua-nh-d15-chromax-black?path=62",
       "imageUrl": "https://elbadrgroupeg.store/image/cache/catalog/Noctua-/JuZbFOUsVuo569heAUJ6Xo5KNaKxTrd7Ll2K2JM4a2FpqLyD-250x250w.jpg.webp",
       "specs": {
         "template": "opencart",
@@ -15413,7 +15397,7 @@
       "priceIsPlaceholder": false,
       "originalPriceEgp": null,
       "stockStatus": "out_of_stock",
-      "productUrl": "https://elbadrgroupeg.store/noctua-nh-u12s-dx-3647-premium-cpu-cooler-for-intel-xeon-lga3647-120mm-brown?path=62",
+      "productUrl": "https://elbadrgroupeg.store/noctua-nh-u12s-dx-3647-premium-cpu-cooler-for-intel-xeon?path=62",
       "imageUrl": "https://elbadrgroupeg.store/image/cache/catalog/Noctua-/lN530wKfsfGKJcH0HcikySoQG5h5gzKhYi9EZndB6lKbxpjn-250x250h.jpg.webp",
       "specs": {
         "template": "opencart",
@@ -15589,7 +15573,7 @@
       "priceIsPlaceholder": false,
       "originalPriceEgp": null,
       "stockStatus": "out_of_stock",
-      "productUrl": "https://elbadrgroupeg.store/nzxt-kraken-x63-280mm-rl-krx63-01-aio-rgb-cpu-liquid-cooler-rotating-infinity-mirror-design-improved-pump-powered-by-cam-v4-rgb-connector-aer-p-140mm-radiator-fans-2-included-1?path=62",
+      "productUrl": "https://elbadrgroupeg.store/nzxt-kraken-x63-280mm-rl-krx63-01-aio-rgb-cpu-liquid-cooler?path=62",
       "imageUrl": "https://elbadrgroupeg.store/image/cache/catalog/35-146-067-V02-250x250w.jpg.webp",
       "specs": {
         "template": "opencart",
@@ -15605,7 +15589,7 @@
       "priceIsPlaceholder": false,
       "originalPriceEgp": null,
       "stockStatus": "out_of_stock",
-      "productUrl": "https://elbadrgroupeg.store/nzxt-kraken-x73-360mm-rl-krx73-01-aio-rgb-cpu-liquid-cooler-rotating-infinity-mirror-design-powered-by-cam-v4-rgb-connector-3-x-aer-p120-120mm-radiator-fans-lga-1700-compatible?path=62",
+      "productUrl": "https://elbadrgroupeg.store/nzxt-kraken-x73-360mm-rl-krx73-01-aio-rgb-cpu-liquid-cooler?path=62",
       "imageUrl": "https://elbadrgroupeg.store/image/cache/catalog/35-146-068-V01-250x250w.jpg.webp",
       "specs": {
         "template": "opencart",
@@ -15765,7 +15749,7 @@
       "priceIsPlaceholder": false,
       "originalPriceEgp": null,
       "stockStatus": "out_of_stock",
-      "productUrl": "https://elbadrgroupeg.store/thermalright-aqua-elite-360-argb-black-v6-aio-cpu-cooler-360mm-radiator-intel-amd?path=62",
+      "productUrl": "https://elbadrgroupeg.store/thermalright-aqua-elite-360-argb-black-v6-aio-cpu-cooler-360mm?path=62",
       "imageUrl": "https://elbadrgroupeg.store/image/cache/catalog/THERMALRIGHT/kohVuTOTefI15V5sni9AsvNISk-250x250.jpg.webp",
       "specs": {
         "template": "opencart",
@@ -15781,7 +15765,7 @@
       "priceIsPlaceholder": false,
       "originalPriceEgp": null,
       "stockStatus": "out_of_stock",
-      "productUrl": "https://elbadrgroupeg.store/thermalright-aqua-elite-360-argb-black-v6-white-aio-cpu-cooler-360mm-radiator-intel-amd?path=62",
+      "productUrl": "https://elbadrgroupeg.store/thermalright-aqua-elite-360-argb-black-v6-white-aio-cpu-cooler?path=62",
       "imageUrl": "https://elbadrgroupeg.store/image/cache/catalog/THERMALRIGHT/ixv3pyH0gFMstnyQzrpJKlW46L-250x250.jpg.webp",
       "specs": {
         "template": "opencart",
@@ -15813,7 +15797,7 @@
       "priceIsPlaceholder": false,
       "originalPriceEgp": null,
       "stockStatus": "out_of_stock",
-      "productUrl": "https://elbadrgroupeg.store/thermalright-assassin-spirit-120-evo-cpu-air-cooler-argb-intel-amd?path=62",
+      "productUrl": "https://elbadrgroupeg.store/thermalright-assassin-spirit-120-evo-cpu-air-cooler-argb-intel?path=62",
       "imageUrl": "https://elbadrgroupeg.store/image/cache/catalog/THERMALRIGHT/uqQ3B9qaIN48VH1oFpNvYlbqYF-250x250.png.webp",
       "specs": {
         "template": "opencart",
@@ -15829,7 +15813,7 @@
       "priceIsPlaceholder": false,
       "originalPriceEgp": null,
       "stockStatus": "out_of_stock",
-      "productUrl": "https://elbadrgroupeg.store/thermalright-assassin-spirit-120-evo-white-argb-cpu-air-cooler-intel-amd?path=62",
+      "productUrl": "https://elbadrgroupeg.store/thermalright-assassin-spirit-120-evo-white-argb-cpu-air-cooler?path=62",
       "imageUrl": "https://elbadrgroupeg.store/image/cache/catalog/THERMALRIGHT/HPvUjHr2sLTE7ZeGImTMO8G9jGK-250x250.png.webp",
       "specs": {
         "template": "opencart",
@@ -15941,7 +15925,7 @@
       "priceIsPlaceholder": false,
       "originalPriceEgp": null,
       "stockStatus": "out_of_stock",
-      "productUrl": "https://elbadrgroupeg.store/thermalright-core-vision-360-white-argb-aio-cpu-cooler-360mm-radiator-intel-amd?path=62",
+      "productUrl": "https://elbadrgroupeg.store/thermalright-core-vision-360-white-argb-aio-cpu-cooler-360mm?path=62",
       "imageUrl": "https://elbadrgroupeg.store/image/cache/catalog/THERMALRIGHT/FjYqUSzB0JyI87li25FiisOsnw-250x250.jpg.webp",
       "specs": {
         "template": "opencart",
@@ -16005,7 +15989,7 @@
       "priceIsPlaceholder": false,
       "originalPriceEgp": null,
       "stockStatus": "out_of_stock",
-      "productUrl": "https://elbadrgroupeg.store/thermalright-frozen-prism-360-black-argb-aio-cpu-cooler-360mm-radiator-intel-amd?path=62",
+      "productUrl": "https://elbadrgroupeg.store/thermalright-frozen-prism-360-black-argb-aio-cpu-cooler-360mm?path=62",
       "imageUrl": "https://elbadrgroupeg.store/image/cache/catalog/THERMALRIGHT/tX60l9G4M8n5SFUGYslxUNpx0u-250x250.jpg.webp",
       "specs": {
         "template": "opencart",
@@ -16021,7 +16005,7 @@
       "priceIsPlaceholder": false,
       "originalPriceEgp": null,
       "stockStatus": "out_of_stock",
-      "productUrl": "https://elbadrgroupeg.store/thermalright-frozen-prism-360-white-argb-aio-cpu-cooler-360mm-radiator-intel-amd?path=62",
+      "productUrl": "https://elbadrgroupeg.store/thermalright-frozen-prism-360-white-argb-aio-cpu-cooler-360mm?path=62",
       "imageUrl": "https://elbadrgroupeg.store/image/cache/catalog/THERMALRIGHT/51Ucv5CRDovIgBOzt0UmgPSsmk-250x250.jpg.webp",
       "specs": {
         "template": "opencart",
@@ -16099,7 +16083,7 @@
       "category": "cooling",
       "priceEgp": 2299,
       "priceIsPlaceholder": false,
-      "originalPriceEgp": 10400,
+      "originalPriceEgp": 8500,
       "stockStatus": "in_stock",
       "productUrl": "https://elbadrgroupeg.store/thermalright-peerless-assassin-120-se-argb-dual-tower?path=62",
       "imageUrl": "https://elbadrgroupeg.store/image/cache/catalog/THERMALRIGHT/Zh4OeG1xiYFJyO5AtF4t2PYqMx-250x250.png.webp",
@@ -16117,7 +16101,7 @@
       "priceIsPlaceholder": false,
       "originalPriceEgp": null,
       "stockStatus": "out_of_stock",
-      "productUrl": "https://elbadrgroupeg.store/thermalright-peerless-assassin-140-digital-black-cpu-air-cooler-dual-tower?path=62",
+      "productUrl": "https://elbadrgroupeg.store/thermalright-peerless-assassin-140-digital-black-cpu-air-cooler?path=62",
       "imageUrl": "https://elbadrgroupeg.store/image/cache/catalog/THERMALRIGHT/qno8YPzmPzUsHmgZrjZ5xcDnsV-250x250.png.webp",
       "specs": {
         "template": "opencart",
@@ -16133,7 +16117,7 @@
       "priceIsPlaceholder": false,
       "originalPriceEgp": null,
       "stockStatus": "out_of_stock",
-      "productUrl": "https://elbadrgroupeg.store/thermalright-peerless-assassin-140-digital-white-cpu-air-cooler-dual-tower-1?path=62",
+      "productUrl": "https://elbadrgroupeg.store/thermalright-peerless-assassin-140-digital-white-cpu-air-cooler?path=62",
       "imageUrl": "https://elbadrgroupeg.store/image/cache/catalog/THERMALRIGHT/89gX0cp3eDufNH2555JQYLxmsG-250x250.png.webp",
       "specs": {
         "template": "opencart",
@@ -16245,7 +16229,7 @@
       "priceIsPlaceholder": false,
       "originalPriceEgp": null,
       "stockStatus": "out_of_stock",
-      "productUrl": "https://elbadrgroupeg.store/thermalright-stream-vision-360-white-aio-cpu-cooler-360mm-radiator-intel-amd?path=62",
+      "productUrl": "https://elbadrgroupeg.store/thermalright-stream-vision-360-white-aio-cpu-cooler-360mm?path=62",
       "imageUrl": "https://elbadrgroupeg.store/image/cache/catalog/THERMALRIGHT/KlgnnDcTPVkv92yrDgsxiNUdJehg8HbXzRh-250x250.jpg.webp",
       "specs": {
         "template": "opencart",
@@ -16293,7 +16277,7 @@
       "priceIsPlaceholder": false,
       "originalPriceEgp": null,
       "stockStatus": "out_of_stock",
-      "productUrl": "https://elbadrgroupeg.store/thermalright-wonder-vision-360-ub-argb-black-aio-cpu-cooler-360mm-radiator-intel-amd?path=62",
+      "productUrl": "https://elbadrgroupeg.store/thermalright-wonder-vision-360-ub-argb-black-aio-cpu-cooler?path=62",
       "imageUrl": "https://elbadrgroupeg.store/image/cache/catalog/THERMALRIGHT/InpHxKYrPYkt8W3RkLIDWMyF2Y38HNrrq-250x250.png.webp",
       "specs": {
         "template": "opencart",
@@ -16309,7 +16293,7 @@
       "priceIsPlaceholder": false,
       "originalPriceEgp": null,
       "stockStatus": "out_of_stock",
-      "productUrl": "https://elbadrgroupeg.store/thermalright-wonder-vision-360-ub-argb-white-aio-cpu-cooler-360mm-radiator-intel-amd?path=62",
+      "productUrl": "https://elbadrgroupeg.store/thermalright-wonder-vision-360-ub-argb-white-aio-cpu-cooler?path=62",
       "imageUrl": "https://elbadrgroupeg.store/image/cache/catalog/THERMALRIGHT/i0o4tc0Nhpp9qCJt8lWUN2xLru70CYM075hEL-250x250.png.webp",
       "specs": {
         "template": "opencart",
@@ -16325,7 +16309,7 @@
       "priceIsPlaceholder": false,
       "originalPriceEgp": null,
       "stockStatus": "in_stock",
-      "productUrl": "https://elbadrgroupeg.store/titan-1200w-platinum-full-range,-80platinum,-llc-d2d-apfc,-12cm-fdb-fan,-full-modular,-gen-5,-eu-cord?path=57",
+      "productUrl": "https://elbadrgroupeg.store/titan-1200w-platinum-full-range-80platinum-llc-d2d-apfc-12cm?path=57",
       "imageUrl": "https://elbadrgroupeg.store/image/cache/catalog/XIGMATEK/eRyOZhLLYWga6Vagr0ldzDjlir-250x250.png.webp",
       "specs": {
         "template": "opencart",
@@ -16517,7 +16501,7 @@
       "priceIsPlaceholder": false,
       "originalPriceEgp": null,
       "stockStatus": "out_of_stock",
-      "productUrl": "https://elbadrgroupeg.store/xigmatek-air-killer-pro-arctic-white-x22a-argb-top-cover-reinforced-plastic-steel-backplate-mini-argb-led-controller?path=62",
+      "productUrl": "https://elbadrgroupeg.store/xigmatek-air-killer-pro-arctic-white-x22a-argb-top-cover?path=62",
       "imageUrl": "https://elbadrgroupeg.store/image/cache/catalog/XIGMATEK/TbGlXPQRbszHQ2fS1pYayB5JIJyMKrBAw2uZmb3WLh1BON-250x250.jpg.webp",
       "specs": {
         "template": "opencart",
@@ -16533,7 +16517,7 @@
       "priceIsPlaceholder": false,
       "originalPriceEgp": null,
       "stockStatus": "out_of_stock",
-      "productUrl": "https://elbadrgroupeg.store/xigmatek-air-killer-s-arctic-white,-x22c,-white-top-cover,-reinforced-plastic-steel-backplate?path=62",
+      "productUrl": "https://elbadrgroupeg.store/xigmatek-air-killer-s-arctic-white-x22c-white-top-cover?path=62",
       "imageUrl": "https://elbadrgroupeg.store/image/cache/catalog/XIGMATEK/OssX6koMqRab74OSgcAEz0hJjOnyNsY2W279DKLXPdNKxm-250x250.jpg.webp",
       "specs": {
         "template": "opencart",
@@ -16645,7 +16629,7 @@
       "priceIsPlaceholder": false,
       "originalPriceEgp": null,
       "stockStatus": "out_of_stock",
-      "productUrl": "https://elbadrgroupeg.store/xigmatek-epix-ii-black-cpu-air-cooler-4-heatpipes-120mm-pwm-fan-rgb-intel-amd?path=62",
+      "productUrl": "https://elbadrgroupeg.store/xigmatek-epix-ii-black-cpu-air-cooler-4-heatpipes-120mm-pwm-fan?path=62",
       "imageUrl": "https://elbadrgroupeg.store/image/cache/catalog/XIGMATEK/r0TXfjfKz7LekXBRxfkhbI7iRR-250x250.png.webp",
       "specs": {
         "template": "opencart",
@@ -16661,7 +16645,7 @@
       "priceIsPlaceholder": false,
       "originalPriceEgp": null,
       "stockStatus": "out_of_stock",
-      "productUrl": "https://elbadrgroupeg.store/xigmatek-frozr-o-ii-240-aio-liquid-cooler,-black,-lcd-pump-head,-2xx22a-pwm-argb-fan,-galaxy-ii-fan-control-box-remote-en40429?path=62",
+      "productUrl": "https://elbadrgroupeg.store/xigmatek-frozr-o-ii-240-aio-liquid-cooler-black-lcd-pump-head?path=62",
       "imageUrl": "https://elbadrgroupeg.store/image/cache/catalog/XIGMATEK/ENfAUeWKxrtjDKAqnjT62PGEJG-250x250.png.webp",
       "specs": {
         "template": "opencart",
@@ -16709,7 +16693,7 @@
       "priceIsPlaceholder": false,
       "originalPriceEgp": null,
       "stockStatus": "out_of_stock",
-      "productUrl": "https://elbadrgroupeg.store/xigmatek-frozr-o-ii-arctic-240-aio-liquid-cooler,-white,-lcd-pump-head,-2xx22a-arctic-pwm-argb-fan,-galaxy-ii-fan-control-box-remote-en40436?path=62",
+      "productUrl": "https://elbadrgroupeg.store/xigmatek-frozr-o-ii-arctic-240-aio-liquid-cooler-white-lcd-pump?path=62",
       "imageUrl": "https://elbadrgroupeg.store/image/cache/catalog/XIGMATEK/mNYHifHV9Il7a4EPYzmWf0EbA3-250x250.png.webp",
       "specs": {
         "template": "opencart",
@@ -16789,7 +16773,7 @@
       "priceIsPlaceholder": false,
       "originalPriceEgp": null,
       "stockStatus": "out_of_stock",
-      "productUrl": "https://elbadrgroupeg.store/xigmatek-liquid-killer-x-arctic-240-aio-liquid-cooler-new-x-logo-argb-pump-head-2x120mm-argb-fan-plastic-steel-backpanel?path=62",
+      "productUrl": "https://elbadrgroupeg.store/xigmatek-liquid-killer-x-arctic-240-aio-liquid-cooler-new-x?path=62",
       "imageUrl": "https://elbadrgroupeg.store/image/cache/catalog/XIGMATEK/ZiTYDIlPXPS28JO0q0vkbl5kY14Oq52yKp6hLiDaiBpsZ-250x250.jpg.webp",
       "specs": {
         "template": "opencart",
@@ -16869,7 +16853,7 @@
       "priceIsPlaceholder": false,
       "originalPriceEgp": null,
       "stockStatus": "out_of_stock",
-      "productUrl": "https://elbadrgroupeg.store/xigmatek-starlink-3x-argb-fans-with-smart-link-black-easy-clip-on-smart-link-fan,argb-pwm-cable,mini-argb-controller,color-box-en41303?path=62",
+      "productUrl": "https://elbadrgroupeg.store/xigmatek-starlink-3x-argb-fans-with-smart-link-black-easy-clip?path=62",
       "imageUrl": "https://elbadrgroupeg.store/image/cache/catalog/XIGMATEK/dufZlf68fKAqpqSYbcn9VRdTll-250x250.png.webp",
       "specs": {
         "template": "opencart",
@@ -16885,7 +16869,7 @@
       "priceIsPlaceholder": false,
       "originalPriceEgp": null,
       "stockStatus": "out_of_stock",
-      "productUrl": "https://elbadrgroupeg.store/xigmatek-starlink-arctic-3x-fans-argb-white-white-easy-clip-on-smart-link-fan,-argb-pwm-cable,mini-argb-controller,color-box-en41310?path=62",
+      "productUrl": "https://elbadrgroupeg.store/xigmatek-starlink-arctic-3x-fans-argb-white-white-easy-clip-on?path=62",
       "imageUrl": "https://elbadrgroupeg.store/image/cache/catalog/XIGMATEK/TQSxleDORuCSq1RbBiTIdjR6nB-250x250.png.webp",
       "specs": {
         "template": "opencart",
@@ -16901,7 +16885,7 @@
       "priceIsPlaceholder": false,
       "originalPriceEgp": null,
       "stockStatus": "out_of_stock",
-      "productUrl": "https://elbadrgroupeg.store/xigmatek-starlink-ultra-3x-argb-fans-3pcs-black-easy-clip-on-smart-link-fan,argb-pwm-cable,galaxy-ii-fan-control-box-remote,color-box-en40412?path=62",
+      "productUrl": "https://elbadrgroupeg.store/xigmatek-starlink-ultra-3x-argb-fans-3pcs-black-easy-clip-on?path=62",
       "imageUrl": "https://elbadrgroupeg.store/image/cache/catalog/XIGMATEK/lv8NRypm4X86NAq5ub3RkDR4fl-250x250.png.webp",
       "specs": {
         "template": "opencart",
@@ -16917,7 +16901,7 @@
       "priceIsPlaceholder": false,
       "originalPriceEgp": null,
       "stockStatus": "out_of_stock",
-      "productUrl": "https://elbadrgroupeg.store/xigmatek-starlink-ultra-arctic-3x-fans-argb-white-3pcs-white-easy-clip-on-smart-link-fan,argb-pwm-cable,galaxy-ii-fan-control-box-remote,color-box-en40856?path=62",
+      "productUrl": "https://elbadrgroupeg.store/xigmatek-starlink-ultra-arctic-3x-fans-argb-white-3pcs-white?path=62",
       "imageUrl": "https://elbadrgroupeg.store/image/cache/catalog/XIGMATEK/jetjlnJdSdUqflaWvWDZDo8vRQ-250x250.png.webp",
       "specs": {
         "template": "opencart",
@@ -17029,7 +17013,7 @@
       "priceIsPlaceholder": false,
       "originalPriceEgp": null,
       "stockStatus": "out_of_stock",
-      "productUrl": "https://elbadrgroupeg.store/xigmatek-thor-t850m-full-range,df-apfc,black-flat-full-modular-cable,80-bronze,120mm-fan,eu-power-cord?path=57",
+      "productUrl": "https://elbadrgroupeg.store/xigmatek-thor-t850m-full-range-df-apfc-black-flat-full-modular?path=57",
       "imageUrl": "https://elbadrgroupeg.store/image/cache/catalog/XIGMATEK/tKP8mg4M0MmUEuO60Q3GIeBdlZ-250x250.png.webp",
       "specs": {
         "template": "opencart",

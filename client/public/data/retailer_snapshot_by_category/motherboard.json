@@ -1,5 +1,5 @@
 {
-  "capturedAt": "2026-12-23T09:30:37.166Z",
+  "capturedAt": "2026-12-25T09:50:55.738Z",
   "products": [
     {
       "retailerId": "alfrensia",
@@ -1611,7 +1611,7 @@
       "externalId": "asus-prime-b760m-a-wifi-d4-motherboard",
       "name": "Asus Prime B760M-A Wifi D4 Motherboard",
       "category": "motherboard",
-      "priceEgp": 6499,
+      "priceEgp": 6899,
       "originalPriceEgp": null,
       "stockStatus": "unknown",
       "productUrl": "https://alfrensia.com/en/product/asus-prime-b760m-a-wifi-d4-motherboard/",
@@ -7525,7 +7525,7 @@
       "originalPriceEgp": null,
       "stockStatus": "unknown",
       "productUrl": "https://alfrensia.com/en/product/msi-b450m-a-pro-max-ii-ddr4-motherboard/",
-      "imageUrl": "https://alfrensia.com/wp-content/uploads/2024/01/1-12.jpg",
+      "imageUrl": "https://alfrensia.com/wp-content/uploads/2025/02/Msi-B450M-A-PRO-MAX-II-DDR4-Motherboard.webp",
       "specs": {
         "template": "woocommerce-store-api",
         "categorySource": "url"
@@ -7630,7 +7630,7 @@
       "originalPriceEgp": null,
       "stockStatus": "unknown",
       "productUrl": "https://alfrensia.com/en/product/msi-b550m-pro-vdh-ddr4-motherboard/",
-      "imageUrl": "https://alfrensia.com/wp-content/uploads/2022/09/MSI-B550M-PRO-VDH-DDR4-Motherboard.jpg",
+      "imageUrl": "https://alfrensia.com/wp-content/uploads/2025/01/Msi-B550M-Pro-Vdh-DDR4-Motherboard.webp",
       "specs": {
         "template": "woocommerce-store-api",
         "categorySource": "url"
@@ -7810,7 +7810,7 @@
       "originalPriceEgp": null,
       "stockStatus": "unknown",
       "productUrl": "https://alfrensia.com/en/product/msi-gaming-plus-b850m-wifi-wifi-7-5g-lan-socket-am5-motherboard/",
-      "imageUrl": "https://alfrensia.com/wp-content/uploads/2026/01/MSI-Gaming-Plus-B850M-WIFI-7-5G-LAN-Socket-AM5-Motherboard.webp",
+      "imageUrl": "https://alfrensia.com/wp-content/uploads/2026/01/MSI-Gaming-Plus-B850M-WIFI-7-5G-LAN-Socket-AM5-Motherboard-3.webp",
       "specs": {
         "template": "woocommerce-store-api",
         "categorySource": "url"
@@ -8230,7 +8230,7 @@
       "originalPriceEgp": null,
       "stockStatus": "unknown",
       "productUrl": "https://alfrensia.com/en/product/msi-mag-x870e-tomahawk-max-wifi-socket-am5-ddr5-atx-motherboard/",
-      "imageUrl": "https://alfrensia.com/wp-content/uploads/2026/06/MSI-MAG-X870E-Tomahawk-Max-WiFi-Socket-AM5-DDR5-ATX-Motherboard-1.webp",
+      "imageUrl": "https://alfrensia.com/wp-content/uploads/2026/06/MSI-MAG-X870E-Tomahawk-Max-WiFi-Socket-AM5-DDR5-ATX-Motherboard.webp",
       "specs": {
         "template": "woocommerce-store-api",
         "categorySource": "url"
@@ -8425,7 +8425,7 @@
       "originalPriceEgp": null,
       "stockStatus": "unknown",
       "productUrl": "https://alfrensia.com/en/product/msi-meg-x870e-godlike-am5-e-atx-motherboard/",
-      "imageUrl": "https://alfrensia.com/wp-content/uploads/2026/04/Msi-Meg-X870E-Godlike-AM5-E-ATX-Motherboard.webp",
+      "imageUrl": "https://alfrensia.com/wp-content/uploads/2026/04/Msi-Meg-X870E-Godlike-AM5-E-ATX-Motherboard-4.webp",
       "specs": {
         "template": "woocommerce-store-api",
         "categorySource": "url"
@@ -9070,7 +9070,7 @@
       "originalPriceEgp": null,
       "stockStatus": "unknown",
       "productUrl": "https://alfrensia.com/en/product/msi-pro-b850m-p-5g-lan-socket-am5-motherboard/",
-      "imageUrl": "https://alfrensia.com/wp-content/uploads/2026/05/MSI-PRO-B850M-P-5G-LAN-Socket-AM5-Motherboard.webp",
+      "imageUrl": "https://alfrensia.com/wp-content/uploads/2026/05/MSI-PRO-B850M-P-5G-LAN-Socket-AM5-Motherboard-5.webp",
       "specs": {
         "template": "woocommerce-store-api",
         "categorySource": "url"
@@ -9085,7 +9085,7 @@
       "originalPriceEgp": null,
       "stockStatus": "unknown",
       "productUrl": "https://alfrensia.com/en/product/msi-pro-b850m-p-wifi-socket-am5-motherboard/",
-      "imageUrl": "https://alfrensia.com/wp-content/uploads/2025/12/MSI-PRO-B850M-P-WIFI-Socket-AM5-Motherboard-1.webp",
+      "imageUrl": "https://alfrensia.com/wp-content/uploads/2025/12/MSI-PRO-B850M-P-WIFI-Socket-AM5-Motherboard.webp",
       "specs": {
         "template": "woocommerce-store-api",
         "categorySource": "url"
@@ -9400,7 +9400,7 @@
       "originalPriceEgp": null,
       "stockStatus": "unknown",
       "productUrl": "https://alfrensia.com/en/product/msi-x870e-gaming-plus-wifi-motherboard/",
-      "imageUrl": "https://alfrensia.com/wp-content/uploads/2025/10/MSI-X870E-Gaming-Plus-WIFI-Motherboard.webp",
+      "imageUrl": "https://alfrensia.com/wp-content/uploads/2025/10/MSI-X870E-Gaming-Plus-WIFI-Motherboard-5.webp",
       "specs": {
         "template": "woocommerce-store-api",
         "categorySource": "url"
@@ -9535,7 +9535,7 @@
       "priceIsPlaceholder": false,
       "originalPriceEgp": null,
       "stockStatus": "out_of_stock",
-      "productUrl": "https://elbadrgroupeg.store/acer-predator-vesta-ii-ddr5-32gb-(2x16gb)-6000mhz-cl36?path=18",
+      "productUrl": "https://elbadrgroupeg.store/acer-predator-vesta-ii-ddr5-32gb-2x16gb-6000mhz-cl36?path=18",
       "imageUrl": "https://elbadrgroupeg.store/image/cache/catalog/Acer/2xLvkYMpnOiv6OmhTlmzCwxabeYHDoRfXjrzZ7CHAE-250x250.png.webp",
       "specs": {
         "template": "opencart",
@@ -9647,7 +9647,7 @@
       "priceIsPlaceholder": false,
       "originalPriceEgp": null,
       "stockStatus": "out_of_stock",
-      "productUrl": "https://elbadrgroupeg.store/asus-b450m-k-ii-prime-am4-amd-b450-sata-6gb-s-matx-amd-motherboard?path=33",
+      "productUrl": "https://elbadrgroupeg.store/asus-b450m-k-ii-prime-am4-amd-b450-sata-6gb-s-matx-amd?path=33",
       "imageUrl": "https://elbadrgroupeg.store/image/cache/catalog/Asus/L1hZNgDZiWGDuayWEyFR7UvHPMB6gzrALauLxqFjyjA-250x250.png.webp",
       "specs": {
         "template": "opencart",
@@ -9709,7 +9709,7 @@
       "category": "motherboard",
       "priceEgp": 9799,
       "priceIsPlaceholder": false,
-      "originalPriceEgp": 10400,
+      "originalPriceEgp": null,
       "stockStatus": "in_stock",
       "productUrl": "https://elbadrgroupeg.store/asus-b650m-plus-tuf-gaming-wifi-amd-am5-lga-1718-matx-motherboard-ddr5?path=33",
       "imageUrl": "https://elbadrgroupeg.store/image/cache/catalog/Asus/qtTH6Bt0kjr8v0AaVadH87ePl67kvRvDP8T7LvRxyt1-250x250.png.webp",
@@ -9743,7 +9743,7 @@
       "priceIsPlaceholder": false,
       "originalPriceEgp": null,
       "stockStatus": "out_of_stock",
-      "productUrl": "https://elbadrgroupeg.store/asus-b760m-plus-wifi-d4-tuf-gaming-lga-1700-matx-motherboard-pcie-5.0,2xpcie-4.0-m.2-slots,ddr4,wifi-6,2.5gb-lan,usb-3.2-gen-2x2-type-c,front-usb-3.2-type-c,thunderbolt-usb4?path=33",
+      "productUrl": "https://elbadrgroupeg.store/asus-b760m-plus-wifi-d4-tuf-gaming-lga-1700-matx-motherboard?path=33",
       "imageUrl": "https://elbadrgroupeg.store/image/cache/catalog/Asus/yZ4uIxrCcGHy9Rzo8JvSj2OyVD-250x250.png.webp",
       "specs": {
         "template": "opencart",
@@ -9755,10 +9755,10 @@
       "externalId": "8072",
       "name": "ASUS B850 MAX GAMING WIFI ATX Motherboard — AM5, AMD B850, DDR5 up to 8400+ MT/s (OC), PCIe 5.0 x16, 3x M.2, Wi-Fi 6E, 2.5Gb LAN",
       "category": "motherboard",
-      "priceEgp": 10500,
+      "priceEgp": 9499,
       "priceIsPlaceholder": false,
-      "originalPriceEgp": null,
-      "stockStatus": "out_of_stock",
+      "originalPriceEgp": 10500,
+      "stockStatus": "in_stock",
       "productUrl": "https://elbadrgroupeg.store/asus-b850-max-gaming-wifi-atx-am5-motherboard?path=33",
       "imageUrl": "https://elbadrgroupeg.store/image/cache/catalog/Asus/pTPQz9zzdb5qJrPdbXG1Z5ww418W2ECMv83sPx0AZ3hUiRR1yUta-250x250.jpg.webp",
       "specs": {
@@ -9787,10 +9787,10 @@
       "externalId": "7774",
       "name": "ASUS B860M MAX GAMING AX Micro-ATX Motherboard – LGA 1851, DDR5-8666+, PCIe 5.0",
       "category": "motherboard",
-      "priceEgp": 7999,
+      "priceEgp": 7899,
       "priceIsPlaceholder": false,
       "originalPriceEgp": null,
-      "stockStatus": "out_of_stock",
+      "stockStatus": "in_stock",
       "productUrl": "https://elbadrgroupeg.store/asus-b860m-max-gaming-ax-micro-atx-motherboard?path=33",
       "imageUrl": "https://elbadrgroupeg.store/image/cache/catalog/products_2026/F9AndfCfYlNyPxAPisEy6ksozR-250x250.png.webp",
       "specs": {
@@ -9947,11 +9947,11 @@
       "externalId": "7844",
       "name": "ASUS PRIME B550M-K AM4 Micro-ATX Motherboard – PCIe 4.0, DDR4 & Dual M.2",
       "category": "motherboard",
-      "priceEgp": 4300,
+      "priceEgp": 4499,
       "priceIsPlaceholder": false,
       "originalPriceEgp": null,
-      "stockStatus": "out_of_stock",
-      "productUrl": "https://elbadrgroupeg.store/asus-prime-b550m-k-am4-micro-atx-motherboard-pcie-4-0-ddr4-dual-m-2?path=33",
+      "stockStatus": "in_stock",
+      "productUrl": "https://elbadrgroupeg.store/asus-prime-b550m-k-am4-micro-atx-motherboard-pcie-4-0-ddr4-dual?path=33",
       "imageUrl": "https://elbadrgroupeg.store/image/cache/catalog/Asus/JlxBVVjnFbaJOj02J4gPhboY8h-250x250.png.webp",
       "specs": {
         "template": "opencart",
@@ -10187,9 +10187,9 @@
       "externalId": "7775",
       "name": "ASUS PRIME B850M-K Micro-ATX Motherboard – AMD AM5, DDR5-9600+, PCIe 5.0",
       "category": "motherboard",
-      "priceEgp": 5450,
+      "priceEgp": 5999,
       "priceIsPlaceholder": false,
-      "originalPriceEgp": 6000,
+      "originalPriceEgp": null,
       "stockStatus": "in_stock",
       "productUrl": "https://elbadrgroupeg.store/asus-prime-b850m-k-micro-atx-am5-motherboard?path=33",
       "imageUrl": "https://elbadrgroupeg.store/image/cache/catalog/products_2026/wUnl5nWDkeAhctDidXbsXF3FIM-250x250.png.webp",
@@ -10271,7 +10271,7 @@
       "priceIsPlaceholder": false,
       "originalPriceEgp": null,
       "stockStatus": "out_of_stock",
-      "productUrl": "https://elbadrgroupeg.store/asus-prime-h610m-a-d4-csm-lga-1700-intel-12th-gen-micro-atx-commercial-motherboard-pcie-4-0-ddr4-2xm-2-slots-1gb-lan-rear-usb-3-2-gen-2-ports-dp-hdmi-d-sub-spi-tpm-header-acce?path=33",
+      "productUrl": "https://elbadrgroupeg.store/asus-prime-h610m-a-d4-csm-lga-1700-intel-12th-gen-micro-atx?path=33",
       "imageUrl": "https://elbadrgroupeg.store/image/cache/catalog/Asus/AEPPE6RbmvMyvsZ4MOuPSCvHGIlUp53qMESuncI-250x250w.jpg.webp",
       "specs": {
         "template": "opencart",
@@ -10431,7 +10431,7 @@
       "priceIsPlaceholder": false,
       "originalPriceEgp": 14500,
       "stockStatus": "out_of_stock",
-      "productUrl": "https://elbadrgroupeg.store/asus-prime-z790-a-wifi-6e-lga-1700-intel-13th12th-gen-atx-motherboard?path=33",
+      "productUrl": "https://elbadrgroupeg.store/asus-prime-z790-a-wifi-6e-lga-1700-intel-13th12th-gen-atx?path=33",
       "imageUrl": "https://elbadrgroupeg.store/image/cache/catalog/Asus/zLdppWi5UyOTZogfKYHzo5Er2SEo9MfjFJgRgb-250x250.jpg.webp",
       "specs": {
         "template": "opencart",
@@ -10527,7 +10527,7 @@
       "priceIsPlaceholder": false,
       "originalPriceEgp": null,
       "stockStatus": "out_of_stock",
-      "productUrl": "https://elbadrgroupeg.store/asus-proart-b760-creator-d4-intel-lga-1700-13th-and-12th-gen-atx-content-creator-motherboard-121-power-stages-ddr4-pcie-5-0-three-m-2-slots-2-5-gb-1-gb-lan-usb-3-2-gen-2x2-type-c-front-panel-connector-thunderbolt-usb4-header?path=33",
+      "productUrl": "https://elbadrgroupeg.store/asus-proart-b760-creator-d4-intel-lga-1700-13th-and-12th-gen?path=33",
       "imageUrl": "https://elbadrgroupeg.store/image/cache/catalog/Asus/dlLZq6d5ExeRTLl5Rqsfo7SaBxy1A4T-250x250.png.webp",
       "specs": {
         "template": "opencart",
@@ -10543,7 +10543,7 @@
       "priceIsPlaceholder": false,
       "originalPriceEgp": null,
       "stockStatus": "out_of_stock",
-      "productUrl": "https://elbadrgroupeg.store/asus-proart-x670e-creator-wifi-6e-socket-am5-lga-1718-ryzen-7000-atx-content-creator-motherboard?path=33",
+      "productUrl": "https://elbadrgroupeg.store/asus-proart-x670e-creator-wifi-6e-socket-am5-lga-1718-ryzen?path=33",
       "imageUrl": "https://elbadrgroupeg.store/image/cache/catalog/Asus/yKETHfaEc4ZT27bOCLXsRWg9UMuQmBWrV5JMne-250x250.jpg.webp",
       "specs": {
         "template": "opencart",
@@ -10607,7 +10607,7 @@
       "priceIsPlaceholder": false,
       "originalPriceEgp": null,
       "stockStatus": "out_of_stock",
-      "productUrl": "https://elbadrgroupeg.store/asus-rog-crosshair-x670e-hero-wifi-6e-socket-am5-lga-1718-ryzen-7000-gaming-motherboard?path=33",
+      "productUrl": "https://elbadrgroupeg.store/asus-rog-crosshair-x670e-hero-wifi-6e-socket-am5-lga-1718-ryzen?path=33",
       "imageUrl": "https://elbadrgroupeg.store/image/cache/catalog/Asus/2n6dlB8NW2S9SKszcwYgQeYVfRdsynlb8s2YL-250x250.jpg.webp",
       "specs": {
         "template": "opencart",
@@ -10687,7 +10687,7 @@
       "priceIsPlaceholder": false,
       "originalPriceEgp": null,
       "stockStatus": "out_of_stock",
-      "productUrl": "https://elbadrgroupeg.store/asus-rog-maximus-z790-extreme-wifi-6e-lga-1700-intel-12th13th-gen-eatx-gaming-motherboard?path=33",
+      "productUrl": "https://elbadrgroupeg.store/asus-rog-maximus-z790-extreme-wifi-6e-lga-1700-intel-12th13th?path=33",
       "imageUrl": "https://elbadrgroupeg.store/image/cache/catalog/Asus/czC6mGrxDxSbN2KdI8pwyQl1izF8vSAI6KpSaDPlQco0up1P-250x250w.jpg.webp",
       "specs": {
         "template": "opencart",
@@ -10703,7 +10703,7 @@
       "priceIsPlaceholder": false,
       "originalPriceEgp": null,
       "stockStatus": "out_of_stock",
-      "productUrl": "https://elbadrgroupeg.store/asus-rog-maximus-z790-hero-wifi-6e-lga-1700-intel-13th12th-gen-atx-gaming-motherboard?path=33",
+      "productUrl": "https://elbadrgroupeg.store/asus-rog-maximus-z790-hero-wifi-6e-lga-1700-intel-13th12th-gen?path=33",
       "imageUrl": "https://elbadrgroupeg.store/image/cache/catalog/Asus/zFvaJtAcTM6Xg4kk13KmdVKjqzUm1g8wT-250x250w.jpg.webp",
       "specs": {
         "template": "opencart",
@@ -10751,7 +10751,7 @@
       "priceIsPlaceholder": false,
       "originalPriceEgp": null,
       "stockStatus": "out_of_stock",
-      "productUrl": "https://elbadrgroupeg.store/asus-rog-strix-b650e-f-gaming-wifi-socket-am5-lga-1718-ryzen-7000-gaming-motherboard-12-2-power-stages-ddr5-three-m-2-slots-pcie-5-0-wifi-6e-2-5g-lan-usb-3-2-gen-2x2-type-c-port-aura-sync-rgbc?path=33",
+      "productUrl": "https://elbadrgroupeg.store/asus-rog-strix-b650e-f-gaming-wifi-socket-am5-lga-1718-ryzen?path=33",
       "imageUrl": "https://elbadrgroupeg.store/image/cache/catalog/Asus/jGx9pYj9KbedE4npQ0giIPI9lEe-250x250.jpg.webp",
       "specs": {
         "template": "opencart",
@@ -11103,7 +11103,7 @@
       "priceIsPlaceholder": false,
       "originalPriceEgp": null,
       "stockStatus": "out_of_stock",
-      "productUrl": "https://elbadrgroupeg.store/asus-rog-strix-z790-e-gaming-wifi-6e-lga-1700-intel-12th13th-gen-atx-gaming-motherboard-pcie-5-0-ddr5-181-power-stages-2-5gb-lan-bluetooth-5-2-thunderbolt-4-support-up-to-5xm-2-1xpcie-5-0-m-2-front-panel-usb-3-2-gen-2x2-type-c?path=33",
+      "productUrl": "https://elbadrgroupeg.store/asus-rog-strix-z790-e-gaming-wifi-6e-lga-1700-intel-12th13th?path=33",
       "imageUrl": "https://elbadrgroupeg.store/image/cache/catalog/Asus/33UYEJqYga0w2wScaHClLex7aFRjjU-250x250.png.webp",
       "specs": {
         "template": "opencart",
@@ -11135,7 +11135,7 @@
       "priceIsPlaceholder": false,
       "originalPriceEgp": null,
       "stockStatus": "out_of_stock",
-      "productUrl": "https://elbadrgroupeg.store/asus-rog-strix-z790-f-gaming-wifi-lga-1700-atx-gaming-motherboard-16-1-power-stages-ddr5-four-m-2-slots-pcie-5-0-wifi-6e-usb-3-2-gen-2x2-type-c-with-pd-3-0-up-to-30w?path=33",
+      "productUrl": "https://elbadrgroupeg.store/asus-rog-strix-z790-f-gaming-wifi-lga-1700-atx-gaming?path=33",
       "imageUrl": "https://elbadrgroupeg.store/image/cache/catalog/Asus/6elngNGiV3CGFCMew5OYq0qpNwT198w3m-250x250w.png.webp",
       "specs": {
         "template": "opencart",
@@ -11149,7 +11149,7 @@
       "category": "motherboard",
       "priceEgp": 16500,
       "priceIsPlaceholder": false,
-      "originalPriceEgp": 10400,
+      "originalPriceEgp": 8500,
       "stockStatus": "out_of_stock",
       "productUrl": "https://elbadrgroupeg.store/asus-rog-strix-z790-h-gaming-wifi-6e-lga-1700-atx?path=33",
       "imageUrl": "https://elbadrgroupeg.store/image/cache/catalog/Asus/BSAkXtEQbikp2379YpyaaDUkxu-250x250.png.webp",
@@ -11263,7 +11263,7 @@
       "priceIsPlaceholder": false,
       "originalPriceEgp": null,
       "stockStatus": "out_of_stock",
-      "productUrl": "https://elbadrgroupeg.store/asus-tuf-gaming-b450m-plus-ii-amd-b450-am4-micro-atx-gaming-motherboard-with-m-2-support-ai-noise-canceling-microphone-hdmi-dvi-d-usb-3-2-gen-2-type-a-usb-3-2-gen-1-type-a-and-type-c-aura-sync-rgb-lighting-support?path=33",
+      "productUrl": "https://elbadrgroupeg.store/asus-tuf-gaming-b450m-plus-ii-amd-b450-am4-micro-atx-gaming?path=33",
       "imageUrl": "https://elbadrgroupeg.store/image/cache/catalog/Asus/DaBXaZlrYRGaMYsjsZPxlCoCJWE5EP7ypv1CIcw2najujrEcrVB-250x250.png.webp",
       "specs": {
         "template": "opencart",
@@ -11311,7 +11311,7 @@
       "priceIsPlaceholder": false,
       "originalPriceEgp": null,
       "stockStatus": "out_of_stock",
-      "productUrl": "https://elbadrgroupeg.store/asus-tuf-gaming-b550m-plus-wifi-ii-amd-b550-ryzen-am4-matx-gaming-motherboard?path=33",
+      "productUrl": "https://elbadrgroupeg.store/asus-tuf-gaming-b550m-plus-wifi-ii-amd-b550-ryzen-am4-matx?path=33",
       "imageUrl": "https://elbadrgroupeg.store/image/cache/catalog/Asus/teaKPDBNpBsZ5BHFBjTkKlHKwXj78CAp7XA9ko-250x250.jpg.webp",
       "specs": {
         "template": "opencart",
@@ -11549,7 +11549,7 @@
       "category": "motherboard",
       "priceEgp": 11200,
       "priceIsPlaceholder": false,
-      "originalPriceEgp": 10400,
+      "originalPriceEgp": 8500,
       "stockStatus": "out_of_stock",
       "productUrl": "https://elbadrgroupeg.store/asus-tuf-gaming-b850m-plus-wifi?path=33",
       "imageUrl": "https://elbadrgroupeg.store/image/cache/catalog/Asus/qlVHRSIIoDJo2ViO1NK82iT7d6-250x250.png.webp",
@@ -11627,10 +11627,10 @@
       "externalId": "6288",
       "name": "ASUS TUF GAMING B860M-PLUS WIFI – 12+1+2+1 (80A) DrMOS, DDR5 8800+ MT/s (AEMP III), NPU Boost, PCIe 5.0, USB 20Gbps/10Gbps, WiFi 7, 2.5GbE, DIY Friendly, Aura Sync RGB",
       "category": "motherboard",
-      "priceEgp": 11000,
+      "priceEgp": 10999,
       "priceIsPlaceholder": false,
       "originalPriceEgp": null,
-      "stockStatus": "out_of_stock",
+      "stockStatus": "in_stock",
       "productUrl": "https://elbadrgroupeg.store/asus-tuf-gaming-b860m-plus-wifi?path=33",
       "imageUrl": "https://elbadrgroupeg.store/image/cache/catalog/Asus/2dYjdBOfL2GSp9TZVs7f2O3OTo3MnWBewssDsa3gIV-250x250.png.webp",
       "specs": {
@@ -11695,7 +11695,7 @@
       "priceIsPlaceholder": false,
       "originalPriceEgp": null,
       "stockStatus": "out_of_stock",
-      "productUrl": "https://elbadrgroupeg.store/asus-tuf-gaming-z790-plus-wifi-d4-lga-1700-intel-12th13th-gen-atx-gaming-motherboard?path=33",
+      "productUrl": "https://elbadrgroupeg.store/asus-tuf-gaming-z790-plus-wifi-d4-lga-1700-intel-12th13th-gen?path=33",
       "imageUrl": "https://elbadrgroupeg.store/image/cache/catalog/Asus/nK5OZ0NVqvyTYG7xG8RiaZaj6TsVQpVdCMb1imf5KGhubfuN-250x250w.jpg.webp",
       "specs": {
         "template": "opencart",
@@ -11755,10 +11755,10 @@
       "externalId": "6437",
       "name": "ASUS TUF GAMING Z890-PRO WIFI Motherboard – 16+1+2+1 Power Stages, AI Intelligence Suite, NPU Boost, DDR5 9066+ MT/s, PCIe 5.0, Thunderbolt™ 4, WiFi 7, DIY-Friendly Design, and Aura Sync RGB Lighting",
       "category": "motherboard",
-      "priceEgp": 15499,
+      "priceEgp": 16499,
       "priceIsPlaceholder": false,
-      "originalPriceEgp": 17000,
-      "stockStatus": "out_of_stock",
+      "originalPriceEgp": 17299,
+      "stockStatus": "in_stock",
       "productUrl": "https://elbadrgroupeg.store/asus-tuf-gaming-z890-pro-wifi-motherboard?path=33",
       "imageUrl": "https://elbadrgroupeg.store/image/cache/catalog/Asus/NKfctlRaI8CBQ7x2QE40W6p8EV-250x250.png.webp",
       "specs": {
@@ -11823,7 +11823,7 @@
       "priceIsPlaceholder": false,
       "originalPriceEgp": null,
       "stockStatus": "out_of_stock",
-      "productUrl": "https://elbadrgroupeg.store/darkflash-shadow-pwm-aluminum-cpu-cooler-led-addressable-rgb-motherboard-cooling-fan-for-intel-core-i7-i5-i3?path=62",
+      "productUrl": "https://elbadrgroupeg.store/darkflash-shadow-pwm-aluminum-cpu-cooler-led-addressable-rgb?path=62",
       "imageUrl": "https://elbadrgroupeg.store/image/cache/catalog/AE86_131805915666155934fk3sR4GveC-250x250w.jpg.webp",
       "specs": {
         "template": "opencart",
@@ -11919,7 +11919,7 @@
       "priceIsPlaceholder": false,
       "originalPriceEgp": null,
       "stockStatus": "out_of_stock",
-      "productUrl": "https://elbadrgroupeg.store/gigabyte-a620m-gaming-x-am5-lga-1718-amd-a620-m-atx-motherboard-ddr5-pcie-4-0-m-2-pcie-4-0-usb-3-2-gen1x2-type-c-realtek-1gbe-lan-q-flash-plus-pcie-ez-latch?path=33",
+      "productUrl": "https://elbadrgroupeg.store/gigabyte-a620m-gaming-x-am5-lga-1718-amd-a620-m-atx-motherboard?path=33",
       "imageUrl": "https://elbadrgroupeg.store/image/cache/catalog/Gigabyte/Mhdpbgy2yRjAUjaZKOEIs7bxAE-250x250.png.webp",
       "specs": {
         "template": "opencart",
@@ -11933,7 +11933,7 @@
       "category": "motherboard",
       "priceEgp": 4899,
       "priceIsPlaceholder": false,
-      "originalPriceEgp": null,
+      "originalPriceEgp": 8500,
       "stockStatus": "in_stock",
       "productUrl": "https://elbadrgroupeg.store/gigabyte-a620m-h?path=33",
       "imageUrl": "https://elbadrgroupeg.store/image/cache/catalog/Gigabyte/NiWTSGetxkDkE53KbosE8duPj8-250x250.png.webp",
@@ -11951,7 +11951,7 @@
       "priceIsPlaceholder": false,
       "originalPriceEgp": 7000,
       "stockStatus": "out_of_stock",
-      "productUrl": "https://elbadrgroupeg.store/gigabyte-b450-aorus-elite-v2-am4-amd-b450-sata-6gb-s-atx-amd-motherboard?path=33",
+      "productUrl": "https://elbadrgroupeg.store/gigabyte-b450-aorus-elite-v2-am4-amd-b450-sata-6gb-s-atx-amd?path=33",
       "imageUrl": "https://elbadrgroupeg.store/image/cache/catalog/Gigabyte/aR43oSUayVUpQCk605OYhQaleBNJPb5HYVuVyQd-250x250w.jpg.webp",
       "specs": {
         "template": "opencart",
@@ -11983,7 +11983,7 @@
       "priceIsPlaceholder": false,
       "originalPriceEgp": null,
       "stockStatus": "out_of_stock",
-      "productUrl": "https://elbadrgroupeg.store/gigabyte-b450m-k-am4-amd-b450-ddr4-motherboard-dual-channel-non-ecc-unbuffered-ddr4,-2-dimms,-pcie-gen3-x4-m.2-with-pcie-nvme-and-sata-mode-support?path=33",
+      "productUrl": "https://elbadrgroupeg.store/gigabyte-b450m-k-am4-amd-b450-ddr4-motherboard-dual-channel-non?path=33",
       "imageUrl": "https://elbadrgroupeg.store/image/cache/catalog/Gigabyte/qDemMhJlY8MWPUcl5biZpAuj7f-250x250.png.webp",
       "specs": {
         "template": "opencart",
@@ -12015,7 +12015,7 @@
       "priceIsPlaceholder": false,
       "originalPriceEgp": null,
       "stockStatus": "out_of_stock",
-      "productUrl": "https://elbadrgroupeg.store/gigabyte-b550-aorus-elite-ax-v2-atx-am4-amd-b550-motherboard-wifi-6e-2-5gb-lan-pcie4?path=33",
+      "productUrl": "https://elbadrgroupeg.store/gigabyte-b550-aorus-elite-ax-v2-atx-am4-amd-b550-motherboard?path=33",
       "imageUrl": "https://elbadrgroupeg.store/image/cache/catalog/Gigabyte/GNlmWRxz33t6ESXwaRERsdAbVH-250x250.png.webp",
       "specs": {
         "template": "opencart",
@@ -12031,7 +12031,7 @@
       "priceIsPlaceholder": false,
       "originalPriceEgp": null,
       "stockStatus": "out_of_stock",
-      "productUrl": "https://elbadrgroupeg.store/gigabyte-b550-aorus-elite-v2-am4-amd-b550-atx-motherboard-with-dual-m-2-sata-6gb-s-usb-3-2-gen-2-2-5-gbe-lan-pcie-4-0?path=33",
+      "productUrl": "https://elbadrgroupeg.store/gigabyte-b550-aorus-elite-v2-am4-amd-b550-atx-motherboard-with?path=33",
       "imageUrl": "https://elbadrgroupeg.store/image/cache/catalog/Gigabyte/Nc7vGcLBxo2SEDZLtgrFSIFkMbxV7zSyak-250x250.png.webp",
       "specs": {
         "template": "opencart",
@@ -12095,7 +12095,7 @@
       "priceIsPlaceholder": false,
       "originalPriceEgp": null,
       "stockStatus": "out_of_stock",
-      "productUrl": "https://elbadrgroupeg.store/gigabyte-b550-vision-d-am4-amd-b550-atx-motherboard-with-dual-m-2-sata-6gb-s-dual-usb-3-2-type-c-with-titan-ridge-wifi-6-dual-intel-gbe-lan-pcie-4-0?path=33",
+      "productUrl": "https://elbadrgroupeg.store/gigabyte-b550-vision-d-am4-amd-b550-atx-motherboard-with-dual-m?path=33",
       "imageUrl": "https://elbadrgroupeg.store/image/cache/catalog/Gigabyte/HSsIjZzxrUEw1l8eD6grDeqexYk-250x250.png.webp",
       "specs": {
         "template": "opencart",
@@ -12159,7 +12159,7 @@
       "priceIsPlaceholder": false,
       "originalPriceEgp": null,
       "stockStatus": "out_of_stock",
-      "productUrl": "https://elbadrgroupeg.store/gigabyte-b550m-s2h-amd-b550-ultra-durable-motherboard-with-pure-digital-vrm-solution-gigabyte-gaming-lan-with-bandwidth-management-pcie-4-0-3-0-x4-m-2-rgb-fusion-2-0-smart-fan-5-q-flash-plus-anti-sulfur-resistors-design?path=33",
+      "productUrl": "https://elbadrgroupeg.store/gigabyte-b550m-s2h-amd-b550-ultra-durable-motherboard-with-pure?path=33",
       "imageUrl": "https://elbadrgroupeg.store/image/cache/catalog/Gigabyte/swhUWlha4zsPPsfCWPPl8MMFIUuSnlCjrZK-250x250.png.webp",
       "specs": {
         "template": "opencart",
@@ -12191,7 +12191,7 @@
       "priceIsPlaceholder": false,
       "originalPriceEgp": null,
       "stockStatus": "out_of_stock",
-      "productUrl": "https://elbadrgroupeg.store/gigabyte-b650-aorus-elite-ax-am5-lga-1718-amd-atx-motherboard-ddr5-m-2-pcie-5-0-usb-3-2-gen2x2-type-c-wifi-6e-2-5gbe-lan-q-flash-plus-ez-latch?path=33",
+      "productUrl": "https://elbadrgroupeg.store/gigabyte-b650-aorus-elite-ax-am5-lga-1718-amd-atx-motherboard?path=33",
       "imageUrl": "https://elbadrgroupeg.store/image/cache/catalog/Gigabyte/6DMkDPrzafTK9qDjHxhxq7dSV6-250x250.png.webp",
       "specs": {
         "template": "opencart",
@@ -12223,7 +12223,7 @@
       "priceIsPlaceholder": false,
       "originalPriceEgp": null,
       "stockStatus": "out_of_stock",
-      "productUrl": "https://elbadrgroupeg.store/gigabyte-b650-aorus-elite-ax-v2-am5-lga-1718-amd-b650-atx-motherboard?path=33",
+      "productUrl": "https://elbadrgroupeg.store/gigabyte-b650-aorus-elite-ax-v2-am5-lga-1718-amd-b650-atx?path=33",
       "imageUrl": "https://elbadrgroupeg.store/image/cache/catalog/Gigabyte/EpFSs3V8xNoz199ldQT9GWD2q0-250x250.png.webp",
       "specs": {
         "template": "opencart",
@@ -12239,7 +12239,7 @@
       "priceIsPlaceholder": false,
       "originalPriceEgp": 18500,
       "stockStatus": "out_of_stock",
-      "productUrl": "https://elbadrgroupeg.store/gigabyte-b650-aorus-pro-ax-am5-lga-1718-amd-b650-atx-motherboard-ddr5-usb-3-2-gen2x2-type-c-wifi-6e-intel-2-5gbe-lan-q-flash-plus-ez-latch?path=33",
+      "productUrl": "https://elbadrgroupeg.store/gigabyte-b650-aorus-pro-ax-am5-lga-1718-amd-b650-atx?path=33",
       "imageUrl": "https://elbadrgroupeg.store/image/cache/catalog/Gigabyte/RPygW9goPhukiCGAq3MCvsnpJVVWIbC-250x250.png.webp",
       "specs": {
         "template": "opencart",
@@ -12271,7 +12271,7 @@
       "priceIsPlaceholder": false,
       "originalPriceEgp": null,
       "stockStatus": "out_of_stock",
-      "productUrl": "https://elbadrgroupeg.store/gigabyte-b650-gaming-x-ax-am5-lga-1718-amd-b650-atx-motherboard-ddr5-pcie-4-0-m-2-pcie-4-0-usb-3-2-gen2x2-type-c-amd-wi-fi-6e-realtek-2-5gbe-lan?path=33",
+      "productUrl": "https://elbadrgroupeg.store/gigabyte-b650-gaming-x-ax-am5-lga-1718-amd-b650-atx-motherboard?path=33",
       "imageUrl": "https://elbadrgroupeg.store/image/cache/catalog/Gigabyte/97KkDzwJJ5vghyKFarw2NjmoG0TLPm1-250x250.png.webp",
       "specs": {
         "template": "opencart",
@@ -12287,7 +12287,7 @@
       "priceIsPlaceholder": false,
       "originalPriceEgp": null,
       "stockStatus": "out_of_stock",
-      "productUrl": "https://elbadrgroupeg.store/gigabyte-b650e-aorus-master-am5-lga-1718-atx-ddr5-motherboard-quad-m.2,-pcie-5.0,-usb-3.2-gen2x2-type-c,-amd-wifi-6e,-intel-2.5gbe-lan,-q-flash-plus,-ez-latch-plus?path=33",
+      "productUrl": "https://elbadrgroupeg.store/gigabyte-b650e-aorus-master-am5-lga-1718-atx-ddr5-motherboard?path=33",
       "imageUrl": "https://elbadrgroupeg.store/image/cache/catalog/Gigabyte/2lQxt6AvB8EAifnhT3pCPK9VnI-250x250.png.webp",
       "specs": {
         "template": "opencart",
@@ -12335,7 +12335,7 @@
       "priceIsPlaceholder": false,
       "originalPriceEgp": null,
       "stockStatus": "out_of_stock",
-      "productUrl": "https://elbadrgroupeg.store/gigabyte-b650m-aorus-elite-ax-am5-lga-1718-amd-b650-m-atx-motherboard-ddr5-2-m-2-pcie-5-0-usb-3-2-gen2x2-type-c-intel-2-5gbe-lan-q-flash-plus-ez-latch?path=33",
+      "productUrl": "https://elbadrgroupeg.store/gigabyte-b650m-aorus-elite-ax-am5-lga-1718-amd-b650-m-atx?path=33",
       "imageUrl": "https://elbadrgroupeg.store/image/cache/catalog/Gigabyte/CvxDEUdhuwhdZeHl6fj019vMFh-250x250.png.webp",
       "specs": {
         "template": "opencart",
@@ -12527,7 +12527,7 @@
       "priceIsPlaceholder": false,
       "originalPriceEgp": null,
       "stockStatus": "out_of_stock",
-      "productUrl": "https://elbadrgroupeg.store/gigabyte-b760-gaming-x-gen5-atx-motherboard-intel-lga1700-ddr5-pcie5-nvme-usb3?path=33",
+      "productUrl": "https://elbadrgroupeg.store/gigabyte-b760-gaming-x-gen5-atx-motherboard-intel-lga1700-ddr5?path=33",
       "imageUrl": "https://elbadrgroupeg.store/image/cache/catalog/Gigabyte/AbALDe8Rhek8RdSRIWzFZE7Zdf-250x250.png.webp",
       "specs": {
         "template": "opencart",
@@ -12543,7 +12543,7 @@
       "priceIsPlaceholder": false,
       "originalPriceEgp": null,
       "stockStatus": "out_of_stock",
-      "productUrl": "https://elbadrgroupeg.store/gigabyte-b760-gaming-x-wifi6e-gen5-atx-motherboard-intel-lga1700-ddr5-pcie5-nvme-usb3-wifi6e?path=33",
+      "productUrl": "https://elbadrgroupeg.store/gigabyte-b760-gaming-x-wifi6e-gen5-atx-motherboard-intel?path=33",
       "imageUrl": "https://elbadrgroupeg.store/image/cache/catalog/Gigabyte/al6ff04AAPsG0nv2P4UhoQbTjh-250x250.png.webp",
       "specs": {
         "template": "opencart",
@@ -12607,7 +12607,7 @@
       "priceIsPlaceholder": false,
       "originalPriceEgp": null,
       "stockStatus": "out_of_stock",
-      "productUrl": "https://elbadrgroupeg.store/gigabyte-b760m-ds3h-ddr5-lga-1700-atx-motherboard-integrated-realtek-7.1-channel-audio-chip,2.5gbe-network-card,-pci-e-4.0,-pci-e-3.0,-usb-3.2?path=33",
+      "productUrl": "https://elbadrgroupeg.store/gigabyte-b760m-ds3h-ddr5-lga-1700-atx-motherboard-integrated?path=33",
       "imageUrl": "https://elbadrgroupeg.store/image/cache/catalog/Gigabyte/lfdL6kyf5QC8zVyWbfvsT5LWQ1tYMCrPS-250x250.jpg.webp",
       "specs": {
         "template": "opencart",
@@ -13311,7 +13311,7 @@
       "priceIsPlaceholder": false,
       "originalPriceEgp": null,
       "stockStatus": "out_of_stock",
-      "productUrl": "https://elbadrgroupeg.store/gigabyte-x670e-aorus-master-am5-lga-1718-amd-x670e-eatx-motherboard-ddr5-quad-m-2-pcie-5-0-usb-3-2-gen2x2-type-c-intel-wifi-6e-intel-2-5gbe-lan-q-flash-plus-ez-latch-plus?path=33",
+      "productUrl": "https://elbadrgroupeg.store/gigabyte-x670e-aorus-master-am5-lga-1718-amd-x670e-eatx?path=33",
       "imageUrl": "https://elbadrgroupeg.store/image/cache/catalog/Gigabyte/iIld2efdl76vvyLLY3HyOov346-250x250.png.webp",
       "specs": {
         "template": "opencart",
@@ -13327,7 +13327,7 @@
       "priceIsPlaceholder": false,
       "originalPriceEgp": null,
       "stockStatus": "out_of_stock",
-      "productUrl": "https://elbadrgroupeg.store/gigabyte-x870-aorus-elite-wifi7-amd-am5-lga-1718-motherboard,-atx,-ddr5,-4x-m.2,-pcie-5.0,-usb4,-wifi7,-2.5gbe-lan,-ez-latch?path=33",
+      "productUrl": "https://elbadrgroupeg.store/gigabyte-x870-aorus-elite-wifi7-amd-am5-lga-1718-motherboard?path=33",
       "imageUrl": "https://elbadrgroupeg.store/image/cache/catalog/Gigabyte/7aD33DYHfaXI2Vr7AwG0eN8I2L-250x250.png.webp",
       "specs": {
         "template": "opencart",
@@ -13567,7 +13567,7 @@
       "priceIsPlaceholder": false,
       "originalPriceEgp": null,
       "stockStatus": "out_of_stock",
-      "productUrl": "https://elbadrgroupeg.store/gigabyte-z790-aorus-elite-ax-ddr4-lga-1700-intel-z790-atx-motherboard-with-ddr4-quad-m-2-pcie-5-0-usb-3-2-gen2x2-type-c-intel-wi-fi-6e-2-5gbe-lan-q-flash-plus-ez-latch-plus?path=33",
+      "productUrl": "https://elbadrgroupeg.store/gigabyte-z790-aorus-elite-ax-ddr4-lga-1700-intel-z790-atx?path=33",
       "imageUrl": "https://elbadrgroupeg.store/image/cache/catalog/Gigabyte/aDMBmQdWixMrUmiVDqyCcwMFVHzht-250x250.jpg.webp",
       "specs": {
         "template": "opencart",
@@ -13583,7 +13583,7 @@
       "priceIsPlaceholder": false,
       "originalPriceEgp": 19000,
       "stockStatus": "out_of_stock",
-      "productUrl": "https://elbadrgroupeg.store/gigabyte-z790-aorus-elite-ax-lga-1700-intel-z790-atx-motherboard-with-ddr5-quad-m-2-pcie-5-0-usb-3-2-gen2x2-type-c-intel-wifi-6e-2-5gbe-lan-q-flash-plus-pcie-ez-latch?path=33",
+      "productUrl": "https://elbadrgroupeg.store/gigabyte-z790-aorus-elite-ax-lga-1700-intel-z790-atx?path=33",
       "imageUrl": "https://elbadrgroupeg.store/image/cache/catalog/Gigabyte/supRd4Qy0mi2mbhf48mYU0KMcASqJQHfoC5DDq-250x250w.jpg.webp",
       "specs": {
         "template": "opencart",
@@ -13599,7 +13599,7 @@
       "priceIsPlaceholder": false,
       "originalPriceEgp": null,
       "stockStatus": "out_of_stock",
-      "productUrl": "https://elbadrgroupeg.store/gigabyte-z790-aorus-elite-ddr4-lga-1700-intel-z790-atx-motherboard?path=33",
+      "productUrl": "https://elbadrgroupeg.store/gigabyte-z790-aorus-elite-ddr4-lga-1700-intel-z790-atx?path=33",
       "imageUrl": "https://elbadrgroupeg.store/image/cache/catalog/Gigabyte/4Iwum1Ivw4QigloKZhMTi2A5EO0Oek9wEgPoSqHWZPQHuYmbm-250x250.png.webp",
       "specs": {
         "template": "opencart",
@@ -13647,7 +13647,7 @@
       "priceIsPlaceholder": false,
       "originalPriceEgp": null,
       "stockStatus": "out_of_stock",
-      "productUrl": "https://elbadrgroupeg.store/gigabyte-z790-aorus-master-lga-1700-intel-z790-eatx-motherboard-with-ddr5-5*-m-2-pcie-5-0-usb-3-2-gen2x2-type-c-intel-wifi-6e-marvell-aqtion-10gbe-lan-q-flash-plus-ez-latch-plus?path=33",
+      "productUrl": "https://elbadrgroupeg.store/gigabyte-z790-aorus-master-lga-1700-intel-z790-eatx-motherboard?path=33",
       "imageUrl": "https://elbadrgroupeg.store/image/cache/catalog/Gigabyte/I6By1o2FcvmzGbzdSVGXjdJmthQRs-250x250.jpg.webp",
       "specs": {
         "template": "opencart",
@@ -13663,7 +13663,7 @@
       "priceIsPlaceholder": false,
       "originalPriceEgp": null,
       "stockStatus": "out_of_stock",
-      "productUrl": "https://elbadrgroupeg.store/gigabyte-z790-aorus-master-x-lga-1700-ddr5-motherboard-5*m.2,-pcie-5.0,-usb-3.2-type-c,-wi-fi-7,-10gbe-lan,-q-flash-plus,-ez-latch-plus?path=33",
+      "productUrl": "https://elbadrgroupeg.store/gigabyte-z790-aorus-master-x-lga-1700-ddr5-motherboard-5-m-2?path=33",
       "imageUrl": "https://elbadrgroupeg.store/image/cache/catalog/Gigabyte/3NCsj7N5jGhdISItSc25Eo1irf-250x250.png.webp",
       "specs": {
         "template": "opencart",
@@ -13679,7 +13679,7 @@
       "priceIsPlaceholder": false,
       "originalPriceEgp": null,
       "stockStatus": "out_of_stock",
-      "productUrl": "https://elbadrgroupeg.store/gigabyte-z790-aorus-pro-x-lga-1700-atx-ddr5-motherboard-5*-m.2,-pcie-5.0,-usb-3.2-type-c,-wi-fi-7,-5gbe-lan,-q-flash-plus,-ez-latch-plus?path=33",
+      "productUrl": "https://elbadrgroupeg.store/gigabyte-z790-aorus-pro-x-lga-1700-atx-ddr5-motherboard-5-m-2?path=33",
       "imageUrl": "https://elbadrgroupeg.store/image/cache/catalog/Gigabyte/wKy1L0zzm3VXZtzKZ0Z8ClUtm1-250x250.png.webp",
       "specs": {
         "template": "opencart",
@@ -13695,7 +13695,7 @@
       "priceIsPlaceholder": false,
       "originalPriceEgp": null,
       "stockStatus": "out_of_stock",
-      "productUrl": "https://elbadrgroupeg.store/gigabyte-z790-aorus-xtreme-x-lga-1700-ddr5-motherboard-5*m.2,-pcie-5.0,-usb-3.2-type-c,-wi-fi-7,-10gbe-lan,-q-flash-plus,-ez-latch-plus?path=33",
+      "productUrl": "https://elbadrgroupeg.store/gigabyte-z790-aorus-xtreme-x-lga-1700-ddr5-motherboard-5-m-2?path=33",
       "imageUrl": "https://elbadrgroupeg.store/image/cache/catalog/Gigabyte/0pc0g3yF73woAgiZX1Rz20tefY-250x250.png.webp",
       "specs": {
         "template": "opencart",
@@ -13759,7 +13759,7 @@
       "priceIsPlaceholder": false,
       "originalPriceEgp": null,
       "stockStatus": "out_of_stock",
-      "productUrl": "https://elbadrgroupeg.store/gigabyte-z790-eagle-ax-lga-1700-intel-z790-atx-motherboard-with-ddr5,-m.2?path=33",
+      "productUrl": "https://elbadrgroupeg.store/gigabyte-z790-eagle-ax-lga-1700-intel-z790-atx-motherboard-with?path=33",
       "imageUrl": "https://elbadrgroupeg.store/image/cache/catalog/Gigabyte/lgX2QUZIFlhYBmXYCf00uADmf0-250x250.png.webp",
       "specs": {
         "template": "opencart",
@@ -13775,7 +13775,7 @@
       "priceIsPlaceholder": false,
       "originalPriceEgp": null,
       "stockStatus": "out_of_stock",
-      "productUrl": "https://elbadrgroupeg.store/gigabyte-z790-gaming-x-ax-lga-1700-atx-motherboard-ddr5-m-2-pcie-5-0-usb-3-2-gen2x2-type-c-intel-wi-fi-6e-2-5gbe-lan-q-flash-plus-ez-latch-plus?path=33",
+      "productUrl": "https://elbadrgroupeg.store/gigabyte-z790-gaming-x-ax-lga-1700-atx-motherboard-ddr5-m-2?path=33",
       "imageUrl": "https://elbadrgroupeg.store/image/cache/catalog/Gigabyte/AVsgLq8wtpcPY8wmK9ZNKWTChd-250x250.png.webp",
       "specs": {
         "template": "opencart",
@@ -13791,7 +13791,7 @@
       "priceIsPlaceholder": false,
       "originalPriceEgp": null,
       "stockStatus": "out_of_stock",
-      "productUrl": "https://elbadrgroupeg.store/gigabyte-z790-ud-ac-lga-1700-atx-ddr5-motherboard-triple-m.2,-pcie-5.0,-usb-3.2-gen2x2-type-c,-intel-wi-fi,-2.5gbe-lan,-pcie-ez-latch,-multi-key?path=33",
+      "productUrl": "https://elbadrgroupeg.store/gigabyte-z790-ud-ac-lga-1700-atx-ddr5-motherboard-triple-m-2?path=33",
       "imageUrl": "https://elbadrgroupeg.store/image/cache/catalog/Gigabyte/UKGJoFHSndekqdEKzPHXfGupLT-250x250.png.webp",
       "specs": {
         "template": "opencart",
@@ -14031,7 +14031,7 @@
       "priceIsPlaceholder": false,
       "originalPriceEgp": null,
       "stockStatus": "out_of_stock",
-      "productUrl": "https://elbadrgroupeg.store/msi-b450-tomahawk-max-ii-am4-amd-b450-sata-6gb-s-atx-amd-motherboard?path=33",
+      "productUrl": "https://elbadrgroupeg.store/msi-b450-tomahawk-max-ii-am4-amd-b450-sata-6gb-s-atx-amd?path=33",
       "imageUrl": "https://elbadrgroupeg.store/image/cache/catalog/msi/LAjuGEvQf9fzpYL6ayQMTrtRqJr5imHxxzT4lww-250x250w.jpg.webp",
       "specs": {
         "template": "opencart",
@@ -14045,7 +14045,7 @@
       "category": "motherboard",
       "priceEgp": 3850,
       "priceIsPlaceholder": false,
-      "originalPriceEgp": 10400,
+      "originalPriceEgp": 8500,
       "stockStatus": "out_of_stock",
       "productUrl": "https://elbadrgroupeg.store/msi-b450m-pro-vdh-am4-amd-max?path=33",
       "imageUrl": "https://elbadrgroupeg.store/image/cache/catalog/13-144-197-V10-250x250w.jpg.webp",
@@ -14287,7 +14287,7 @@
       "priceIsPlaceholder": false,
       "originalPriceEgp": null,
       "stockStatus": "out_of_stock",
-      "productUrl": "https://elbadrgroupeg.store/msi-mag-b550-tomahawk-am4-amd-b550-sata-6gb-s-atx-amd-motherboard?path=33",
+      "productUrl": "https://elbadrgroupeg.store/msi-mag-b550-tomahawk-am4-amd-b550-sata-6gb-s-atx-amd?path=33",
       "imageUrl": "https://elbadrgroupeg.store/image/cache/catalog/msi/0BL40zcxXQkS8MoB5jhZxQv8uJbq33XydM5ZeK2hS9ebkKdjpSWUMpXCidSPLsb-250x250w.png.webp",
       "specs": {
         "template": "opencart",
@@ -14335,7 +14335,7 @@
       "priceIsPlaceholder": false,
       "originalPriceEgp": null,
       "stockStatus": "out_of_stock",
-      "productUrl": "https://elbadrgroupeg.store/msi-mag-b760-tomahawk-wifi-ddr4-motherboard-atx-supports-intel-12th-and-13th-gen-core-processors-lga-1700-75a-drmos-vrm-ddr4-memory-boost-5333mhz-oc-pcie-5-0-x16-m-2-gen4-wi-fi-6e?path=33",
+      "productUrl": "https://elbadrgroupeg.store/msi-mag-b760-tomahawk-wifi-ddr4-motherboard-atx-supports-intel?path=33",
       "imageUrl": "https://elbadrgroupeg.store/image/cache/catalog/msi/Md21yOgOPefsCSuomayC3bFf0T-250x250.png.webp",
       "specs": {
         "template": "opencart",
@@ -14383,7 +14383,7 @@
       "priceIsPlaceholder": false,
       "originalPriceEgp": null,
       "stockStatus": "out_of_stock",
-      "productUrl": "https://elbadrgroupeg.store/msi-mag-b760m-mortar-wifi-motherboard-micro-atx-supports-intel-12th-13th-gen-core-processors-lga-1700-75a-drmos-vrm-ddr5-memory-boost-7000mhz-oc-pcie-5-0-x16-m-2-gen4-wi-fi-6e?path=33",
+      "productUrl": "https://elbadrgroupeg.store/msi-mag-b760m-mortar-wifi-motherboard-micro-atx-supports-intel?path=33",
       "imageUrl": "https://elbadrgroupeg.store/image/cache/catalog/msi/XmUTUw9H9D7QMRfJZnxTZwrMSWCRZ5X-250x250.PNG.webp",
       "specs": {
         "template": "opencart",
@@ -14527,7 +14527,7 @@
       "priceIsPlaceholder": false,
       "originalPriceEgp": null,
       "stockStatus": "out_of_stock",
-      "productUrl": "https://elbadrgroupeg.store/msi-mag-z790-tomahawk-wifi-ddr4-motherboard-atx-supports-intel-12th-and-13th-gen-core-processors-lga-1700-90a-sps-vrm-ddr4-memory-boost-5333mhz-oc-pcie-5-0-and-4-0-x16-4-x-m-2-gen4-wi-fi-6e?path=33",
+      "productUrl": "https://elbadrgroupeg.store/msi-mag-z790-tomahawk-wifi-ddr4-motherboard-atx-supports-intel?path=33",
       "imageUrl": "https://elbadrgroupeg.store/image/cache/catalog/msi/gw1NDnwOteqb1VMFQE2oBzvq3t-250x250.png.webp",
       "specs": {
         "template": "opencart",
@@ -14703,7 +14703,7 @@
       "priceIsPlaceholder": false,
       "originalPriceEgp": null,
       "stockStatus": "out_of_stock",
-      "productUrl": "https://elbadrgroupeg.store/msi-pro-a620m-e-proseries-motherboard-amd-am5,-ddr5,-pcie-4.0,-sata-6gb-s,-m.2,-usb-3.2-gen-1,-gbps-lan,-dvi-hdmi,-matx?path=33",
+      "productUrl": "https://elbadrgroupeg.store/msi-pro-a620m-e-proseries-motherboard-amd-am5-ddr5-pcie-4-0?path=33",
       "imageUrl": "https://elbadrgroupeg.store/image/cache/catalog/MSI/czwpgEkljnu5Mm85FrbanaIKFT-250x250.png.webp",
       "specs": {
         "template": "opencart",
@@ -14719,7 +14719,7 @@
       "priceIsPlaceholder": false,
       "originalPriceEgp": null,
       "stockStatus": "out_of_stock",
-      "productUrl": "https://elbadrgroupeg.store/msi-pro-b550m-pro-vdh-wifi-am4-amd-b550-sata-6gb-s-micro-atx-amd-motherboard?path=33",
+      "productUrl": "https://elbadrgroupeg.store/msi-pro-b550m-pro-vdh-wifi-am4-amd-b550-sata-6gb-s-micro-atx?path=33",
       "imageUrl": "https://elbadrgroupeg.store/image/cache/catalog/msi/RBF5pxrG7CYubxfX11H90WXsoxrVxWtvGWWQMfa-250x250w.jpg.webp",
       "specs": {
         "template": "opencart",
@@ -14767,7 +14767,7 @@
       "priceIsPlaceholder": false,
       "originalPriceEgp": null,
       "stockStatus": "out_of_stock",
-      "productUrl": "https://elbadrgroupeg.store/msi-pro-b760-p-wifi-ddr4-atx-motherboard-socket-lga-1700-ddr4-memory-boost-5333mhz-oc-pcie-4-0-x16-slot-m-2-gen4-slot-2-5g-lan-wi-fi-6e?path=33",
+      "productUrl": "https://elbadrgroupeg.store/msi-pro-b760-p-wifi-ddr4-atx-motherboard-socket-lga-1700-ddr4?path=33",
       "imageUrl": "https://elbadrgroupeg.store/image/cache/catalog/msi/Q7RGMH9dMFAiRKI6fXJrETfXKg-250x250.png.webp",
       "specs": {
         "template": "opencart",
@@ -14783,7 +14783,7 @@
       "priceIsPlaceholder": false,
       "originalPriceEgp": null,
       "stockStatus": "out_of_stock",
-      "productUrl": "https://elbadrgroupeg.store/msi-pro-b760-p-wifi-proseries-motherboard-supports-12th-13th-gen-intel-processors-lga-1700-ddr5-pcie-4-0-m-2-2-5gbps-lan-usb-3-2-gen2-wi-fi-6e-atx?path=33",
+      "productUrl": "https://elbadrgroupeg.store/msi-pro-b760-p-wifi-proseries-motherboard-supports-12th-13th?path=33",
       "imageUrl": "https://elbadrgroupeg.store/image/cache/catalog/msi/5zNRfavKT0F5VDGynbFmyKwXxEDpw3T-250x250.PNG.webp",
       "specs": {
         "template": "opencart",
@@ -15071,7 +15071,7 @@
       "priceIsPlaceholder": false,
       "originalPriceEgp": null,
       "stockStatus": "out_of_stock",
-      "productUrl": "https://elbadrgroupeg.store/msi-pro-trx40-pro-10g-strx4-amd-trx40-sata-6gb-s-atx-amd-motherboard?path=33",
+      "productUrl": "https://elbadrgroupeg.store/msi-pro-trx40-pro-10g-strx4-amd-trx40-sata-6gb-s-atx-amd?path=33",
       "imageUrl": "https://elbadrgroupeg.store/image/cache/catalog/msi/PCkD0aaRVpPdY4pPlDlCg3hKES0rTixVTWQSyjm-250x250w.jpg.webp",
       "specs": {
         "template": "opencart",
@@ -15087,7 +15087,7 @@
       "priceIsPlaceholder": false,
       "originalPriceEgp": null,
       "stockStatus": "out_of_stock",
-      "productUrl": "https://elbadrgroupeg.store/msi-pro-trx40-pro-wifi-strx4-amd-trx40-sata-6gb-s-atx-amd-motherboard?path=33",
+      "productUrl": "https://elbadrgroupeg.store/msi-pro-trx40-pro-wifi-strx4-amd-trx40-sata-6gb-s-atx-amd?path=33",
       "imageUrl": "https://elbadrgroupeg.store/image/cache/catalog/msi/o488lnPS6vBtIBfoTPPnmI4fxsvCEu8U5BHB5IN-250x250w.jpg.webp",
       "specs": {
         "template": "opencart",
@@ -15119,7 +15119,7 @@
       "priceIsPlaceholder": false,
       "originalPriceEgp": null,
       "stockStatus": "out_of_stock",
-      "productUrl": "https://elbadrgroupeg.store/msi-pro-z790-p-ddr4-lga-1700-intel-z790-sata-6gb-s-ddr4-atx-motherboard?path=33",
+      "productUrl": "https://elbadrgroupeg.store/msi-pro-z790-p-ddr4-lga-1700-intel-z790-sata-6gb-s-ddr4-atx?path=33",
       "imageUrl": "https://elbadrgroupeg.store/image/cache/catalog/msi/ZPwd6sbSQ4ehTTnW0Sd2zgDwIL2g4-250x250w.jpg.webp",
       "specs": {
         "template": "opencart",
@@ -15231,7 +15231,7 @@
       "priceIsPlaceholder": false,
       "originalPriceEgp": null,
       "stockStatus": "out_of_stock",
-      "productUrl": "https://elbadrgroupeg.store/thermaltake-view-51-snow-motherboard-sync-argb-e-atx-gaming-computer-enclosure-w-2-x-28mm-argb-fans-5v-rgb-motherboard-sync-5mm-black-rear-fan-pre-installed?path=25",
+      "productUrl": "https://elbadrgroupeg.store/thermaltake-view-51-snow-motherboard-sync-argb-e-atx-gaming?path=25",
       "imageUrl": "https://elbadrgroupeg.store/image/cache/catalog/thermaltake/oIuo9iZWEunC6niSVqel4gmlVaf0CoPGvYtKsSD-250x250w.jpg.webp",
       "specs": {
         "template": "opencart",
@@ -15311,7 +15311,7 @@
       "priceIsPlaceholder": false,
       "originalPriceEgp": null,
       "stockStatus": "out_of_stock",
-      "productUrl": "https://elbadrgroupeg.store/xigmatek-lamiya-atx-usb3-0x1usb2-0x2-front-left-tg-4pcs-cy120-fan-frontx3rearx1?path=25",
+      "productUrl": "https://elbadrgroupeg.store/xigmatek-lamiya-atx-usb3-0x1usb2-0x2-front-left-tg-4pcs-cy120?path=25",
       "imageUrl": "https://elbadrgroupeg.store/image/cache/catalog/XIGMATEK/6Sqd1rm3hM1D8vVkxdtWlW3qanIzW1cg0ri342vhA8FVAz-250x250.jpg.webp",
       "specs": {
         "template": "opencart",

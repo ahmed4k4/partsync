@@ -1,5 +1,5 @@
 {
-  "capturedAt": "2026-12-23T09:30:37.166Z",
+  "capturedAt": "2026-12-25T09:50:55.738Z",
   "source": "bootstrap subset of retailer_snapshot.json (6 cheapest in-stock listings per category)",
   "retailers": [
     "elbadr",
@@ -55,6 +55,22 @@
       }
     },
     {
+      "retailerId": "elbadr",
+      "externalId": "8024",
+      "name": "AMD Ryzen 3 4300G Tray – 4-Core 8-Thread Desktop CPU, 3.8 GHz Base / 4.0 GHz Boost, AM4 Socket, 65W TDP, Radeon Graphics (Tray Version)",
+      "category": "cpu",
+      "priceEgp": 4499,
+      "priceIsPlaceholder": false,
+      "originalPriceEgp": null,
+      "stockStatus": "in_stock",
+      "productUrl": "https://elbadrgroupeg.store/cpu/amd-ryzen-3-4300g-tray-4-core-am4-cpu",
+      "imageUrl": "https://elbadrgroupeg.store/image/cache/catalog/amd/pVRrLzhShfdCHLhzUETbK4dT4UK2LULYgdMOQszsy7LXLZZ-250x250.jpg.webp",
+      "specs": {
+        "template": "opencart",
+        "pageCategory": "cpu"
+      }
+    },
+    {
       "retailerId": "elnekhely",
       "externalId": "1742",
       "name": "AMD RYZEN 5 5500 ZEN3 4.2GHz",
@@ -81,22 +97,6 @@
       "stockStatus": "in_stock",
       "productUrl": "https://elbadrgroupeg.store/cpu/amd-ryzen-5-5500-ryzen-5-5000-mpk",
       "imageUrl": "https://elbadrgroupeg.store/image/cache/catalog/amd/CWy7ayJ2fmzdba7FVhL5FAGSJcebrq3FcwTdrbJ-250x250w.jpg.webp",
-      "specs": {
-        "template": "opencart",
-        "pageCategory": "cpu"
-      }
-    },
-    {
-      "retailerId": "elbadr",
-      "externalId": "8024",
-      "name": "AMD Ryzen 3 4300G Tray – 4-Core 8-Thread Desktop CPU, 3.8 GHz Base / 4.0 GHz Boost, AM4 Socket, 65W TDP, Radeon Graphics (Tray Version)",
-      "category": "cpu",
-      "priceEgp": 4650,
-      "priceIsPlaceholder": false,
-      "originalPriceEgp": null,
-      "stockStatus": "in_stock",
-      "productUrl": "https://elbadrgroupeg.store/cpu/amd-ryzen-3-4300g-tray-4-core-am4-cpu",
-      "imageUrl": "https://elbadrgroupeg.store/image/cache/catalog/amd/pVRrLzhShfdCHLhzUETbK4dT4UK2LULYgdMOQszsy7LXLZZ-250x250.jpg.webp",
       "specs": {
         "template": "opencart",
         "pageCategory": "cpu"
