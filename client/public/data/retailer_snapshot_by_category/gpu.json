@@ -1,5 +1,5 @@
 {
-  "capturedAt": "2026-12-25T09:50:55.738Z",
+  "capturedAt": "2026-12-27T09:46:49.692Z",
   "products": [
     {
       "retailerId": "alfrensia",
@@ -8970,6 +8970,22 @@
     },
     {
       "retailerId": "elbadr",
+      "externalId": "8168",
+      "name": "GIGABYTE GeForce RTX 5060 EAGLE OC ICE 8G GDDR7 Graphics Card – White (GV-N5060EAGLEOC ICE-8GD)",
+      "category": "gpu",
+      "priceEgp": 29899,
+      "priceIsPlaceholder": false,
+      "originalPriceEgp": null,
+      "stockStatus": "in_stock",
+      "productUrl": "https://elbadrgroupeg.store/gigabyte-geforce-rtx-5060-eagle-oc-ice-8g-gddr7-white?path=24",
+      "imageUrl": "https://elbadrgroupeg.store/image/cache/catalog/gigabyte/c6c93d912636b005-250x250.jpg.webp",
+      "specs": {
+        "template": "opencart",
+        "pageCategory": "gpu"
+      }
+    },
+    {
+      "retailerId": "elbadr",
       "externalId": "7094",
       "name": "GIGABYTE GeForce RTX 5060 GAMING OC 8G Graphics Card – 8GB GDDR7 Memory, 4608 CUDA Cores, PCIe 5.0 Interface, WINDFORCE Cooling System, HDMI 2.1 & DisplayPort 2.1 Outputs, High-Performance Overclocked GPU (GV-N5060GAMING OC-8GD)",
       "category": "gpu",
@@ -9295,7 +9311,7 @@
       "category": "gpu",
       "priceEgp": 9300,
       "priceIsPlaceholder": false,
-      "originalPriceEgp": 8500,
+      "originalPriceEgp": 7500,
       "stockStatus": "out_of_stock",
       "productUrl": "https://elbadrgroupeg.store/gigabyte-rtx-3050-oc-low-profile-6g?path=24",
       "imageUrl": "https://elbadrgroupeg.store/image/cache/catalog/Gigabyte/cjBINPXYsGHO8kfEYN1SOGtofO-250x250.png.webp",
@@ -9327,7 +9343,7 @@
       "category": "gpu",
       "priceEgp": 16000,
       "priceIsPlaceholder": false,
-      "originalPriceEgp": 8500,
+      "originalPriceEgp": 7500,
       "stockStatus": "out_of_stock",
       "productUrl": "https://elbadrgroupeg.store/gigabyte-rtx-3060-gaming-oc-12g-graphics-card-3-x-windforce?path=24",
       "imageUrl": "https://elbadrgroupeg.store/image/cache/catalog/Gigabyte/j1rM6SL67648uzSYqNyYjIDEqMoSf4CSyNGEVar-250x250w.jpg.webp",
@@ -9423,7 +9439,7 @@
       "category": "gpu",
       "priceEgp": 19499,
       "priceIsPlaceholder": false,
-      "originalPriceEgp": 8500,
+      "originalPriceEgp": 7500,
       "stockStatus": "in_stock",
       "productUrl": "https://elbadrgroupeg.store/msi-geforce-rtx-3050-ventus-2x-8g-oc-gddr6-pci-express-4-0-graphic-card?path=24",
       "imageUrl": "https://elbadrgroupeg.store/image/cache/catalog/msi/Ps8GqMzxue37gqrZdfSFuIeU6mDxZ-250x250w.png.webp",
@@ -10000,7 +10016,7 @@
       "priceEgp": 24500,
       "priceIsPlaceholder": false,
       "originalPriceEgp": null,
-      "stockStatus": "in_stock",
+      "stockStatus": "out_of_stock",
       "productUrl": "https://elbadrgroupeg.store/palit-geforce-rtx-5050-dual-8gb-gddr6?path=24",
       "imageUrl": "https://elbadrgroupeg.store/image/cache/catalog/Palit/G1KcL15JD8LQmOOPaAZI7WN3CV-250x250.png.webp",
       "specs": {

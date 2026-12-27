@@ -1,6 +1,21 @@
 {
-  "capturedAt": "2026-12-25T09:50:55.738Z",
+  "capturedAt": "2026-12-27T09:46:49.692Z",
   "products": [
+    {
+      "retailerId": "alfrensia",
+      "externalId": "aerocool-b312f-flow-tempered-glass-black-mini-tower-case-with-lux-550w-80-plus-bronze-power-supply-combo",
+      "name": "Aerocool B312F Flow Tempered Glass Black Mini Tower Case With LUX 550W 80 Plus Bronze Power Supply Combo",
+      "category": "case",
+      "priceEgp": 2749,
+      "originalPriceEgp": null,
+      "stockStatus": "unknown",
+      "productUrl": "https://alfrensia.com/en/product/aerocool-b312f-flow-tempered-glass-black-mini-tower-case-with-lux-550w-80-plus-bronze-power-supply-combo/",
+      "imageUrl": "https://alfrensia.com/wp-content/uploads/2026/07/Aerocool-B312F-Flow-Tempered-Glass-Black-Mini-Tower-Case.webp",
+      "specs": {
+        "template": "woocommerce-store-api",
+        "categorySource": "url"
+      }
+    },
     {
       "retailerId": "alfrensia",
       "externalId": "aerocool-b508a-argb-flow-lux-550w-80-plus-bronz-mid-tower-case",
@@ -858,21 +873,6 @@
     },
     {
       "retailerId": "alfrensia",
-      "externalId": "antec-df800-flux-argb-mid-tower-case-atom-b650-650w-80-plus-bronze-psu",
-      "name": "Antec DF800 FLUX ARGB Mid-Tower Case with Atom B650 650W 80 PLUS Bronze PSU",
-      "category": "case",
-      "priceEgp": 3899,
-      "originalPriceEgp": null,
-      "stockStatus": "unknown",
-      "productUrl": "https://alfrensia.com/en/product/antec-df800-flux-argb-mid-tower-case-atom-b650-650w-80-plus-bronze-psu/",
-      "imageUrl": "https://alfrensia.com/wp-content/uploads/2025/03/antec-df800-flux-official-main.jpg",
-      "specs": {
-        "template": "woocommerce-store-api",
-        "categorySource": "url"
-      }
-    },
-    {
-      "retailerId": "alfrensia",
       "externalId": "antec-flux-pro-argb-full-tower-case",
       "name": "Antec Flux Pro Full Tower Case",
       "category": "case",
@@ -1116,7 +1116,7 @@
       "externalId": "antec-vcx300-5-fan-120mm-argb-with-atom-v650-mid-tower-case",
       "name": "Antec VCX300 5 Fan 120mm ARGB With Atom V650 Mid Tower Case",
       "category": "case",
-      "priceEgp": 3238,
+      "priceEgp": 3300,
       "originalPriceEgp": null,
       "stockStatus": "unknown",
       "productUrl": "https://alfrensia.com/en/product/antec-vcx300-5-fan-120mm-argb-with-atom-v650-mid-tower-case/",
@@ -4053,6 +4053,21 @@
     },
     {
       "retailerId": "alfrensia",
+      "externalId": "darkflash-c365-dual-glass-black-mid-tower-case",
+      "name": "DarkFlash C365 E-ATX 330mm GPU 240mm Radiator 270 Degree Dual Glass Mid Tower Case With GP650 650W 80 Plus Bronze Power Supply And 3x CL70 ARGB Fans Combo",
+      "category": "case",
+      "priceEgp": 3448,
+      "originalPriceEgp": null,
+      "stockStatus": "unknown",
+      "productUrl": "https://alfrensia.com/en/product/darkflash-c365-dual-glass-black-mid-tower-case/",
+      "imageUrl": "https://alfrensia.com/wp-content/uploads/2026/07/darkFlash-C365-Dual-Glass-Black-Mid-Tower-Case.webp",
+      "specs": {
+        "template": "woocommerce-store-api",
+        "categorySource": "url"
+      }
+    },
+    {
+      "retailerId": "alfrensia",
       "externalId": "darkflash-c365-mesh-black-mid-tower-case",
       "name": "darkFlash C365 Mesh Black Mid Tower Case",
       "category": "case",
@@ -5156,21 +5171,6 @@
       "stockStatus": "unknown",
       "productUrl": "https://alfrensia.com/en/product/gamdias-aura-gc1-elite-argb-helios-e1-650w-mid-tower-case/",
       "imageUrl": "https://alfrensia.com/wp-content/uploads/2026/09/Gamdias-Aura-GC1-Elite-ARGB-Helios-E1-650W-Mid-Tower-Case.webp",
-      "specs": {
-        "template": "woocommerce-store-api",
-        "categorySource": "url"
-      }
-    },
-    {
-      "retailerId": "alfrensia",
-      "externalId": "gamdias-aura-gc1-elite-fixed-rgb-tempered-glass-white-mid-tower-case-combo-with-650w-80-plus-bronze-power-supply",
-      "name": "Gamdias Aura GC1 Elite Fixed RGB Tempered Glass White Mid Tower Case Combo with 650W 80 Plus Bronze Power Supply",
-      "category": "case",
-      "priceEgp": 3338,
-      "originalPriceEgp": null,
-      "stockStatus": "unknown",
-      "productUrl": "https://alfrensia.com/en/product/gamdias-aura-gc1-elite-fixed-rgb-tempered-glass-white-mid-tower-case-combo-with-650w-80-plus-bronze-power-supply/",
-      "imageUrl": "https://alfrensia.com/wp-content/uploads/2026/09/Gamdias-Aura-GC1-Elite-Fixed-RGB-Tempered-Glass-White-Mid-Tower-Case-Combo-with-650W-80-Plus-Bronze-Power-Supply.webp",
       "specs": {
         "template": "woocommerce-store-api",
         "categorySource": "url"
@@ -7923,21 +7923,6 @@
     },
     {
       "retailerId": "alfrensia",
-      "externalId": "redragon-g651-mid-tower-case-600w-power-supply",
-      "name": "Redragon G651 Mid-Tower PC Case with 600W Power Supply",
-      "category": "case",
-      "priceEgp": 3350,
-      "originalPriceEgp": null,
-      "stockStatus": "unknown",
-      "productUrl": "https://alfrensia.com/en/product/redragon-g651-mid-tower-case-600w-power-supply/",
-      "imageUrl": "https://alfrensia.com/wp-content/uploads/2026/10/1981710772197_.pic_.jpg",
-      "specs": {
-        "template": "woocommerce-store-api",
-        "categorySource": "url"
-      }
-    },
-    {
-      "retailerId": "alfrensia",
       "externalId": "redragon-gc608pro-mid-tower-pc-case",
       "name": "Redragon GC608PRO Mid-Tower PC Case",
       "category": "case",
@@ -9708,21 +9693,6 @@
     },
     {
       "retailerId": "alfrensia",
-      "externalId": "xigmatek-cloud-dgt-e-atx-gaming-case-7x-argb-pwm-fans-digital-lcd-valkyrie-850w-80-plus-bronze-atx-3-1-psu",
-      "name": "Xigmatek Cloud DGT E-ATX Gaming Case, 7x ARGB PWM Fans + Digital LCD + Valkyrie 850W PSU",
-      "category": "case",
-      "priceEgp": 5800,
-      "originalPriceEgp": null,
-      "stockStatus": "unknown",
-      "productUrl": "https://alfrensia.com/en/product/xigmatek-cloud-dgt-e-atx-gaming-case-7x-argb-pwm-fans-digital-lcd-valkyrie-850w-80-plus-bronze-atx-3-1-psu/",
-      "imageUrl": "https://alfrensia.com/wp-content/uploads/2026/12/Xigmatek-Cloud-DGT-E-ATX-Gaming-Case-7x-ARGB-PWM-Fans-Digital-LCD-Valkyrie-850W-PSU.webp",
-      "specs": {
-        "template": "woocommerce-store-api",
-        "categorySource": "url"
-      }
-    },
-    {
-      "retailerId": "alfrensia",
       "externalId": "xigmatek-cloud-m-dgt-3af-arctic-digital-lcd-3-fan-argb-pwm-btf-white-micro-tower-case",
       "name": "Xigmatek Cloud M DGT 3AF Arctic Digital LCD 3 Fan Argb PWM BTF White Micro Tower Case",
       "category": "case",
@@ -10683,21 +10653,6 @@
     },
     {
       "retailerId": "alfrensia",
-      "externalId": "xigmatek-osiris-btf-super-tower-case-with-4x-140mm-argb-fans-and-asgard-750w-80-plus-bronze-full-modular-power-supply-combo",
-      "name": "Xigmatek Osiris BTF Super Tower Case With 4x 140mm ARGB Fans And Asgard 750W 80 Plus Bronze Full Modular Power Supply Combo",
-      "category": "case",
-      "priceEgp": 4100,
-      "originalPriceEgp": 4500,
-      "stockStatus": "unknown",
-      "productUrl": "https://alfrensia.com/en/product/xigmatek-osiris-btf-super-tower-case-with-4x-140mm-argb-fans-and-asgard-750w-80-plus-bronze-full-modular-power-supply-combo/",
-      "imageUrl": "https://alfrensia.com/wp-content/uploads/2026/11/Xigmatek-Osiris-BTF-Super-Tower-Case-With-4x-140mm-ARGB-Fans-And-Asgard-750W-80-Plus-Bronze-Full-Modular-Power-Supply-Combo.webp",
-      "specs": {
-        "template": "woocommerce-store-api",
-        "categorySource": "url"
-      }
-    },
-    {
-      "retailerId": "alfrensia",
       "externalId": "xigmatek-osiris-ii-super-tower-case-with-4x-140mm-argb-btf-fans-and-valkyrie-750w-80-plus-bronze-atx-3-1-power-supply-combo",
       "name": "Xigmatek Osiris II Super Tower Case With 4x 140mm ARGB BTF Fans And Valkyrie 750W 80 Plus Bronze ATX 3.1 Power Supply Combo",
       "category": "case",
@@ -11006,6 +10961,21 @@
       "stockStatus": "unknown",
       "productUrl": "https://alfrensia.com/en/product/xigmatek-sky-m-frgb-3-fan-x-power-600w-80-white-micro-tower-case/",
       "imageUrl": "https://alfrensia.com/wp-content/uploads/2026/06/Xigmatek-Sky-M-FRGB-3-Fan-X-Power-600W-80-White-Micro-Tower-Case-2.webp",
+      "specs": {
+        "template": "woocommerce-store-api",
+        "categorySource": "url"
+      }
+    },
+    {
+      "retailerId": "alfrensia",
+      "externalId": "xigmatek-sky-m-ii-4-fan-frgb-micro-tower-case-with-x-power-600w-80-plus-white-power-supply-combo",
+      "name": "Xigmatek Sky M II 4 Fan FRGB Micro Tower Case With X-Power 600W 80 Plus White Power Supply Combo",
+      "category": "case",
+      "priceEgp": 2199,
+      "originalPriceEgp": null,
+      "stockStatus": "unknown",
+      "productUrl": "https://alfrensia.com/en/product/xigmatek-sky-m-ii-4-fan-frgb-micro-tower-case-with-x-power-600w-80-plus-white-power-supply-combo/",
+      "imageUrl": "https://alfrensia.com/wp-content/uploads/2026/10/Xigmatek-Sky-M-II-4-Fan-FRGB-Micro-Tower-Case-With-X-Power-600W-80-Plus-White-Power-Supply-Combo.webp",
       "specs": {
         "template": "woocommerce-store-api",
         "categorySource": "url"
@@ -11516,6 +11486,21 @@
       "stockStatus": "unknown",
       "productUrl": "https://alfrensia.com/en/product/xpg-invader-x-white-mid-tower-case/",
       "imageUrl": "https://alfrensia.com/wp-content/uploads/2025/01/Xpg-Invader-X-White-Mid-Tower-Case.jpg",
+      "specs": {
+        "template": "woocommerce-store-api",
+        "categorySource": "url"
+      }
+    },
+    {
+      "retailerId": "alfrensia",
+      "externalId": "xpg-invader-xe-4x-120mm-argb-tempered-glass-with-core-shift-ii-ve-850w-80-plus-gold-black-mid-tower-case",
+      "name": "XPG Invader XE 4x 120mm ARGB Tempered Glass With Core Shift II VE 850W 80+ Gold Black Mid Tower Case",
+      "category": "case",
+      "priceEgp": 5499,
+      "originalPriceEgp": 6500,
+      "stockStatus": "unknown",
+      "productUrl": "https://alfrensia.com/en/product/xpg-invader-xe-4x-120mm-argb-tempered-glass-with-core-shift-ii-ve-850w-80-plus-gold-black-mid-tower-case/",
+      "imageUrl": "https://alfrensia.com/wp-content/uploads/2026/12/6_XPG-INVADER-XE-01-Front-interior-RGB.webp",
       "specs": {
         "template": "woocommerce-store-api",
         "categorySource": "url"
@@ -14200,7 +14185,7 @@
       "category": "case",
       "priceEgp": 3300,
       "priceIsPlaceholder": false,
-      "originalPriceEgp": 8500,
+      "originalPriceEgp": 7500,
       "stockStatus": "out_of_stock",
       "productUrl": "https://elbadrgroupeg.store/cooler-master-masterbox-mb520-rgb-atx-mid-tower-psu-600w?path=25",
       "imageUrl": "https://elbadrgroupeg.store/image/cache/catalog/11-119-357-V15-250x250w.jpg.webp",
@@ -14952,7 +14937,7 @@
       "category": "case",
       "priceEgp": 4100,
       "priceIsPlaceholder": false,
-      "originalPriceEgp": 8500,
+      "originalPriceEgp": 7500,
       "stockStatus": "out_of_stock",
       "productUrl": "https://elbadrgroupeg.store/corsair-graphite-series-760t-full-tower-windowed-case-black?path=25",
       "imageUrl": "https://elbadrgroupeg.store/image/cache/catalog/760T_three_quarter_hero_up_blk-250x250h.png.webp",
@@ -15992,7 +15977,7 @@
       "category": "case",
       "priceEgp": 3750,
       "priceIsPlaceholder": false,
-      "originalPriceEgp": 8500,
+      "originalPriceEgp": 7500,
       "stockStatus": "out_of_stock",
       "productUrl": "https://elbadrgroupeg.store/gamdias-athena-p3-atx-case-tempered-glass?path=25",
       "imageUrl": "https://elbadrgroupeg.store/image/cache/catalog/GAMDIAS/3ItvxiXqyqJuAt0NTJ26Ut9gXC-250x250.png.webp",
@@ -16056,7 +16041,7 @@
       "category": "case",
       "priceEgp": 3000,
       "priceIsPlaceholder": false,
-      "originalPriceEgp": 8500,
+      "originalPriceEgp": 7500,
       "stockStatus": "out_of_stock",
       "productUrl": "https://elbadrgroupeg.store/gamdias-aura-gc1-elite-argb-mesh-mid-tower?path=25",
       "imageUrl": "https://elbadrgroupeg.store/image/cache/catalog/GAMDIAS/Vay5U6scrVOR8w1jDVqblD7yAA-250x250.png.webp",
@@ -17080,7 +17065,7 @@
       "category": "case",
       "priceEgp": 3500,
       "priceIsPlaceholder": false,
-      "originalPriceEgp": 8500,
+      "originalPriceEgp": 7500,
       "stockStatus": "out_of_stock",
       "productUrl": "https://elbadrgroupeg.store/lian-li-lancool-205-mesh-white-gaming-case?path=25",
       "imageUrl": "https://elbadrgroupeg.store/image/cache/catalog/Lian-Li/I8N9wqsIMP8d50QYDZQJiIQoV08UHmj7f84F3pXmoWMsPGks-250x250h.jpg.webp",
@@ -17288,7 +17273,7 @@
       "category": "case",
       "priceEgp": 7250,
       "priceIsPlaceholder": false,
-      "originalPriceEgp": 8500,
+      "originalPriceEgp": 7500,
       "stockStatus": "in_stock",
       "productUrl": "https://elbadrgroupeg.store/lian-li-lancool-iii-rgb-white?path=25",
       "imageUrl": "https://elbadrgroupeg.store/image/cache/catalog/Lian-Li/0Evyf44EOZ5JqaRZk0RJ9ge31B-250x250.png.webp",
