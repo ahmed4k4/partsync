@@ -1,5 +1,5 @@
 {
-  "capturedAt": "2026-12-27T09:46:49.692Z",
+  "capturedAt": "2026-12-29T10:23:47.418Z",
   "products": [
     {
       "retailerId": "alfrensia",
@@ -6439,7 +6439,7 @@
       "priceEgp": 55499,
       "priceIsPlaceholder": false,
       "originalPriceEgp": null,
-      "stockStatus": "in_stock",
+      "stockStatus": "out_of_stock",
       "productUrl": "https://elbadrgroupeg.store/biwin-black-opal-dw100-rgb-ddr5-64gb-2x32gb-6000-cl30-black?path=18",
       "imageUrl": "https://elbadrgroupeg.store/image/cache/catalog/biwin/b4245dc8cecfd67b-250x250.webp",
       "specs": {
@@ -6870,7 +6870,7 @@
       "category": "ram",
       "priceEgp": 2750,
       "priceIsPlaceholder": false,
-      "originalPriceEgp": 7500,
+      "originalPriceEgp": 2750,
       "stockStatus": "out_of_stock",
       "productUrl": "https://elbadrgroupeg.store/corsair-vengeance-rgb-pro-16gb-2-x-8gb-ddr4-3600-desktop-memory?path=18",
       "imageUrl": "https://elbadrgroupeg.store/image/cache/catalog/20-236-415-Z01-250x250w.jpg.webp",

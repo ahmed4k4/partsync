@@ -1,27 +1,11 @@
 {
-  "capturedAt": "2026-12-27T09:46:49.692Z",
+  "capturedAt": "2026-12-29T10:23:47.418Z",
   "source": "bootstrap subset of retailer_snapshot.json (6 cheapest in-stock listings per category)",
   "retailers": [
     "elbadr",
     "elnekhely"
   ],
   "products": [
-    {
-      "retailerId": "elbadr",
-      "externalId": "4391",
-      "name": "AMD Ryzen 3 4100 4-Core, 8-Thread Unlocked Desktop Processor with Wraith Stealth Cooler Tray",
-      "category": "cpu",
-      "priceEgp": 1850,
-      "priceIsPlaceholder": false,
-      "originalPriceEgp": 2500,
-      "stockStatus": "in_stock",
-      "productUrl": "https://elbadrgroupeg.store/cpu/amd-ryzen-3-4100-4-core-8-thread-unlocked-desktop-processor-with-wraith-stealth-cooler-1",
-      "imageUrl": "https://elbadrgroupeg.store/image/cache/catalog/amd/Azg30kQNtAAYfsOcKtEwTfnpd5oB-250x250.png.webp",
-      "specs": {
-        "template": "opencart",
-        "pageCategory": "cpu"
-      }
-    },
     {
       "retailerId": "elbadr",
       "externalId": "4390",
@@ -96,6 +80,22 @@
       "originalPriceEgp": null,
       "stockStatus": "in_stock",
       "productUrl": "https://elbadrgroupeg.store/cpu/amd-ryzen-5-5500-ryzen-5-5000-mpk",
+      "imageUrl": "https://elbadrgroupeg.store/image/cache/catalog/amd/CWy7ayJ2fmzdba7FVhL5FAGSJcebrq3FcwTdrbJ-250x250w.jpg.webp",
+      "specs": {
+        "template": "opencart",
+        "pageCategory": "cpu"
+      }
+    },
+    {
+      "retailerId": "elbadr",
+      "externalId": "4355",
+      "name": "AMD Ryzen 5 5500 - Ryzen 5 5000 Series 6-Core Socket AM4 65W Desktop Processor",
+      "category": "cpu",
+      "priceEgp": 4950,
+      "priceIsPlaceholder": false,
+      "originalPriceEgp": null,
+      "stockStatus": "in_stock",
+      "productUrl": "https://elbadrgroupeg.store/cpu/amd-ryzen-5-5500-ryzen-5-5000-series-6-core-socket-am4-65w-desktop-processor",
       "imageUrl": "https://elbadrgroupeg.store/image/cache/catalog/amd/CWy7ayJ2fmzdba7FVhL5FAGSJcebrq3FcwTdrbJ-250x250w.jpg.webp",
       "specs": {
         "template": "opencart",

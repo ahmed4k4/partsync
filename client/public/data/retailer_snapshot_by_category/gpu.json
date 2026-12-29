@@ -1,5 +1,5 @@
 {
-  "capturedAt": "2026-12-27T09:46:49.692Z",
+  "capturedAt": "2026-12-29T10:23:47.418Z",
   "products": [
     {
       "retailerId": "alfrensia",
@@ -8240,7 +8240,7 @@
       "priceEgp": 35999,
       "priceIsPlaceholder": false,
       "originalPriceEgp": null,
-      "stockStatus": "in_stock",
+      "stockStatus": "out_of_stock",
       "productUrl": "https://elbadrgroupeg.store/asus-dual-radeon-rx-9060xt-16gb?path=24",
       "imageUrl": "https://elbadrgroupeg.store/image/cache/catalog/Asus/kEq95Lsd68qCUNfWTyO7WwuBdj-250x250.png.webp",
       "specs": {
@@ -8874,6 +8874,22 @@
     },
     {
       "retailerId": "elbadr",
+      "externalId": "8125",
+      "name": "GIGABYTE AORUS GeForce RTX 5090 STEALTH ICE 32G – NVIDIA Blackwell, DLSS 4, 32GB GDDR7 512-bit, WINDFORCE Hawk Fan Cooling, LCD Edge View, Concealed Power Connector",
+      "category": "gpu",
+      "priceEgp": 499999,
+      "priceIsPlaceholder": false,
+      "originalPriceEgp": null,
+      "stockStatus": "in_stock",
+      "productUrl": "https://elbadrgroupeg.store/gigabyte-aorus-rtx-5090-stealth-ice-32g-gv-n5090aorusst-ice?path=24",
+      "imageUrl": "https://elbadrgroupeg.store/image/cache/catalog/Gigabyte/gigabyte-aorus-rtx-5090-stealth-ice-32g-main-w-250x250w.jpg.webp",
+      "specs": {
+        "template": "opencart",
+        "pageCategory": "gpu"
+      }
+    },
+    {
+      "retailerId": "elbadr",
       "externalId": "6576",
       "name": "GIGABYTE AORUS GeForce RTX 5090 XTREME Waterforce WB Graphics Card, 32GB GDDR7 512-Bit Memory, 2655 MHz Core Clock, 21760 CUDA Cores, 28 Gbps Memory Speed, PCI Express 5.0",
       "category": "gpu",
@@ -9008,7 +9024,7 @@
       "priceEgp": 43999,
       "priceIsPlaceholder": false,
       "originalPriceEgp": null,
-      "stockStatus": "in_stock",
+      "stockStatus": "out_of_stock",
       "productUrl": "https://elbadrgroupeg.store/gv-n506twf2max-oc-16gd?path=24",
       "imageUrl": "https://elbadrgroupeg.store/image/cache/catalog/Gigabyte/6iDJICQzGrHatSAAczNG6pQBEp-250x250.png.webp",
       "specs": {
@@ -9024,7 +9040,7 @@
       "priceEgp": 29999,
       "priceIsPlaceholder": false,
       "originalPriceEgp": null,
-      "stockStatus": "in_stock",
+      "stockStatus": "out_of_stock",
       "productUrl": "https://elbadrgroupeg.store/gigabyte-geforce-rtx-5060-windforce-max-oc-8gb-gddr7?path=24",
       "imageUrl": "https://elbadrgroupeg.store/image/cache/catalog/products_2026/T17M1ZRxF4mkemQhgK1CO6lOgm-250x250.png.webp",
       "specs": {
@@ -9197,10 +9213,10 @@
       "externalId": "7644",
       "name": "GIGABYTE GeForce RTX 5090 WINDFORCE OC 32GB GDDR7 Graphics Card",
       "category": "gpu",
-      "priceEgp": 250000,
+      "priceEgp": 425000,
       "priceIsPlaceholder": false,
       "originalPriceEgp": null,
-      "stockStatus": "out_of_stock",
+      "stockStatus": "in_stock",
       "productUrl": "https://elbadrgroupeg.store/gigabyte-geforce-rtx-5090-32gb-gddr7-windforce-oc?path=24",
       "imageUrl": "https://elbadrgroupeg.store/image/cache/catalog/Gigabyte/agVo0Tovpv8mxKooWvh5uyhfRHPmRIspUx-250x250w.png.webp",
       "specs": {
@@ -9311,7 +9327,7 @@
       "category": "gpu",
       "priceEgp": 9300,
       "priceIsPlaceholder": false,
-      "originalPriceEgp": 7500,
+      "originalPriceEgp": 2750,
       "stockStatus": "out_of_stock",
       "productUrl": "https://elbadrgroupeg.store/gigabyte-rtx-3050-oc-low-profile-6g?path=24",
       "imageUrl": "https://elbadrgroupeg.store/image/cache/catalog/Gigabyte/cjBINPXYsGHO8kfEYN1SOGtofO-250x250.png.webp",
@@ -9343,7 +9359,7 @@
       "category": "gpu",
       "priceEgp": 16000,
       "priceIsPlaceholder": false,
-      "originalPriceEgp": 7500,
+      "originalPriceEgp": 2750,
       "stockStatus": "out_of_stock",
       "productUrl": "https://elbadrgroupeg.store/gigabyte-rtx-3060-gaming-oc-12g-graphics-card-3-x-windforce?path=24",
       "imageUrl": "https://elbadrgroupeg.store/image/cache/catalog/Gigabyte/j1rM6SL67648uzSYqNyYjIDEqMoSf4CSyNGEVar-250x250w.jpg.webp",
@@ -9439,7 +9455,7 @@
       "category": "gpu",
       "priceEgp": 19499,
       "priceIsPlaceholder": false,
-      "originalPriceEgp": 7500,
+      "originalPriceEgp": null,
       "stockStatus": "in_stock",
       "productUrl": "https://elbadrgroupeg.store/msi-geforce-rtx-3050-ventus-2x-8g-oc-gddr6-pci-express-4-0-graphic-card?path=24",
       "imageUrl": "https://elbadrgroupeg.store/image/cache/catalog/msi/Ps8GqMzxue37gqrZdfSFuIeU6mDxZ-250x250w.png.webp",
@@ -9549,7 +9565,7 @@
       "externalId": "6934",
       "name": "MSI GeForce RTX 5060 Ti 16G SHADOW 2X OC PLUS 16GB GDDR7 — 4608 CUDA Cores, 2617 MHz Extreme Performance Clock, PCIe Gen 5 x16 (x8 used), 128-bit Memory Bus, 28 Gbps Memory Speed",
       "category": "gpu",
-      "priceEgp": 44500,
+      "priceEgp": 45500,
       "priceIsPlaceholder": false,
       "originalPriceEgp": null,
       "stockStatus": "in_stock",
@@ -9821,7 +9837,7 @@
       "externalId": "7262",
       "name": "MSI GeForce RTX™ 5070 12G SHADOW 2X OC Graphics Card – 12GB GDDR7, Dual-Fan Cooling, PCIe 5.0, Factory Overclocked",
       "category": "gpu",
-      "priceEgp": 49999,
+      "priceEgp": 51999,
       "priceIsPlaceholder": false,
       "originalPriceEgp": null,
       "stockStatus": "in_stock",
@@ -10061,10 +10077,10 @@
       "externalId": "7809",
       "name": "Palit GeForce RTX 5070 Ti GamingPro-S 16GB – NVIDIA Blackwell, PCIe 5.0, Dual BIOS",
       "category": "gpu",
-      "priceEgp": 72999,
+      "priceEgp": 74999,
       "priceIsPlaceholder": false,
-      "originalPriceEgp": null,
-      "stockStatus": "in_stock",
+      "originalPriceEgp": 2750,
+      "stockStatus": "out_of_stock",
       "productUrl": "https://elbadrgroupeg.store/palit-geforce-rtx-5070-ti-gamingpro-s-16gb-gddr7?path=24",
       "imageUrl": "https://elbadrgroupeg.store/image/cache/catalog/Palit/xCiP1xpB4hIzxxOjkCUMlqDcfu-250x250.png.webp",
       "specs": {

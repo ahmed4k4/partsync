@@ -1,5 +1,5 @@
 {
-  "capturedAt": "2026-12-27T09:46:49.692Z",
+  "capturedAt": "2026-12-29T10:23:47.418Z",
   "products": [
     {
       "retailerId": "alfrensia",
@@ -10444,7 +10444,7 @@
     {
       "retailerId": "alfrensia",
       "externalId": "ugreen-cm400-10902-m2-nvme-ssd-enclosure-10gbps-usb-c-grey",
-      "name": "UGREEN CM400 10902 M.2 NVMe SSD Enclosure 10Gbps USB-C Grey",
+      "name": "UGREEN CM400 10902 M.2 NVMe SATA SSD Enclosure 10Gbps USB-C Grey",
       "category": "storage",
       "priceEgp": 1549,
       "originalPriceEgp": null,
@@ -10701,7 +10701,7 @@
       "externalId": "wd-black-sn850x-1tb-m2-nvme-internal-solid-state-drive-ssd",
       "name": "WD Black SN850X 1Tb M2 Nvme Internal Solid State Drive SSD",
       "category": "storage",
-      "priceEgp": 9499,
+      "priceEgp": 10499,
       "originalPriceEgp": null,
       "stockStatus": "unknown",
       "productUrl": "https://alfrensia.com/en/product/wd-black-sn850x-1tb-m2-nvme-internal-solid-state-drive-ssd/",
@@ -10716,7 +10716,7 @@
       "externalId": "wd-black-sn850x-1tb-with-heatsink-m2-nvme-internal-solid-state-drive-ssd",
       "name": "WD Black SN850X 1Tb With Heatsink M2 Nvme Internal Solid State Drive SSD",
       "category": "storage",
-      "priceEgp": 10499,
+      "priceEgp": 10999,
       "originalPriceEgp": null,
       "stockStatus": "unknown",
       "productUrl": "https://alfrensia.com/en/product/wd-black-sn850x-1tb-with-heatsink-m2-nvme-internal-solid-state-drive-ssd/",
@@ -13741,7 +13741,7 @@
       "category": "storage",
       "priceEgp": 6300,
       "priceIsPlaceholder": false,
-      "originalPriceEgp": 7500,
+      "originalPriceEgp": 2750,
       "stockStatus": "out_of_stock",
       "productUrl": "https://elbadrgroupeg.store/msi-spatium-m470-pcie-4-0-nvme-m-2-1tb?path=108",
       "imageUrl": "https://elbadrgroupeg.store/image/cache/catalog/MSI/vxkusnCjbzXzuAd7nA1Qlf53Sa-250x250.png.webp",
@@ -14273,6 +14273,22 @@
       "stockStatus": "out_of_stock",
       "productUrl": "https://elbadrgroupeg.store/redragon-dragon-knight-rm113-256gb?path=108",
       "imageUrl": "https://elbadrgroupeg.store/image/cache/catalog/Redragon/AEH8QggDL5K5k9EGkxHr4WaloI-250x250.png.webp",
+      "specs": {
+        "template": "opencart",
+        "pageCategory": "storage"
+      }
+    },
+    {
+      "retailerId": "elbadr",
+      "externalId": "8165",
+      "name": "Samsung 9100 PRO 4TB SSD – PCIe 5.0 x4 NVMe 2.0 M.2 2280, Up to 14,800 MB/s Read, 4GB LPDDR4X Cache (MZ-VAP4T0B/AM)",
+      "category": "storage",
+      "priceEgp": 54999,
+      "priceIsPlaceholder": false,
+      "originalPriceEgp": null,
+      "stockStatus": "in_stock",
+      "productUrl": "https://elbadrgroupeg.store/samsung-9100-pro-4tb-pcie-5-nvme-m2-ssd-mz-vap4t0b-am?path=108",
+      "imageUrl": "https://elbadrgroupeg.store/image/cache/catalog/samsung/b4a81f03da343801-250x250w.jpg.webp",
       "specs": {
         "template": "opencart",
         "pageCategory": "storage"
@@ -15389,7 +15405,7 @@
       "category": "storage",
       "priceEgp": 1499,
       "priceIsPlaceholder": false,
-      "originalPriceEgp": 7500,
+      "originalPriceEgp": 2750,
       "stockStatus": "out_of_stock",
       "productUrl": "https://elbadrgroupeg.store/xpg-gammix-s11-480gb-3d-nand-nvme-gen3x4-m-2-2280-solid-state?path=108",
       "imageUrl": "https://elbadrgroupeg.store/image/cache/catalog/71PIWB+-PKL._SL1500_-250x250.jpg.webp",

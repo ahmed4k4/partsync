@@ -1,5 +1,5 @@
 {
-  "capturedAt": "2026-12-27T09:46:49.692Z",
+  "capturedAt": "2026-12-29T10:23:47.418Z",
   "products": [
     {
       "retailerId": "alfrensia",
@@ -206,21 +206,6 @@
       "stockStatus": "unknown",
       "productUrl": "https://alfrensia.com/en/product/antec-csk-pro-850w-80-plus-bronze-atx3-1-semi-modular-power-supply/",
       "imageUrl": "https://alfrensia.com/wp-content/uploads/2025/11/Antec-CSK-Pro-850W-80-Plus-Bronze-Atx3.1-Semi-Modular-Power-Supply-6.webp",
-      "specs": {
-        "template": "woocommerce-store-api",
-        "categorySource": "url"
-      }
-    },
-    {
-      "retailerId": "alfrensia",
-      "externalId": "antec-df800-flux-argb-mid-tower-case-atom-b650-650w-80-plus-bronze-psu",
-      "name": "Antec DF800 FLUX ARGB Mid-Tower Case with Atom B650 650W 80 PLUS Bronze PSU",
-      "category": "psu",
-      "priceEgp": 3899,
-      "originalPriceEgp": null,
-      "stockStatus": "unknown",
-      "productUrl": "https://alfrensia.com/en/product/antec-df800-flux-argb-mid-tower-case-atom-b650-650w-80-plus-bronze-psu/",
-      "imageUrl": "https://alfrensia.com/wp-content/uploads/2025/03/antec-df800-flux-official-main.jpg",
       "specs": {
         "template": "woocommerce-store-api",
         "categorySource": "url"
@@ -2133,21 +2118,6 @@
     },
     {
       "retailerId": "alfrensia",
-      "externalId": "gamdias-aura-gc1-elite-fixed-rgb-tempered-glass-white-mid-tower-case-combo-with-650w-80-plus-bronze-power-supply",
-      "name": "Gamdias Aura GC1 Elite Fixed RGB Tempered Glass White Mid Tower Case Combo with 650W 80 Plus Bronze Power Supply",
-      "category": "psu",
-      "priceEgp": 3338,
-      "originalPriceEgp": null,
-      "stockStatus": "unknown",
-      "productUrl": "https://alfrensia.com/en/product/gamdias-aura-gc1-elite-fixed-rgb-tempered-glass-white-mid-tower-case-combo-with-650w-80-plus-bronze-power-supply/",
-      "imageUrl": "https://alfrensia.com/wp-content/uploads/2026/09/Gamdias-Aura-GC1-Elite-Fixed-RGB-Tempered-Glass-White-Mid-Tower-Case-Combo-with-650W-80-Plus-Bronze-Power-Supply.webp",
-      "specs": {
-        "template": "woocommerce-store-api",
-        "categorySource": "url"
-      }
-    },
-    {
-      "retailerId": "alfrensia",
       "externalId": "gamdias-aura-gp750-power-supply",
       "name": "Gamdias Aura GP750 Power Supply",
       "category": "psu",
@@ -2646,8 +2616,8 @@
       "externalId": "lian-li-edge-gold-eg0850g-850w-80-plus-gold-atx-3-1-full-modular-power-supply",
       "name": "Lian Li Edge Gold EG0850G 850W 80 Plus Gold ATX 3.1 Full Modular Power Supply",
       "category": "psu",
-      "priceEgp": 4999,
-      "originalPriceEgp": 5614,
+      "priceEgp": 5614,
+      "originalPriceEgp": null,
       "stockStatus": "unknown",
       "productUrl": "https://alfrensia.com/en/product/lian-li-edge-gold-eg0850g-850w-80-plus-gold-atx-3-1-full-modular-power-supply/",
       "imageUrl": "https://alfrensia.com/wp-content/uploads/2025/03/2-114.jpg",
@@ -2661,8 +2631,8 @@
       "externalId": "lian-li-edge-gold-eg0850g-850w-80-plus-gold-atx-3-1-full-modular-white-power-supply",
       "name": "Lian Li Edge Gold EG0850G 850W 80 Plus Gold ATX 3.1 Full Modular White Power Supply",
       "category": "psu",
-      "priceEgp": 5299,
-      "originalPriceEgp": 5820,
+      "priceEgp": 5820,
+      "originalPriceEgp": null,
       "stockStatus": "unknown",
       "productUrl": "https://alfrensia.com/en/product/lian-li-edge-gold-eg0850g-850w-80-plus-gold-atx-3-1-full-modular-white-power-supply/",
       "imageUrl": "https://alfrensia.com/wp-content/uploads/2025/03/2-116.jpg",
@@ -2676,8 +2646,8 @@
       "externalId": "lian-li-edge-gold-eg1000g-1000w-80-plus-gold-atx-3-1-full-modular-power-supply",
       "name": "Lian Li Edge Gold EG1000G 1000W 80 Plus Gold ATX 3.1 Full Modular Power Supply",
       "category": "psu",
-      "priceEgp": 6799,
-      "originalPriceEgp": 7486,
+      "priceEgp": 7486,
+      "originalPriceEgp": null,
       "stockStatus": "unknown",
       "productUrl": "https://alfrensia.com/en/product/lian-li-edge-gold-eg1000g-1000w-80-plus-gold-atx-3-1-full-modular-power-supply/",
       "imageUrl": "https://alfrensia.com/wp-content/uploads/2025/03/4-64.jpg",
@@ -2691,8 +2661,8 @@
       "externalId": "lian-li-edge-gold-eg1000g-1000w-80-plus-gold-atx-3-1-full-modular-white-power-supply",
       "name": "Lian Li Edge Gold EG1000G 1000W 80 Plus Gold ATX 3.1 Full Modular White Power Supply",
       "category": "psu",
-      "priceEgp": 6899,
-      "originalPriceEgp": 7584,
+      "priceEgp": 7584,
+      "originalPriceEgp": null,
       "stockStatus": "unknown",
       "productUrl": "https://alfrensia.com/en/product/lian-li-edge-gold-eg1000g-1000w-80-plus-gold-atx-3-1-full-modular-white-power-supply/",
       "imageUrl": "https://alfrensia.com/wp-content/uploads/2025/03/2-113.jpg",
@@ -2781,8 +2751,8 @@
       "externalId": "lian-li-rs1000g-1000w-80-plus-gold-cybenetics-platinum-atx-3-1-standard-and-side-installation-options-with-rs-hub-rotatable-ac-inlet-rotates-90-full-modular-power-supply",
       "name": "Lian Li RS1000G 1000W 80 Plus Gold Cybenetics Platinum ATX 3.1 standard and side installation options With RS Hub rotatable AC inlet rotates 90 Full Modular Power Supply",
       "category": "psu",
-      "priceEgp": 6999,
-      "originalPriceEgp": 7487,
+      "priceEgp": 7487,
+      "originalPriceEgp": null,
       "stockStatus": "unknown",
       "productUrl": "https://alfrensia.com/en/product/lian-li-rs1000g-1000w-80-plus-gold-cybenetics-platinum-atx-3-1-standard-and-side-installation-options-with-rs-hub-rotatable-ac-inlet-rotates-90-full-modular-power-supply/",
       "imageUrl": "https://alfrensia.com/wp-content/uploads/2026/07/Lian-Li-RS1000G-1000W-80-Plus-Gold-Cybenetics-Platinum-ATX-3.1-standard-and-side-installation-options-With-RS-Hub-rotatable-AC-inlet-rotates-90-Full-Modular-Power-Supply.webp",
@@ -3236,21 +3206,6 @@
       "stockStatus": "unknown",
       "productUrl": "https://alfrensia.com/en/product/porsh-300-power-supply/",
       "imageUrl": "https://alfrensia.com/wp-content/uploads/2025/01/Porsh-300-Power-Supply-1.jpg",
-      "specs": {
-        "template": "woocommerce-store-api",
-        "categorySource": "url"
-      }
-    },
-    {
-      "retailerId": "alfrensia",
-      "externalId": "redragon-g651-mid-tower-case-600w-power-supply",
-      "name": "Redragon G651 Mid-Tower PC Case with 600W Power Supply",
-      "category": "psu",
-      "priceEgp": 3350,
-      "originalPriceEgp": null,
-      "stockStatus": "unknown",
-      "productUrl": "https://alfrensia.com/en/product/redragon-g651-mid-tower-case-600w-power-supply/",
-      "imageUrl": "https://alfrensia.com/wp-content/uploads/2026/10/1981710772197_.pic_.jpg",
       "specs": {
         "template": "woocommerce-store-api",
         "categorySource": "url"
@@ -4114,7 +4069,7 @@
     {
       "retailerId": "alfrensia",
       "externalId": "xigmatek-cloud-dgt-e-atx-gaming-case-7x-argb-pwm-fans-digital-lcd-valkyrie-850w-80-plus-bronze-atx-3-1-psu",
-      "name": "Xigmatek Cloud DGT E-ATX Gaming Case, 7x ARGB PWM Fans + Digital LCD + Valkyrie 850W PSU",
+      "name": "Xigmatek Cloud DGT 7 Fan ARGB PWM + Digital LCD+ Controller+ Valkyrie 850W 80+ Bronze ATX 3.1 Super Tower Case",
       "category": "psu",
       "priceEgp": 5800,
       "originalPriceEgp": null,
@@ -4128,11 +4083,26 @@
     },
     {
       "retailerId": "alfrensia",
+      "externalId": "xigmatek-crystal-storm-v2-e-atx-420mm-gpu-360mm-radiator-mid-tower-case-with-750w-80-plus-bronze-power-supply-combo",
+      "name": "Xigmatek Crystal Storm V2 E-ATX 420mm GPU 360mm Radiator Mid Tower Case With Valkyrie 750W 80 Plus Bronze ATX 3.1 Power Supply Combo",
+      "category": "psu",
+      "priceEgp": 5095,
+      "originalPriceEgp": null,
+      "stockStatus": "unknown",
+      "productUrl": "https://alfrensia.com/en/product/xigmatek-crystal-storm-v2-e-atx-420mm-gpu-360mm-radiator-mid-tower-case-with-750w-80-plus-bronze-power-supply-combo/",
+      "imageUrl": "https://alfrensia.com/wp-content/uploads/2026/10/Xigmatek-Crystal-Storm-V2-E-ATX-420mm-GPU-360mm-Radiator-Mid-Tower-Case-With-750W-80-Plus-Bronze-Power-Supply-Combo.webp",
+      "specs": {
+        "template": "woocommerce-store-api",
+        "categorySource": "url"
+      }
+    },
+    {
+      "retailerId": "alfrensia",
       "externalId": "xigmatek-fury-1100w-80-gold-full-modular-power-supply",
       "name": "Xigmatek Fury 1100W 80+ Gold Full Modular Power Supply",
       "category": "psu",
-      "priceEgp": 5900,
-      "originalPriceEgp": 6290,
+      "priceEgp": 6290,
+      "originalPriceEgp": null,
       "stockStatus": "unknown",
       "productUrl": "https://alfrensia.com/en/product/xigmatek-fury-1100w-80-gold-full-modular-power-supply/",
       "imageUrl": "https://alfrensia.com/wp-content/uploads/2024/05/1-29.jpg",
@@ -4293,26 +4263,11 @@
     },
     {
       "retailerId": "alfrensia",
-      "externalId": "xigmatek-osiris-btf-super-tower-case-with-4x-140mm-argb-fans-and-asgard-750w-80-plus-bronze-full-modular-power-supply-combo",
-      "name": "Xigmatek Osiris BTF Super Tower Case With 4x 140mm ARGB Fans And Asgard 750W 80 Plus Bronze Full Modular Power Supply Combo",
-      "category": "psu",
-      "priceEgp": 4100,
-      "originalPriceEgp": 4500,
-      "stockStatus": "unknown",
-      "productUrl": "https://alfrensia.com/en/product/xigmatek-osiris-btf-super-tower-case-with-4x-140mm-argb-fans-and-asgard-750w-80-plus-bronze-full-modular-power-supply-combo/",
-      "imageUrl": "https://alfrensia.com/wp-content/uploads/2026/11/Xigmatek-Osiris-BTF-Super-Tower-Case-With-4x-140mm-ARGB-Fans-And-Asgard-750W-80-Plus-Bronze-Full-Modular-Power-Supply-Combo.webp",
-      "specs": {
-        "template": "woocommerce-store-api",
-        "categorySource": "url"
-      }
-    },
-    {
-      "retailerId": "alfrensia",
       "externalId": "xigmatek-prime-m-1000w-80-plus-gold-atx-3-1-full-modular-power-supply",
       "name": "Xigmatek Prime M 1000W 80 Plus Gold ATX 3.1 Full Modular Power Supply",
       "category": "psu",
-      "priceEgp": 5000,
-      "originalPriceEgp": 5499,
+      "priceEgp": 5499,
+      "originalPriceEgp": null,
       "stockStatus": "unknown",
       "productUrl": "https://alfrensia.com/en/product/xigmatek-prime-m-1000w-80-plus-gold-atx-3-1-full-modular-power-supply/",
       "imageUrl": "https://alfrensia.com/wp-content/uploads/2026/04/Xigmatek-Prime-M-1000W-80-Plus-Gold-ATX-3.1-Full-Modular-Power-Supply-9.webp",
@@ -4431,7 +4386,7 @@
       "externalId": "xigmatek-thor-t850m-v2-850w-80-bronze-full-modular-power-supply-2",
       "name": "Xigmatek Thor T850M V2 850W 80+ Bronze Full Modular Power Supply",
       "category": "psu",
-      "priceEgp": 3159,
+      "priceEgp": 3096,
       "originalPriceEgp": null,
       "stockStatus": "unknown",
       "productUrl": "https://alfrensia.com/en/product/xigmatek-thor-t850m-v2-850w-80-bronze-full-modular-power-supply-2/",
@@ -4476,8 +4431,8 @@
       "externalId": "xigmatek-titan-1200w-80-plus-platinum-fully-modular-gen-5-power-supply",
       "name": "Xigmatek Titan PT 1200W 80 Plus Platinum ATX 3.1 Fully Modular Power Supply",
       "category": "psu",
-      "priceEgp": 7400,
-      "originalPriceEgp": 7888,
+      "priceEgp": 7888,
+      "originalPriceEgp": null,
       "stockStatus": "unknown",
       "productUrl": "https://alfrensia.com/en/product/xigmatek-titan-1200w-80-plus-platinum-fully-modular-gen-5-power-supply/",
       "imageUrl": "https://alfrensia.com/wp-content/uploads/2023/05/XIGMATEK-TITAN-1200W-80-PLUS-PLATINUM-FULLY-MODULAR-Gen-5-POWER-Supply.jpg",
@@ -4555,7 +4510,7 @@
       "originalPriceEgp": 7350,
       "stockStatus": "unknown",
       "productUrl": "https://alfrensia.com/en/product/xpg-core-reactor-ii-1000w-80-plus-gold-fully-modular-power-supply/",
-      "imageUrl": "https://alfrensia.com/wp-content/uploads/2024/09/Xpg-Core-Reactor-II-1000W-80-Plus-Gold-Fully-Modular-Power-Supply.jpg",
+      "imageUrl": "https://alfrensia.com/wp-content/uploads/2025/01/Xpg-Core-Reactor-II-1000W-80-Plus-Gold-ATX3.1-Fully-Modular-Power-Supply-6.webp",
       "specs": {
         "template": "woocommerce-store-api",
         "categorySource": "url"
@@ -4585,7 +4540,7 @@
       "originalPriceEgp": 6450,
       "stockStatus": "unknown",
       "productUrl": "https://alfrensia.com/en/product/xpg-core-reactor-ii-850w-80-plus-gold-white-fully-modular-power-supply/",
-      "imageUrl": "https://alfrensia.com/wp-content/uploads/2024/09/Xpg-Core-Reactor-II-850W-80-Plus-Gold-White-Fully-Modular-Power-Supply1.jpg",
+      "imageUrl": "https://alfrensia.com/wp-content/uploads/2025/01/Xpg-Core-Reactor-II-850W-80-Plus-Gold-White-ATX3.1-Fully-Modular-Power-Supply-1.webp",
       "specs": {
         "template": "woocommerce-store-api",
         "categorySource": "url"
@@ -4660,7 +4615,7 @@
       "originalPriceEgp": null,
       "stockStatus": "unknown",
       "productUrl": "https://alfrensia.com/en/product/xpg-cybercore-ii-1300-platinum-power-supply/",
-      "imageUrl": "https://alfrensia.com/wp-content/uploads/2025/01/Xpg-Cybercore-II-1300-Platinum-Power-Supply.jpg",
+      "imageUrl": "https://alfrensia.com/wp-content/uploads/2025/02/Xpg-Cybercore-II-1300W-80-Plus-Platinum-ATX3.1-Fully-Modular-Power-Supply.webp",
       "specs": {
         "template": "woocommerce-store-api",
         "categorySource": "url"
@@ -5447,7 +5402,7 @@
       "category": "psu",
       "priceEgp": 14500,
       "priceIsPlaceholder": false,
-      "originalPriceEgp": 7500,
+      "originalPriceEgp": 2750,
       "stockStatus": "out_of_stock",
       "productUrl": "https://elbadrgroupeg.store/corsair-ax1500i-digital-atx-psu?path=57",
       "imageUrl": "https://elbadrgroupeg.store/image/cache/catalog/17-139-079-Z98-250x250w.jpg.webp",
@@ -6055,7 +6010,7 @@
       "category": "psu",
       "priceEgp": 3999,
       "priceIsPlaceholder": false,
-      "originalPriceEgp": 7500,
+      "originalPriceEgp": 2750,
       "stockStatus": "out_of_stock",
       "productUrl": "https://elbadrgroupeg.store/evga-700-gd-100-gd-0700-v2?path=57",
       "imageUrl": "https://elbadrgroupeg.store/image/cache/catalog/EVGA/gMh5zP0VKjfXCTGPEHycD3N7oj-250x250.png.webp",
@@ -7175,7 +7130,7 @@
       "category": "psu",
       "priceEgp": 1550,
       "priceIsPlaceholder": false,
-      "originalPriceEgp": 7500,
+      "originalPriceEgp": 2750,
       "stockStatus": "out_of_stock",
       "productUrl": "https://elbadrgroupeg.store/thermaltake-power-supply-atx-650w-12cm-lite-power-black?path=57",
       "imageUrl": "https://elbadrgroupeg.store/image/cache/catalog/51M-OPjzNhL-250x250.jpg.webp",
