@@ -1,5 +1,5 @@
 {
-  "capturedAt": "2026-12-29T10:23:47.418Z",
+  "capturedAt": "2026-12-31T10:08:28.502Z",
   "source": "bootstrap subset of retailer_snapshot.json (6 cheapest in-stock listings per category)",
   "retailers": [
     "elbadr",
@@ -379,7 +379,7 @@
       "externalId": "5156",
       "name": "TEAMGROUP 8GB (1X8GB) DDR4 3200MHZ —T-Force Delta RGB Series Black Gaming Desktop Memory - TF3D48G3200HC16C01",
       "category": "ram",
-      "priceEgp": 4250,
+      "priceEgp": 3999,
       "priceIsPlaceholder": false,
       "originalPriceEgp": null,
       "stockStatus": "in_stock",
@@ -568,18 +568,18 @@
     },
     {
       "retailerId": "elbadr",
-      "externalId": "7982",
-      "name": "XPG CORE SHIFT II VE 650W 80 PLUS Gold Non-Modular ATX 3.1 Power Supply",
+      "externalId": "5411",
+      "name": "XANDER VELOX ARGB + 600W ARGB 80 PLUS WHITE",
       "category": "psu",
-      "priceEgp": 2950,
+      "priceEgp": 2999,
       "priceIsPlaceholder": false,
       "originalPriceEgp": null,
       "stockStatus": "in_stock",
-      "productUrl": "https://elbadrgroupeg.store/xpg-core-shift-ii-ve-650w-80-plus-gold-atx-3-1-non-modular-psu?path=57",
-      "imageUrl": "https://elbadrgroupeg.store/image/cache/catalog/XPG/vV35z5QERY3YZtVgKxXXrCdeSp-250x250.png.webp",
+      "productUrl": "https://elbadrgroupeg.store/xander-velox-argb-600w?path=25",
+      "imageUrl": "https://elbadrgroupeg.store/image/cache/catalog/Xander/FeRwLbDvQa0Ble0blfruGhz29H-250x250.png.webp",
       "specs": {
         "template": "opencart",
-        "pageCategory": "psu"
+        "pageCategory": "case"
       }
     },
     {

@@ -1,5 +1,5 @@
 {
-  "capturedAt": "2026-12-29T10:23:47.418Z",
+  "capturedAt": "2026-12-31T10:08:28.502Z",
   "products": [
     {
       "retailerId": "alfrensia",
@@ -11149,7 +11149,7 @@
       "category": "motherboard",
       "priceEgp": 16500,
       "priceIsPlaceholder": false,
-      "originalPriceEgp": 2750,
+      "originalPriceEgp": null,
       "stockStatus": "out_of_stock",
       "productUrl": "https://elbadrgroupeg.store/asus-rog-strix-z790-h-gaming-wifi-6e-lga-1700-atx?path=33",
       "imageUrl": "https://elbadrgroupeg.store/image/cache/catalog/Asus/BSAkXtEQbikp2379YpyaaDUkxu-250x250.png.webp",
@@ -11549,7 +11549,7 @@
       "category": "motherboard",
       "priceEgp": 11200,
       "priceIsPlaceholder": false,
-      "originalPriceEgp": 2750,
+      "originalPriceEgp": null,
       "stockStatus": "out_of_stock",
       "productUrl": "https://elbadrgroupeg.store/asus-tuf-gaming-b850m-plus-wifi?path=33",
       "imageUrl": "https://elbadrgroupeg.store/image/cache/catalog/Asus/qlVHRSIIoDJo2ViO1NK82iT7d6-250x250.png.webp",
@@ -11933,7 +11933,7 @@
       "category": "motherboard",
       "priceEgp": 4899,
       "priceIsPlaceholder": false,
-      "originalPriceEgp": 2750,
+      "originalPriceEgp": null,
       "stockStatus": "in_stock",
       "productUrl": "https://elbadrgroupeg.store/gigabyte-a620m-h?path=33",
       "imageUrl": "https://elbadrgroupeg.store/image/cache/catalog/Gigabyte/NiWTSGetxkDkE53KbosE8duPj8-250x250.png.webp",
@@ -14045,7 +14045,7 @@
       "category": "motherboard",
       "priceEgp": 3850,
       "priceIsPlaceholder": false,
-      "originalPriceEgp": 2750,
+      "originalPriceEgp": null,
       "stockStatus": "out_of_stock",
       "productUrl": "https://elbadrgroupeg.store/msi-b450m-pro-vdh-am4-amd-max?path=33",
       "imageUrl": "https://elbadrgroupeg.store/image/cache/catalog/13-144-197-V10-250x250w.jpg.webp",

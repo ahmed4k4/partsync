@@ -1,5 +1,5 @@
 {
-  "capturedAt": "2026-12-29T10:23:47.418Z",
+  "capturedAt": "2026-12-31T10:08:28.502Z",
   "products": [
     {
       "retailerId": "alfrensia",
@@ -6870,7 +6870,7 @@
       "category": "ram",
       "priceEgp": 2750,
       "priceIsPlaceholder": false,
-      "originalPriceEgp": 2750,
+      "originalPriceEgp": null,
       "stockStatus": "out_of_stock",
       "productUrl": "https://elbadrgroupeg.store/corsair-vengeance-rgb-pro-16gb-2-x-8gb-ddr4-3600-desktop-memory?path=18",
       "imageUrl": "https://elbadrgroupeg.store/image/cache/catalog/20-236-415-Z01-250x250w.jpg.webp",
@@ -7796,9 +7796,9 @@
       "externalId": "5157",
       "name": "TEAMGROUP 16GB (1X16GB) DDR4 3200MHZ —T-Force Delta RGB Series Black Gaming Desktop Memory - TF3D48G3200HC16C01",
       "category": "ram",
-      "priceEgp": 8500,
+      "priceEgp": 6999,
       "priceIsPlaceholder": false,
-      "originalPriceEgp": null,
+      "originalPriceEgp": 8500,
       "stockStatus": "in_stock",
       "productUrl": "https://elbadrgroupeg.store/teamgroup-16gb-(1x16gb)-ddr4-3200mhz-t-force-delta-rgb-series-black-gaming-desktop-memory-tf3d48g3200hc16c01?path=18",
       "imageUrl": "https://elbadrgroupeg.store/image/cache/catalog/Team-Group/ILtlpavJfD06PyWBe2uQvuC2Db-250x250.png.webp",
@@ -7812,7 +7812,7 @@
       "externalId": "5156",
       "name": "TEAMGROUP 8GB (1X8GB) DDR4 3200MHZ —T-Force Delta RGB Series Black Gaming Desktop Memory - TF3D48G3200HC16C01",
       "category": "ram",
-      "priceEgp": 4250,
+      "priceEgp": 3999,
       "priceIsPlaceholder": false,
       "originalPriceEgp": null,
       "stockStatus": "in_stock",

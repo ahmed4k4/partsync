@@ -1,5 +1,5 @@
 {
-  "capturedAt": "2026-12-29T10:23:47.418Z",
+  "capturedAt": "2026-12-31T10:08:28.502Z",
   "products": [
     {
       "retailerId": "alfrensia",
@@ -13741,7 +13741,7 @@
       "category": "storage",
       "priceEgp": 6300,
       "priceIsPlaceholder": false,
-      "originalPriceEgp": 2750,
+      "originalPriceEgp": null,
       "stockStatus": "out_of_stock",
       "productUrl": "https://elbadrgroupeg.store/msi-spatium-m470-pcie-4-0-nvme-m-2-1tb?path=108",
       "imageUrl": "https://elbadrgroupeg.store/image/cache/catalog/MSI/vxkusnCjbzXzuAd7nA1Qlf53Sa-250x250.png.webp",
@@ -14680,6 +14680,22 @@
     },
     {
       "retailerId": "elbadr",
+      "externalId": "8188",
+      "name": "Seagate IronWolf 10TB ST10000VN000 NAS HDD – 7200 RPM, 256MB Cache, SATA 6Gb/s, 3.5-inch CMR",
+      "category": "storage",
+      "priceEgp": 34999,
+      "priceIsPlaceholder": false,
+      "originalPriceEgp": null,
+      "stockStatus": "in_stock",
+      "productUrl": "https://elbadrgroupeg.store/seagate-ironwolf-10tb-st10000vn000-nas-hdd-7200-rpm-256mb-cache?path=108",
+      "imageUrl": "https://elbadrgroupeg.store/image/cache/catalog/seagate/5be780adc8ed454f-250x250.jpg.webp",
+      "specs": {
+        "template": "opencart",
+        "pageCategory": "storage"
+      }
+    },
+    {
+      "retailerId": "elbadr",
       "externalId": "7829",
       "name": "Seagate IronWolf ST2000VN003 2TB NAS HDD – 7200 RPM, 256MB Cache",
       "category": "storage",
@@ -15405,7 +15421,7 @@
       "category": "storage",
       "priceEgp": 1499,
       "priceIsPlaceholder": false,
-      "originalPriceEgp": 2750,
+      "originalPriceEgp": null,
       "stockStatus": "out_of_stock",
       "productUrl": "https://elbadrgroupeg.store/xpg-gammix-s11-480gb-3d-nand-nvme-gen3x4-m-2-2280-solid-state?path=108",
       "imageUrl": "https://elbadrgroupeg.store/image/cache/catalog/71PIWB+-PKL._SL1500_-250x250.jpg.webp",
