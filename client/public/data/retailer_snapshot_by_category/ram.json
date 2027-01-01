@@ -1,5 +1,5 @@
 {
-  "capturedAt": "2026-12-31T10:08:28.502Z",
+  "capturedAt": "2027-01-01T10:38:49.093Z",
   "products": [
     {
       "retailerId": "alfrensia",
@@ -6870,7 +6870,7 @@
       "category": "ram",
       "priceEgp": 2750,
       "priceIsPlaceholder": false,
-      "originalPriceEgp": null,
+      "originalPriceEgp": 3650,
       "stockStatus": "out_of_stock",
       "productUrl": "https://elbadrgroupeg.store/corsair-vengeance-rgb-pro-16gb-2-x-8gb-ddr4-3600-desktop-memory?path=18",
       "imageUrl": "https://elbadrgroupeg.store/image/cache/catalog/20-236-415-Z01-250x250w.jpg.webp",
@@ -7590,7 +7590,7 @@
       "category": "ram",
       "priceEgp": 3899,
       "priceIsPlaceholder": false,
-      "originalPriceEgp": null,
+      "originalPriceEgp": 3650,
       "stockStatus": "in_stock",
       "productUrl": "https://elbadrgroupeg.store/msi-gt-730-4gb-ddr3-pci-express-2-0-x16?path=24",
       "imageUrl": "https://elbadrgroupeg.store/image/cache/catalog/MSI/ju2fzPJF2RwMUc1hebyfI2fN5S-250x250.png.webp",

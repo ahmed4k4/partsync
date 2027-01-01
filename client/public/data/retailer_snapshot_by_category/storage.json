@@ -1,5 +1,5 @@
 {
-  "capturedAt": "2026-12-31T10:08:28.502Z",
+  "capturedAt": "2027-01-01T10:38:49.093Z",
   "products": [
     {
       "retailerId": "alfrensia",
@@ -13757,7 +13757,7 @@
       "category": "storage",
       "priceEgp": 6600,
       "priceIsPlaceholder": false,
-      "originalPriceEgp": null,
+      "originalPriceEgp": 3650,
       "stockStatus": "out_of_stock",
       "productUrl": "https://elbadrgroupeg.store/msi-spatium-m470-pcie-4-0-nvme-m-2-2tb?path=108",
       "imageUrl": "https://elbadrgroupeg.store/image/cache/catalog/MSI/Ev8FtJXRtNcfF9gb7Hswhd8I78-250x250.png.webp",
@@ -15421,7 +15421,7 @@
       "category": "storage",
       "priceEgp": 1499,
       "priceIsPlaceholder": false,
-      "originalPriceEgp": null,
+      "originalPriceEgp": 3650,
       "stockStatus": "out_of_stock",
       "productUrl": "https://elbadrgroupeg.store/xpg-gammix-s11-480gb-3d-nand-nvme-gen3x4-m-2-2280-solid-state?path=108",
       "imageUrl": "https://elbadrgroupeg.store/image/cache/catalog/71PIWB+-PKL._SL1500_-250x250.jpg.webp",

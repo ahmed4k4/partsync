@@ -1,5 +1,5 @@
 {
-  "capturedAt": "2026-12-31T10:08:28.502Z",
+  "capturedAt": "2027-01-01T10:38:49.093Z",
   "products": [
     {
       "retailerId": "alfrensia",
@@ -8671,7 +8671,7 @@
       "category": "gpu",
       "priceEgp": 75000,
       "priceIsPlaceholder": false,
-      "originalPriceEgp": null,
+      "originalPriceEgp": 3650,
       "stockStatus": "out_of_stock",
       "productUrl": "https://elbadrgroupeg.store/asus-tuf-gaming-geforce-rtx-5070-ti?path=24",
       "imageUrl": "https://elbadrgroupeg.store/image/cache/catalog/Asus/EsfftPDa7Y8K67VCUux4CRcNv2-250x250.png.webp",
@@ -8755,6 +8755,38 @@
       "stockStatus": "out_of_stock",
       "productUrl": "https://elbadrgroupeg.store/asus-tuf-gaming-radeon-rx-9070-oc?path=24",
       "imageUrl": "https://elbadrgroupeg.store/image/cache/catalog/Asus/MCE3e9GtTWnpyN19yE15Rfkoou-250x250.png.webp",
+      "specs": {
+        "template": "opencart",
+        "pageCategory": "gpu"
+      }
+    },
+    {
+      "retailerId": "elbadr",
+      "externalId": "8193",
+      "name": "ASUS Turbo Radeon AI PRO R9700 32GB GDDR6 Graphics Card – PCIe 5.0, RDNA 4, 256-bit, HDMI 2.1b, 3x DisplayPort 2.1a, 2-Slot Blower (TURBO-AI-PRO-R9700-32G)",
+      "category": "gpu",
+      "priceEgp": 199999,
+      "priceIsPlaceholder": false,
+      "originalPriceEgp": null,
+      "stockStatus": "in_stock",
+      "productUrl": "https://elbadrgroupeg.store/asus-turbo-radeon-ai-pro-r9700-32gb-gddr6-graphics-card?path=24",
+      "imageUrl": "https://elbadrgroupeg.store/image/cache/catalog/asus/1ad0d732a4f5a540-250x250.jpg.webp",
+      "specs": {
+        "template": "opencart",
+        "pageCategory": "gpu"
+      }
+    },
+    {
+      "retailerId": "elbadr",
+      "externalId": "8192",
+      "name": "ASUS UGen Intel Arc Pro B70 32GB GDDR6 ECC Graphics Card – AI Accelerator, PCIe 5.0, 256-bit, HDMI 2.1b, DisplayPort 2.1, Dual Slot Blower (UGEN-ARC-PRO-B70-32G)",
+      "category": "gpu",
+      "priceEgp": 155555,
+      "priceIsPlaceholder": false,
+      "originalPriceEgp": null,
+      "stockStatus": "in_stock",
+      "productUrl": "https://elbadrgroupeg.store/asus-ugen-intel-arc-pro-b70-32gb-gddr6-graphics-card?path=24",
+      "imageUrl": "https://elbadrgroupeg.store/image/cache/catalog/asus/1aa857592f716e75-250x250.jpg.webp",
       "specs": {
         "template": "opencart",
         "pageCategory": "gpu"
@@ -9136,7 +9168,7 @@
       "priceEgp": 73000,
       "priceIsPlaceholder": false,
       "originalPriceEgp": null,
-      "stockStatus": "out_of_stock",
+      "stockStatus": "in_stock",
       "productUrl": "https://elbadrgroupeg.store/gigabyte-geforce-rtx-5070-ti-gaming-oc-16g?path=24",
       "imageUrl": "https://elbadrgroupeg.store/image/cache/catalog/Gigabyte/3vUWMN8S4FpnHUnDcKsWmEhgg6-250x250.png.webp",
       "specs": {
@@ -9235,6 +9267,22 @@
       "stockStatus": "in_stock",
       "productUrl": "https://elbadrgroupeg.store/gigabyte-geforce-rtx-5080-gaming-oc-16g?path=24",
       "imageUrl": "https://elbadrgroupeg.store/image/cache/catalog/Gigabyte/KG30uI3CRF1wrD1sw599CCfuPD-250x250.png.webp",
+      "specs": {
+        "template": "opencart",
+        "pageCategory": "gpu"
+      }
+    },
+    {
+      "retailerId": "elbadr",
+      "externalId": "8191",
+      "name": "GIGABYTE Radeon AI PRO R9700 AI TOP 32G Graphics Card – 32GB GDDR6 256-bit, PCIe 5.0, RDNA 4, Turbo Blower Fan, Dual Slot (GV-R9700AI TOP-32GD)",
+      "category": "gpu",
+      "priceEgp": 199999,
+      "priceIsPlaceholder": false,
+      "originalPriceEgp": null,
+      "stockStatus": "in_stock",
+      "productUrl": "https://elbadrgroupeg.store/gigabyte-radeon-ai-pro-r9700-ai-top-32g-gddr6-graphics-card?path=24",
+      "imageUrl": "https://elbadrgroupeg.store/image/cache/catalog/gigabyte/c533419254978648-250x250.jpg.webp",
       "specs": {
         "template": "opencart",
         "pageCategory": "gpu"
@@ -9359,7 +9407,7 @@
       "category": "gpu",
       "priceEgp": 16000,
       "priceIsPlaceholder": false,
-      "originalPriceEgp": null,
+      "originalPriceEgp": 3650,
       "stockStatus": "out_of_stock",
       "productUrl": "https://elbadrgroupeg.store/gigabyte-rtx-3060-gaming-oc-12g-graphics-card-3-x-windforce?path=24",
       "imageUrl": "https://elbadrgroupeg.store/image/cache/catalog/Gigabyte/j1rM6SL67648uzSYqNyYjIDEqMoSf4CSyNGEVar-250x250w.jpg.webp",
